@@ -178,3 +178,8 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 1. Create a **Project** called "Job shortlist" and add this file as project knowledge.
 2. Open a new chat in that project and paste: *"Read CLAUDE_HANDOVER.md. This is my job-shortlist tool. Continue helping me the same way. Here is my GitHub token: …"*
 3. For the daily review, just say **"check jobs"**.
+
+## Raw data tabs (added by Akanksha, 13 Dec 2026)
+- Every normal tab has a twin `<tab-id>_raw_data` (`kind: "raw"`, `raw_of: <tab-id>`) listing **every** fetched job with only a keyword score: no filters, no daily cap. They reuse the rows fetched for the source tab in the same run, so they cost no extra Apify credit (but `--only <x>_raw_data` alone re-fetches its source tab).
+- **The AI review skips raw tabs.** Only review jobs whose tab `kind` is `jobs` or `posts`; never add scored.json entries or pitches for `*_raw_data` jobs.
+- A full manual re-run on the same day: push `.github/run-request` with an `only:` line listing every tab id (comma-separated); a plain push is skipped by the 18-hour guard.

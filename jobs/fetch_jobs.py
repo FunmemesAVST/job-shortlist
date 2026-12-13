@@ -442,6 +442,8 @@ def find_recruiter_emails(jobs, usage):
     batches, per_run, notes = {}, {}, []
     for job in sorted(jobs, key=lambda j: -j["keyword_score"]):
         t = tabs[job["tab"]]
+        if t.get("kind") == "raw":
+            continue
         person = t["person"].lower()
         if not job.get("recruiter_name") or job.get("recruiter_email"):
             continue
@@ -481,10 +483,31 @@ def find_recruiter_emails(jobs, usage):
 
 # ---------------------------------------------------------------- scoring
 
+def keyword_score_only(job, tab, extra_raw=0):
+    """Compute (score 0-100, matched keywords) without dropping anything."""
+    text = " ".join([
+        job.get("title", ""), job.get("description", ""),
+        job.get("skills", ""), job.get("experience_text", ""),
+    ]).lower()
+    raw, matched = 0, []
+    for word, weight in tab["keywords"].items():
+        if contains(text, word.strip()):
+            raw += weight
+            matched.append(word.strip())
+    for word, penalty in tab["avoid_in_text"].items():
+        if contains(text, word):
+            raw += penalty
+    if not job.get("description"):
+        raw = int(raw * 1.4)  # title-only rows have less text to match on
+    raw += SETTINGS.get("work_mode_bonus", {}).get(job.get("work_mode", ""), 0) + extra_raw
+    best = sum(sorted(tab["keywords"].values(), reverse=True)[:6])
+    score = max(0, min(100, round(25 + 75 * raw / best))) if best else 0
+    return score, matched
+
+
 def score_job(job, tab):
     """Return (score 0-100, matched keywords, drop_reason or None)."""
     title = job["title"].lower()
-    text = " ".join([job["title"], job["description"], job["skills"], job["experience_text"]]).lower()
 
     if not job["title"] or not job["url"]:
         return 0, [], "missing title or link"
@@ -503,22 +526,7 @@ def score_job(job, tab):
     if hi is not None and hi < exp["min"]:
         return 0, [], f"for {hi} years or less"
 
-    raw, matched = 0, []
-    for word, weight in tab["keywords"].items():
-        if contains(text, word.strip()):
-            raw += weight
-            matched.append(word.strip())
-    for word, penalty in tab["avoid_in_text"].items():
-        if contains(text, word):
-            raw += penalty
-
-    if not job["description"]:
-        raw = int(raw * 1.4)  # title-only rows have less text to match on
-
-    raw += SETTINGS.get("work_mode_bonus", {}).get(job.get("work_mode", ""), 0)
-
-    best = sum(sorted(tab["keywords"].values(), reverse=True)[:6])
-    score = max(0, min(100, round(25 + 75 * raw / best)))
+    score, matched = keyword_score_only(job, tab)
     return score, matched, None
 
 
@@ -823,9 +831,29 @@ def sample_rows(tab):
     return out
 
 
+def fetch_rows_for_tab(tab, use_sample):
+    """Fetch raw rows and errors for one non-raw tab."""
+    if use_sample:
+        return sample_rows(tab), []
+    if tab.get("kind") == "posts":
+        return fetch_linkedin_posts(tab)
+    rows, errors = fetch_jobspy(tab)
+    n_rows, n_err = fetch_naukri(tab)
+    rows += n_rows
+    errors += n_err
+    x_rows, x_err = fetch_extra(tab)
+    rows += x_rows
+    errors += x_err
+    r_rows, r_err = fetch_linkedin_recruiters(tab)
+    rows = r_rows + rows  # recruiter version first, so it wins duplicate checks
+    errors += r_err
+    return rows, errors
+
+
 def main():
     use_sample = "--sample" in sys.argv
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv[:-1] else ""
+    only_set = set(only.split(",")) if only else None
     DATA_DIR.mkdir(exist_ok=True)
     old = {"jobs": []}
     if JOBS_FILE.exists():
@@ -843,26 +871,25 @@ def main():
 
     run_log, new_jobs = [], []
     tabs_by_id = {t["id"]: t for t in CONFIG["tabs"]}
+    fetched_cache = {}
     for tab in CONFIG["tabs"]:
-        if only and tab["id"] not in only.split(","):
+        if only_set and tab["id"] not in only_set:
             continue  # --only <tab>: refresh just that tab, keep everything else as it was
-        is_posts = tab.get("kind") == "posts"
+        kind = tab.get("kind", "jobs")
+        is_posts = kind == "posts"
+        is_raw = kind == "raw"
         base = tabs_by_id.get(tab.get("base_tab"), tab)
-        if use_sample:
-            rows, errors = sample_rows(tab), []
-        elif is_posts:
-            rows, errors = fetch_linkedin_posts(tab)
+
+        if is_raw:
+            src_id = tab["raw_of"]
+            if src_id not in fetched_cache:
+                src_rows, src_errors = fetch_rows_for_tab(tabs_by_id[src_id], use_sample)
+                fetched_cache[src_id] = ([dict(r) for r in src_rows], list(src_errors))
+            cached_rows, errors = fetched_cache[src_id]
+            rows = [dict(r) for r in cached_rows]
         else:
-            rows, errors = fetch_jobspy(tab)
-            n_rows, n_err = fetch_naukri(tab)
-            rows += n_rows
-            errors += n_err
-            x_rows, x_err = fetch_extra(tab)
-            rows += x_rows
-            errors += x_err
-            r_rows, r_err = fetch_linkedin_recruiters(tab)
-            rows = r_rows + rows  # recruiter version first, so it wins duplicate checks
-            errors += r_err
+            rows, errors = fetch_rows_for_tab(tab, use_sample)
+            fetched_cache[tab["id"]] = ([dict(r) for r in rows], list(errors))
 
         candidates, dropped = [], {}
         for job in rows:
@@ -872,19 +899,26 @@ def main():
             if is_posts:  # reposts of the same text, or the same role at the same company, count as one
                 fps.append("post:" + hashlib.sha1(re.sub(r"\W+", "", job["description"].lower())[:300].encode()).hexdigest()[:16])
                 fps += ["mail:" + e for e in (job.get("emails") or "").lower().split(", ") if e]  # same email = same opening
-            if (tab["id"], jid) in known_ids or any((tab["id"], f) in known_fp for f in fps):
-                continue
-            if is_posts:
-                score, matched, reason = score_post(job, tab, base)
+            if is_raw:
+                if (tab["id"], jid) in known_ids:
+                    continue
                 job["work_mode"] = work_mode(job)
+                score, matched = keyword_score_only(job, base)
+                known_ids.add((tab["id"], jid))
             else:
-                job["work_mode"] = work_mode(job)
-                score, matched, reason = score_job(job, tab)
-            if reason:
-                dropped[reason] = dropped.get(reason, 0) + 1
-                continue
-            known_ids.add((tab["id"], jid))
-            known_fp.update((tab["id"], f) for f in fps)
+                if (tab["id"], jid) in known_ids or any((tab["id"], f) in known_fp for f in fps):
+                    continue
+                if is_posts:
+                    score, matched, reason = score_post(job, tab, base)
+                    job["work_mode"] = work_mode(job)
+                else:
+                    job["work_mode"] = work_mode(job)
+                    score, matched, reason = score_job(job, tab)
+                if reason:
+                    dropped[reason] = dropped.get(reason, 0) + 1
+                    continue
+                known_ids.add((tab["id"], jid))
+                known_fp.update((tab["id"], f) for f in fps)
             job.pop("exp_min", None)
             job.pop("exp_max", None)
             job.update({
@@ -895,7 +929,7 @@ def main():
             candidates.append(job)
 
         candidates.sort(key=lambda j: j["keyword_score"], reverse=True)
-        picked = candidates[: SETTINGS["max_new_per_tab_per_day"]]
+        picked = candidates if is_raw else candidates[: SETTINGS["max_new_per_tab_per_day"]]
         new_jobs += picked
         run_log.append({
             "tab": tab["id"], "fetched": len(rows), "new": len(picked),
@@ -909,16 +943,17 @@ def main():
         if hunter_notes and run_log:
             run_log[-1]["errors"] += [n[:220] for n in hunter_notes[:4]]
 
-    if only:
+    if only_set:
         # A one-tab refresh doesn't count as the daily search: keep the old time and other tabs' notes.
-        run_log += [r for r in old.get("run_log", []) if r.get("tab") not in only.split(",")]
+        run_log += [r for r in old.get("run_log", []) if r.get("tab") not in only_set]
     out = {
         "hunter_usage": usage,
-        "updated_at": old.get("updated_at") if only and old.get("updated_at") else NOW.isoformat(timespec="minutes"),
-        "date": old.get("date") if only and old.get("date") else TODAY,
+        "updated_at": old.get("updated_at") if only_set and old.get("updated_at") else NOW.isoformat(timespec="minutes"),
+        "date": old.get("date") if only_set and old.get("date") else TODAY,
         "tabs": [{"id": t["id"], "label": t["label"], "person": t["person"],
                   "full_name": t.get("full_name", t["person"]), "cv_link": t.get("cv_link", ""),
-                  "kind": t.get("kind", "jobs"), "base_tab": t.get("base_tab", t["id"])} for t in CONFIG["tabs"]],
+                  "kind": t.get("kind", "jobs"), "base_tab": t.get("base_tab", t["id"]),
+                  "raw_of": t.get("raw_of", "")} for t in CONFIG["tabs"]],
         "run_log": run_log,
         "jobs": new_jobs + kept,
     }

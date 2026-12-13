@@ -537,7 +537,7 @@ footer ul{padding-left:18px;margin:6px 0 0}
       var app = Object.keys(statuses).filter(function(id){ var s=statuses[id]; return s.tab===t.id && APPLIED.indexOf(s.value)>=0; }).length;
       var top = mine.slice().sort(function(a,b){ return fit(b).sort - fit(a).sort; }).slice(0,3);
       var role = t.label.indexOf(",")>=0 ? t.label.split(",").slice(1).join(",").trim() : t.label;
-      role = t.kind==="posts" ? "Hiring posts on LinkedIn" : role.charAt(0).toUpperCase() + role.slice(1) + " roles";
+      role = t.kind==="posts" ? "Hiring posts on LinkedIn" : t.kind==="raw" ? role.charAt(0).toUpperCase() + role.slice(1) : role.charAt(0).toUpperCase() + role.slice(1) + " roles";
       var tops = top.length ? top.map(function(j){
           var f = fit(j), val = f.label.indexOf("/10")>=0 ? f.value + "/10" : f.value + "%";
           return '<li><span class="chip '+f.cls+'">'+esc(val)+'</span><div><div class="t">'+esc(j.title)+'</div><div class="c">'+esc(j.company)+(j.work_mode?", "+esc(j.work_mode):"")+'</div></div></li>';
@@ -561,7 +561,8 @@ footer ul{padding-left:18px;margin:6px 0 0}
 
   function roleName(t){
     var r = t.label.indexOf(",")>=0 ? t.label.split(",").slice(1).join(",").trim() : t.label;
-    return r.charAt(0).toUpperCase() + r.slice(1) + " roles";
+    var base = r.charAt(0).toUpperCase() + r.slice(1);
+    return t.kind==="raw" ? base : base + " roles";
   }
 
   function paintHeader(){

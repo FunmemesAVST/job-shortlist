@@ -10,7 +10,8 @@
    "full_name": "Shreyash Tiwari",
    "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
    "kind": "jobs",
-   "base_tab": "shreyash-networking"
+   "base_tab": "shreyash-networking",
+   "raw_of": ""
   },
   {
    "id": "shreyash-networking-posts",
@@ -19,7 +20,8 @@
    "full_name": "Shreyash Tiwari",
    "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
    "kind": "posts",
-   "base_tab": "shreyash-networking"
+   "base_tab": "shreyash-networking",
+   "raw_of": ""
   },
   {
    "id": "shreyash-backend",
@@ -28,7 +30,8 @@
    "full_name": "Shreyash Tiwari",
    "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
    "kind": "jobs",
-   "base_tab": "shreyash-backend"
+   "base_tab": "shreyash-backend",
+   "raw_of": ""
   },
   {
    "id": "shreyash-backend-posts",
@@ -37,7 +40,8 @@
    "full_name": "Shreyash Tiwari",
    "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
    "kind": "posts",
-   "base_tab": "shreyash-backend"
+   "base_tab": "shreyash-backend",
+   "raw_of": ""
   },
   {
    "id": "akanksha-java",
@@ -46,7 +50,8 @@
    "full_name": "Akanksha Varshney",
    "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
    "kind": "jobs",
-   "base_tab": "akanksha-java"
+   "base_tab": "akanksha-java",
+   "raw_of": ""
   },
   {
    "id": "akanksha-java-posts",
@@ -55,7 +60,68 @@
    "full_name": "Akanksha Varshney",
    "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
    "kind": "posts",
-   "base_tab": "akanksha-java"
+   "base_tab": "akanksha-java",
+   "raw_of": ""
+  },
+  {
+   "id": "shreyash-networking_raw_data",
+   "label": "Shreyash, networking (raw data)",
+   "person": "Shreyash",
+   "full_name": "Shreyash Tiwari",
+   "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
+   "kind": "raw",
+   "base_tab": "shreyash-networking",
+   "raw_of": "shreyash-networking"
+  },
+  {
+   "id": "shreyash-networking-posts_raw_data",
+   "label": "Shreyash, LinkedIn networking posts (raw data)",
+   "person": "Shreyash",
+   "full_name": "Shreyash Tiwari",
+   "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
+   "kind": "raw",
+   "base_tab": "shreyash-networking",
+   "raw_of": "shreyash-networking-posts"
+  },
+  {
+   "id": "shreyash-backend_raw_data",
+   "label": "Shreyash, backend (raw data)",
+   "person": "Shreyash",
+   "full_name": "Shreyash Tiwari",
+   "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
+   "kind": "raw",
+   "base_tab": "shreyash-backend",
+   "raw_of": "shreyash-backend"
+  },
+  {
+   "id": "shreyash-backend-posts_raw_data",
+   "label": "Shreyash, LinkedIn backend posts (raw data)",
+   "person": "Shreyash",
+   "full_name": "Shreyash Tiwari",
+   "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view",
+   "kind": "raw",
+   "base_tab": "shreyash-backend",
+   "raw_of": "shreyash-backend-posts"
+  },
+  {
+   "id": "akanksha-java_raw_data",
+   "label": "Akanksha, Java backend (raw data)",
+   "person": "Akanksha",
+   "full_name": "Akanksha Varshney",
+   "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
+   "kind": "raw",
+   "base_tab": "akanksha-java",
+   "raw_of": "akanksha-java"
+  },
+  {
+   "id": "akanksha-java-posts_raw_data",
+   "label": "Akanksha, LinkedIn hiring posts (raw data)",
+   "person": "Akanksha",
+   "full_name": "Akanksha Varshney",
+   "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
+   "kind": "raw",
+   "base_tab": "akanksha-java",
+   "raw_of": "akanksha-java-posts"
   }
  ],
  "run_log": [

@@ -547,6 +547,66 @@
         "spring boot",
         "spring"
       ]
+    },
+    {
+      "id": "shreyash-networking_raw_data",
+      "kind": "raw",
+      "raw_of": "shreyash-networking",
+      "base_tab": "shreyash-networking",
+      "label": "Shreyash, networking (raw data)",
+      "person": "Shreyash",
+      "full_name": "Shreyash Tiwari",
+      "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view"
+    },
+    {
+      "id": "shreyash-networking-posts_raw_data",
+      "kind": "raw",
+      "raw_of": "shreyash-networking-posts",
+      "base_tab": "shreyash-networking",
+      "label": "Shreyash, LinkedIn networking posts (raw data)",
+      "person": "Shreyash",
+      "full_name": "Shreyash Tiwari",
+      "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view"
+    },
+    {
+      "id": "shreyash-backend_raw_data",
+      "kind": "raw",
+      "raw_of": "shreyash-backend",
+      "base_tab": "shreyash-backend",
+      "label": "Shreyash, backend (raw data)",
+      "person": "Shreyash",
+      "full_name": "Shreyash Tiwari",
+      "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view"
+    },
+    {
+      "id": "shreyash-backend-posts_raw_data",
+      "kind": "raw",
+      "raw_of": "shreyash-backend-posts",
+      "base_tab": "shreyash-backend",
+      "label": "Shreyash, LinkedIn backend posts (raw data)",
+      "person": "Shreyash",
+      "full_name": "Shreyash Tiwari",
+      "cv_link": "https://drive.google.com/file/d/1Xz1PYI-1sgtno31OmCnotSscpcnYmuEP/view"
+    },
+    {
+      "id": "akanksha-java_raw_data",
+      "kind": "raw",
+      "raw_of": "akanksha-java",
+      "base_tab": "akanksha-java",
+      "label": "Akanksha, Java backend (raw data)",
+      "person": "Akanksha",
+      "full_name": "Akanksha Varshney",
+      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view"
+    },
+    {
+      "id": "akanksha-java-posts_raw_data",
+      "kind": "raw",
+      "raw_of": "akanksha-java-posts",
+      "base_tab": "akanksha-java",
+      "label": "Akanksha, LinkedIn hiring posts (raw data)",
+      "person": "Akanksha",
+      "full_name": "Akanksha Varshney",
+      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view"
     }
   ]
 }

@@ -183,3 +183,10 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 - Every normal tab has a twin `<tab-id>_raw_data` (`kind: "raw"`, `raw_of: <tab-id>`) listing **every** fetched job with only a keyword score: no filters, no daily cap. They reuse the rows fetched for the source tab in the same run, so they cost no extra Apify credit (but `--only <x>_raw_data` alone re-fetches its source tab).
 - **The AI review skips raw tabs.** Only review jobs whose tab `kind` is `jobs` or `posts`; never add scored.json entries or pitches for `*_raw_data` jobs.
 - A full manual re-run on the same day: push `.github/run-request` with an `only:` line listing every tab id (comma-separated); a plain push is skipped by the 18-hour guard.
+
+## LinkedIn blocks (HTTP 429) and how the run recovers (added 15 Dec 2026)
+- LinkedIn sometimes blocks GitHub's shared servers for a few minutes ("429 blocked: use a proxy"). Before, a blocked city was retried once after 65 s, which usually failed again (14 Dec: Delhi for shreyash-networking, Noida for akanksha-java).
+- Now `fetch_jobs.py` runs in two phases: it **fetches all tabs first**, then **retries every blocked LinkedIn city at the end of the run** (up to 2 tries, about 2.5 and 5 minutes after the last block). Rows found are added to that tab (and its `_raw_data` twin) and the error is removed.
+- Cities still blocked are saved in `jobs.json` as `linkedin_catchup` (`{tab_id: [city]}`); the **next run searches them with a 48-hour window** instead of 24, so their jobs aren't lost. Their run-log error ends with "will catch up tomorrow with a 48h search".
+- Workflow timeout raised from 30 to 40 minutes for the extra waits.
+- If blocks keep happening every day, the paid fallback is an Apify LinkedIn jobs actor for just the blocked city (not added).

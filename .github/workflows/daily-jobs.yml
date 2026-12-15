@@ -30,7 +30,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40   # LinkedIn retries at the end of the run can add up to ~8 min
     steps:
       - uses: actions/checkout@v4
 

@@ -107,15 +107,92 @@ def work_mode(job):
 
 # ---------------------------------------------------------------- sources
 
+# LinkedIn often blocks GitHub's shared servers for a few minutes (HTTP 429, "use a proxy").
+# A city that gets blocked is not retried at once: it is retried at the END of the run
+# (LINKEDIN_DEFERRED), after the other searches have given LinkedIn a few minutes' rest.
+# Cities still blocked after that are saved in jobs.json ("linkedin_catchup") and searched
+# with a 48-hour window on the next run, so their jobs aren't lost.
+LINKEDIN_DEFERRED = []      # [(tab_id, place)]
+LINKEDIN_CATCHUP = {}       # {tab_id: [place, ...]} from the previous run
+LAST_BLOCK = [0.0]          # time.time() of the most recent LinkedIn block
+
+
+def linkedin_blocked(df):
+    errs = df.attrs.get("errors") or {}
+    return any("429" in str(v) for k, v in errs.items() if "linkedin" in str(k).lower())
+
+
+def jobspy_row(rec, place):
+    return {
+        "source": clean(rec.get("site")).title() or "JobSpy",
+        "title": clean(rec.get("title")),
+        "company": clean(rec.get("company")),
+        "location": clean(rec.get("location")) or place,
+        "url": clean(rec.get("job_url")),
+        "apply_url": clean(rec.get("job_url_direct")) or clean(rec.get("job_url")),
+        "posted": clean(rec.get("date_posted")),
+        "description": clean(rec.get("description")),
+        "is_remote": rec.get("is_remote") is True,
+        "experience_text": clean(rec.get("experience_range")),
+        "salary": "",
+        "skills": clean(rec.get("skills")),
+        "emails": clean(rec.get("emails")),
+    }
+
+
+def hours_for(tab_id, place):
+    """48 hours for a city that was blocked last run (catch-up), otherwise the normal window."""
+    if place in LINKEDIN_CATCHUP.get(tab_id, []):
+        return max(48, SETTINGS["hours_old"])
+    return SETTINGS["hours_old"]
+
+
+def retry_deferred_linkedin(fetched_cache):
+    """Retry blocked LinkedIn cities at the end of the run: up to 2 tries, a few minutes apart.
+    Adds any rows found to the tab's cached rows and removes the error. Returns what is still blocked."""
+    from jobspy import scrape_jobs
+    pending = list(dict.fromkeys(LINKEDIN_DEFERRED))
+    still = {}
+    for attempt, rest in enumerate((150, 300), 1):
+        if not pending:
+            break
+        wait = max(0, rest - (time.time() - LAST_BLOCK[0]))
+        log(f"linkedin: {len(pending)} blocked search(es); try {attempt} of 2 in {int(wait)} s")
+        time.sleep(wait)
+        next_pending = []
+        for tab_id, place in pending:
+            tab = next(t for t in CONFIG["tabs"] if t["id"] == tab_id)
+            try:
+                df = scrape_jobs(site_name=["linkedin"], search_term=tab["query"], location=place,
+                                 results_wanted=SETTINGS["jobspy_results_per_city"],
+                                 hours_old=hours_for(tab_id, place), fetch_description=True, verbose=0)
+            except Exception as exc:
+                df = None
+                log(f"  linkedin retry ({place}) failed: {exc}")
+            if df is None or linkedin_blocked(df):
+                LAST_BLOCK[0] = time.time()
+                next_pending.append((tab_id, place))
+            else:
+                rows, errors = fetched_cache[tab_id]
+                rows.extend(jobspy_row(rec, place) for rec in df.to_dict("records"))
+                errors[:] = [e for e in errors if not (e.startswith("linkedin (") and place in e)]
+                log(f"  linkedin retry for {tab_id} / {place} worked: {len(df)} rows")
+            time.sleep(4)
+        pending = next_pending
+    for tab_id, place in pending:
+        still.setdefault(tab_id, []).append(place)
+        rows, errors = fetched_cache[tab_id]
+        errors[:] = [e + " (retried at end of run; will catch up tomorrow with a 48h search)"
+                     if e.startswith("linkedin (") and place in e and "catch up" not in e else e for e in errors]
+    return still
+
+
 def fetch_jobspy(tab):
     """LinkedIn + Indeed via JobSpy. Free, but boards can rate-limit."""
     from jobspy import scrape_jobs
 
     rows, errors = [], []
     places = [f"{c}, India" for c in tab["cities"]]
-    def blocked(df):
-        errs = df.attrs.get("errors") or {}
-        return any("429" in str(v) for k, v in errs.items() if "linkedin" in str(k).lower())
 
     for place in places:
         try:
@@ -124,48 +201,19 @@ def fetch_jobspy(tab):
                 search_term=tab["query"],
                 location=place,
                 results_wanted=SETTINGS["jobspy_results_per_city"],
-                hours_old=SETTINGS["hours_old"],
+                hours_old=hours_for(tab["id"], place),
                 country_indeed="India",
                 fetch_description=True,
                 verbose=0,
             )
-            if blocked(df):
-                # LinkedIn's rate limit clears in about a minute: wait, then retry LinkedIn once.
-                log(f"  linkedin blocked for {place}; retrying in 65 s")
-                time.sleep(65)
-                try:
-                    retry = scrape_jobs(
-                        site_name=["linkedin"], search_term=tab["query"], location=place,
-                        results_wanted=SETTINGS["jobspy_results_per_city"],
-                        hours_old=SETTINGS["hours_old"], fetch_description=True, verbose=0,
-                    )
-                    if not blocked(retry):
-                        errs = dict(df.attrs.get("errors") or {})
-                        errs = {k: v for k, v in errs.items() if "linkedin" not in str(k).lower()}
-                        import pandas as pd
-                        df = pd.concat([df, retry], ignore_index=True)
-                        df.attrs["errors"] = errs
-                        log(f"  linkedin retry for {place} worked")
-                except Exception as exc:
-                    errors.append(f"linkedin retry ({place}): {exc}")
+            if linkedin_blocked(df):
+                # Don't retry now (same server, LinkedIn still angry): retry at the end of the run.
+                LINKEDIN_DEFERRED.append((tab["id"], place))
+                LAST_BLOCK[0] = time.time()
+                log(f"  linkedin blocked for {place}; will retry at the end of the run")
             for err_site, err in (df.attrs.get("errors") or {}).items():
                 errors.append(f"{err_site} ({place}): {err}")
-            for rec in df.to_dict("records"):
-                rows.append({
-                    "source": clean(rec.get("site")).title() or "JobSpy",
-                    "title": clean(rec.get("title")),
-                    "company": clean(rec.get("company")),
-                    "location": clean(rec.get("location")) or place,
-                    "url": clean(rec.get("job_url")),
-                    "apply_url": clean(rec.get("job_url_direct")) or clean(rec.get("job_url")),
-                    "posted": clean(rec.get("date_posted")),
-                    "description": clean(rec.get("description")),
-                    "is_remote": rec.get("is_remote") is True,
-                    "experience_text": clean(rec.get("experience_range")),
-                    "salary": "",
-                    "skills": clean(rec.get("skills")),
-                    "emails": clean(rec.get("emails")),
-                })
+            rows.extend(jobspy_row(rec, place) for rec in df.to_dict("records"))
         except Exception as exc:  # one failed city should not stop the run
             errors.append(f"jobspy ({place}): {exc}")
         time.sleep(4)  # be gentle; LinkedIn returns 429 on bursts
@@ -872,24 +920,30 @@ def main():
     run_log, new_jobs = [], []
     tabs_by_id = {t["id"]: t for t in CONFIG["tabs"]}
     fetched_cache = {}
-    for tab in CONFIG["tabs"]:
-        if only_set and tab["id"] not in only_set:
-            continue  # --only <tab>: refresh just that tab, keep everything else as it was
+    global LINKEDIN_CATCHUP
+    LINKEDIN_CATCHUP = old.get("linkedin_catchup") or {}
+    selected = [t for t in CONFIG["tabs"] if not only_set or t["id"] in only_set]
+
+    # Phase 1: fetch every source tab once (raw tabs reuse their source tab's rows).
+    for tab in selected:
+        src = tab["raw_of"] if tab.get("kind") == "raw" else tab["id"]
+        if src not in fetched_cache:
+            rows, errors = fetch_rows_for_tab(tabs_by_id[src], use_sample)
+            fetched_cache[src] = ([dict(r) for r in rows], list(errors))
+
+    # Phase 1b: LinkedIn cities that were blocked get another chance now, minutes later.
+    still_blocked = retry_deferred_linkedin(fetched_cache) if (LINKEDIN_DEFERRED and not use_sample) else {}
+
+    # Phase 2: filter and score each tab from the fetched rows.
+    for tab in selected:
         kind = tab.get("kind", "jobs")
         is_posts = kind == "posts"
         is_raw = kind == "raw"
         base = tabs_by_id.get(tab.get("base_tab"), tab)
 
-        if is_raw:
-            src_id = tab["raw_of"]
-            if src_id not in fetched_cache:
-                src_rows, src_errors = fetch_rows_for_tab(tabs_by_id[src_id], use_sample)
-                fetched_cache[src_id] = ([dict(r) for r in src_rows], list(src_errors))
-            cached_rows, errors = fetched_cache[src_id]
-            rows = [dict(r) for r in cached_rows]
-        else:
-            rows, errors = fetch_rows_for_tab(tab, use_sample)
-            fetched_cache[tab["id"]] = ([dict(r) for r in rows], list(errors))
+        src_id = tab["raw_of"] if is_raw else tab["id"]
+        cached_rows, errors = fetched_cache[src_id]
+        rows = [dict(r) for r in cached_rows]
 
         candidates, dropped = [], {}
         for job in rows:
@@ -946,8 +1000,11 @@ def main():
     if only_set:
         # A one-tab refresh doesn't count as the daily search: keep the old time and other tabs' notes.
         run_log += [r for r in old.get("run_log", []) if r.get("tab") not in only_set]
+    catchup = {} if not only_set else {k: v for k, v in LINKEDIN_CATCHUP.items() if k not in only_set}
+    catchup.update(still_blocked)
     out = {
         "hunter_usage": usage,
+        "linkedin_catchup": catchup,
         "updated_at": old.get("updated_at") if only_set and old.get("updated_at") else NOW.isoformat(timespec="minutes"),
         "date": old.get("date") if only_set and old.get("date") else TODAY,
         "tabs": [{"id": t["id"], "label": t["label"], "person": t["person"],

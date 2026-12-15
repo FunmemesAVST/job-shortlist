@@ -357,7 +357,7 @@ def fetch_extra(tab):
             errors.append(f"instahyre: {exc}")
 
     hi = extra.get("hirist")
-    if hi and hi.get("max_items"):
+    if hi and hi.get("max_items") and SETTINGS.get("extra_sources", {}).get("hirist", {}).get("enabled", True):  # paused in settings
         run_input = {
             "site": "hirist", "queries": hi["queries"],
             "locations": cities + (["Remote"] if tab.get("include_remote") else []),

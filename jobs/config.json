@@ -26,7 +26,9 @@
       },
       "hirist": {
         "actor": "cprussin/hirist-iimjobs-jobs",
-        "price_per_job_usd": 0.002
+        "price_per_job_usd": 0.002,
+        "enabled": false,
+        "disabled_note": "Paused 15 Dec 2026 at Shreyash's request (working, ~$0.50/month; Apply picks were mostly HiringBlaze). Set enabled to true to turn it back on."
       }
     },
     "linkedin_recruiters": {

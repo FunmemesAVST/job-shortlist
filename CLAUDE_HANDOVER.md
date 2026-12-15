@@ -190,3 +190,8 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 - Cities still blocked are saved in `jobs.json` as `linkedin_catchup` (`{tab_id: [city]}`); the **next run searches them with a 48-hour window** instead of 24, so their jobs aren't lost. Their run-log error ends with "will catch up tomorrow with a 48h search".
 - Workflow timeout raised from 30 to 40 minutes for the extra waits.
 - If blocks keep happening every day, the paid fallback is an Apify LinkedIn jobs actor for just the blocked city (not added).
+
+## GitHub backup schedule paused (15 Dec 2026)
+- At Shreyash's request the workflow's own `schedule:` (cron 3:17 PM IST, often hours late) is commented out in `.github/workflows/daily-jobs.yml`.
+- The daily search now starts **only** from the 12:30 PM Claude scheduled task (push to `.github/run-request`), or manually with "Run workflow" in the Actions tab. If the task doesn't fire one day, there is no search that day unless someone runs it by hand.
+- To turn the backup back on: uncomment the two `schedule` lines.

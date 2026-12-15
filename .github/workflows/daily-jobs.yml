@@ -6,9 +6,10 @@ on:
   push:
     branches: [main]
     paths: [".github/run-request"]
-  schedule:
-    # Backup only, in case the daily task doesn't fire. GitHub often starts these hours late.
-    - cron: "47 9 * * *"    # about 3:17 PM India time
+  # GitHub's own backup schedule is PAUSED (15 Dec 2026, Shreyash's request): it often started hours late
+  # (e.g. 3:17 PM run started 6:33 AM next day). To turn it back on, remove the # from the next two lines.
+  # schedule:
+  #   - cron: "47 9 * * *"    # about 3:17 PM India time
   workflow_dispatch:        # "Run workflow" in the Actions tab (always runs)
     inputs:
       source:

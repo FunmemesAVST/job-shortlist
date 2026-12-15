@@ -20,7 +20,9 @@
     "extra_sources": {
       "instahyre": {
         "actor": "cprussin/instahyre-jobs",
-        "price_per_job_usd": 0.0015
+        "price_per_job_usd": 0.0015,
+        "enabled": false,
+        "disabled_note": "Turned off 15 Dec 2026: Apify runs were failing with 404 but still used credit (~$1.50). Set enabled to true to turn it back on."
       },
       "hirist": {
         "actor": "cprussin/hirist-iimjobs-jobs",

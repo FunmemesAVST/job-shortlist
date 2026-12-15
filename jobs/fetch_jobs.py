@@ -328,7 +328,8 @@ def fetch_extra(tab):
     rows, errors = [], []
 
     ih = extra.get("instahyre")
-    if ih and ih.get("max_items"):
+    ih_on = SETTINGS.get("extra_sources", {}).get("instahyre", {}).get("enabled", True)
+    if ih and ih.get("max_items") and ih_on:  # switched off globally in settings.extra_sources.instahyre
         run_input = {
             "skills": ih["skills"],
             "locations": cities + (["Work From Home"] if tab.get("include_remote") else []),

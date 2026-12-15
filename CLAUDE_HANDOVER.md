@@ -43,7 +43,7 @@ Both have about **3 years** of experience. Search range is 2–4 years. Full pro
 ## 4. Sources and cost
 
 - **LinkedIn + Indeed:** JobSpy (free). LinkedIn sometimes returns 429; the script waits 65 s and retries LinkedIn once for that city.
-- **Naukri, Instahyre, Hirist:** Apify actors `chronometrica/naukri-jobs-scraper`, `cprussin/instahyre-jobs`, `cprussin/hirist-iimjobs-jobs`. Public listings only, no logins. Instahyre and Hirist run in monitor mode (only new listings are returned and charged). Instahyre gives no descriptions (scored on title + skills).
+- **Naukri, Instahyre, Hirist:** Apify actors `chronometrica/naukri-jobs-scraper`, `cprussin/instahyre-jobs`, `cprussin/hirist-iimjobs-jobs`. Public listings only, no logins. Instahyre and Hirist run in monitor mode (only new listings are returned and charged). Instahyre gives no descriptions (scored on title + skills). **Instahyre is OFF since 15 Dec 2026** (`settings.extra_sources.instahyre.enabled: false`): its Apify runs failed with 404 but still used about $1.50 of credit. The per-tab settings are kept; set `enabled` to true to turn it back on.
 - **Apify tokens** are GitHub secrets `APIFY_TOKEN_SHREYASH` and `APIFY_TOKEN_AKANKSHA` (one free account each, $5/month credit). Expected cost: about $4/month for Shreyash, about $2.70 for Akanksha.
 - Max **25 new jobs per tab per run** (`max_new_per_tab_per_day`). Jobs are kept 7 days.
 

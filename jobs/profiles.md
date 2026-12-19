@@ -37,13 +37,14 @@ Likely gaps: FastAPI/Django in production, PostgreSQL depth, Docker/Kubernetes, 
 
 ## Tab: akanksha-java (Akanksha, Java backend roles)
 
-Java Backend Developer, 3 years (search for roles asking up to 4 years). Harij Softech, Gurugram (Nov 2024 to now); Paymonk, Noida (May 2023 to Nov 2024).
+Java Backend Developer, nearly 3 years (since Feb 2024; search for roles asking up to 4 years). Software Developer, Harij Softech, Gurugram (Nov 2024 to now); Junior Software Developer, Paymonk, Noida (Feb 2024 to Nov 2024).
 B.Tech IT, RKGIT Ghaziabad, 2023. Cities: Gurugram, Noida, Delhi NCR, Bengaluru, or remote.
 
 Strengths to lead with:
 - Fintech payments APIs at Paymonk: AEPS, BBPS, DMT, recharge, Aadhaar Pay, wallet-to-bank payout, B2B and B2C; real-time AEPS with live document capture cut fraud risk 25%.
 - JWT, RBAC across a multi-tier hierarchy, Redis session caching; hierarchical commission distribution; reconciliation reports.
-- Refactor with generics and design patterns cut technical debt 70%.
+- Kafka for asynchronous transaction-status updates and SMS/email notifications at Paymonk.
+- Refactor with generics and design patterns cut technical debt 70% (at Paymonk).
 - Factory audit and compliance platform: audit lifecycle APIs, versioned template builder, corrective action plans, Draft-Review-Approval workflows.
 - Batch and notification engine with Spring Batch/scheduling, off-peak jobs cut system load 30%, real-time alerts reducing SLA breaches.
 - Supplier platform: parameter-driven calculation engine cut manual calculations 80%; AI-extracted finance data and signature matching (Spring AI, RAG).

@@ -12,7 +12,7 @@ import json, re, sys
 INTRO = {
     "shreyash-networking": "I'm a Python engineer with nearly 3 years at Benison Technologies building SD-WAN device software on OpenWrt.",
     "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Benison Technologies.",
-    "akanksha-java": "I'm a Java backend developer with 3 years building Spring Boot microservices.",
+    "akanksha-java": "I'm a Java backend developer with nearly 3 years building Spring Boot microservices.",
 }
 
 # (fact, keywords, base priority). Facts come from jobs/profiles.md only.

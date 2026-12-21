@@ -4,7 +4,7 @@ No contact details here on purpose: this repo is public.
 
 ## Tab: shreyash-networking (Shreyash, networking roles)
 
-Software Engineer, Benison Technologies, Bengaluru, since Jan 2024 (about 3 years; search for roles asking up to 4 years).
+Software Engineer, Nirad Networks, Bengaluru, since Jan 2024 (about 3 years; search for roles asking up to 4 years). Never mention Benison Technologies.
 B.Tech CSE, RKGIT Ghaziabad, 2023, GPA 8.0. Employee of the Quarter, Q1 2026, for the end-to-end IPsec SD-WAN feature.
 Cities: Noida, Gurugram, Delhi NCR, Bengaluru, Pune, or remote.
 
@@ -14,7 +14,8 @@ Strengths to lead with:
 - HA: self-healing watchdogs, make-before-break tunnel switchover, DC-DR redundancy, automatic recovery of unreachable primary WANs.
 - Hardware Abstraction Layer with modular handlers, threading and caching; singleton Feature Manager replacing checks across 20-30 scripts.
 - 464XLAT for 4G/5G, mwan3 multi-WAN failover, Ethernet bonding, VLANs, QoS via LuCI; Wi-Fi as WAN on OpenWrt.
-- Bring-up of 15+ hardware models on the device-management agent.
+- Scaled IPsec tunnel setup to 6,000 tunnels: batched bring-up, dynamic interface creation via shell scripts, optimized startup/update scripts.
+- Bring-up of 20+ hardware models on the device-management agent.
 
 Skills: Python, Linux networking, TCP/IP, IPsec/strongSwan, BGP/BFD, FRR, OpenWrt, SD-WAN, Wi-Fi, Bash, Git, SQL.
 Likely gaps: C/C++ for data-plane roles, CCNP-style enterprise networking, Ansible/NETCONF automation, Kubernetes networking.
@@ -29,15 +30,15 @@ Strengths to lead with:
 - Singleton Feature Manager backed by a cached JSON capability config; new device variants became a config change.
 - HA in Python: health monitoring, status sync, automated primary/DR failover and failback across data centers.
 - Configuration management service applying centrally pushed config at runtime, with backup and auto-restore.
-- Fixed a restart deadlock between two services, recovery from over a minute to a few seconds.
-- End-to-end delivery across web UI, backend APIs and device services; 20+ hardware models, 100+ features, 275+ bugs fixed; unit tests.
+- Scaled secure connection setup to 6,000 connections with batched bring-up and optimized scripts.
+- End-to-end feature delivery from web UI to device services; 20+ hardware models; unit tests. (Don't mention feature or bug counts, or REST API work.)
 
-Skills: Python, OOP and design patterns, asyncio, threading, Kafka, REST APIs, WebSocket, Linux, shell, Git, unit testing, SQL, TCP/IP.
-Likely gaps: FastAPI/Django in production, PostgreSQL depth, Docker/Kubernetes, AWS/GCP. A FastAPI + PostgreSQL weekend project is in progress.
+Skills: Python, asyncio, multithreading, Kafka (aiokafka), FastAPI, SQL/MySQL, OOP and design patterns, WebSocket, Linux, shell scripting, Git, AWS (basics).
+Likely gaps: REST APIs and FastAPI/Django in production, PostgreSQL, Docker/Kubernetes, Redis, AWS depth. Building a microservices monitoring platform (FastAPI, Kafka, MySQL).
 
 ## Tab: akanksha-java (Akanksha, Java backend roles)
 
-Java Backend Developer, nearly 3 years (since Feb 2024; search for roles asking up to 4 years). Software Developer, Harij Softech, Gurugram (Nov 2024 to now); Junior Software Developer, Paymonk, Noida (Feb 2024 to Nov 2024).
+Java Backend Developer, 3+ years (since May 2023; search for roles asking up to 4 years). Software Developer, Harij Softech, Gurugram (Nov 2024 to now); Junior Software Developer, Paymonk, Noida (May 2023 to Nov 2024).
 B.Tech IT, RKGIT Ghaziabad, 2023. Cities: Gurugram, Noida, Delhi NCR, Bengaluru, or remote.
 
 Strengths to lead with:

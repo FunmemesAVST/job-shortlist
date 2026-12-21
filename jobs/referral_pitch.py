@@ -10,9 +10,9 @@ Existing pitches are kept unless you pass --redo.
 import json, re, sys
 
 INTRO = {
-    "shreyash-networking": "I'm a Python engineer with nearly 3 years at Benison Technologies building SD-WAN device software on OpenWrt.",
-    "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Benison Technologies.",
-    "akanksha-java": "I'm a Java backend developer with nearly 3 years building Spring Boot microservices.",
+    "shreyash-networking": "I'm a Python engineer with nearly 3 years at Nirad Networks building SD-WAN device software on OpenWrt.",
+    "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Nirad Networks.",
+    "akanksha-java": "I'm a Java backend developer with 3+ years building Spring Boot microservices.",
 }
 
 # (fact, keywords, base priority). Facts come from jobs/profiles.md only.
@@ -27,13 +27,13 @@ SHREYASH = [
      ["kafka", "event", "stream", "async", "message", "queue", "real-time", "realtime", "cloud", "microservice", "pub/sub"], 2.2),
     ("I built a configuration management service that applies centrally pushed config at runtime, with backup and auto-restore.",
      ["automation", "configuration", "config", "ansible", "devops", "deploy", "netconf", "orchestrat", "provisioning"], 1.5),
-    ("I tracked down a restart deadlock between two services and cut recovery from over a minute to a few seconds.",
-     ["debug", "troubleshoot", "linux", "performance", "systems", "root cause", "incident", "concurren"], 1.2),
+    ("I scaled our secure tunnel setup to 6,000 tunnels by bringing them up in batches and optimizing the startup scripts.",
+     ["scale", "scalab", "performance", "throughput", "batch", "high volume", "large-scale", "optimi", "linux", "systems", "concurren"], 1.5),
     ("I designed a Python Hardware Abstraction Layer with modular handlers, threading and caching, used across 20+ hardware models.",
      ["design pattern", "architect", "oop", "object-oriented", "hardware", "embedded", "device", "multithread", "thread", "system software", "firmware"], 1.4),
     ("I've worked on multi-WAN failover, 4G/5G (464XLAT), VLANs, bonding and QoS on OpenWrt.",
      ["wan", "5g", "4g", "lte", "telecom", "vlan", "qos", "switching", "l2", "ethernet", "openwrt", "wireless", "wi-fi", "wifi"], 1.3),
-    ("I've delivered end to end across web UI, backend APIs and device services, with 100+ features shipped and 275+ bugs fixed.",
+    ("I own features end to end, from the web UI to the device services, and have brought up 20+ hardware models.",
      ["backend", "api", "rest", "saas", "product", "web", "django", "fastapi", "flask", "full stack", "end-to-end", "end to end"], 1.6),
 ]
 AKANKSHA = [
@@ -78,8 +78,8 @@ def pitch_for(job):
         scored.append((score, -i, fact))
     top = [f for _, _, f in sorted(scored, reverse=True)[:2]]
     extra = ""
-    if tab == "shreyash-backend" and re.search(r"fastapi|postgres", text):
-        extra = " I'm also building a FastAPI + PostgreSQL project to strengthen that side."
+    if tab == "shreyash-backend" and re.search(r"fastapi|microservice", text):
+        extra = " I'm also building a microservices project with FastAPI, Kafka and MySQL."
     return INTRO[tab] + " " + " ".join(top) + extra
 
 

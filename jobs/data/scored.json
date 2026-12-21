@@ -9779,7 +9779,7 @@
         "Azure AD / Okta auth",
         "Salary cap 10 LPA"
       ],
-      "message": "Hi Gurudatta, I'm Shreyash, a Python engineer with nearly 3 years at Nirad Networks. I build Python services on Linux with asyncio, Kafka and SQL, and I've shipped device-side features end to end, including IPsec on strongSwan (Employee of the Quarter, Q1 2026). I'd like to apply for the Backend Developer (Python) role. Could you share the client name and the budget range?",
+      "message": "Hi Gurudatta, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I build long-running Python services with asyncio and Kafka, including high-availability services with automatic failover across data centers. I'd like to apply for the Backend Developer (Python) role. Could you share the client name and the budget range?",
       "bullets": [
         "Event-driven Python asyncio service using Kafka to stream security alerts to the cloud, with TLS/mTLS, automatic rollback and data-center failover",
         "Cut a service-restart deadlock's recovery from over a minute to a few seconds",

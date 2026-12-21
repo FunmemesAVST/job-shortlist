@@ -34,7 +34,7 @@ Strengths to lead with:
 - End-to-end feature delivery from web UI to device services; 20+ hardware models; unit tests. (Don't mention feature or bug counts, or REST API work.)
 
 Skills: Python, asyncio, multithreading, Kafka (aiokafka), FastAPI, SQL/MySQL, OOP and design patterns, WebSocket, Linux, shell scripting, Git, AWS (basics).
-Likely gaps: REST APIs and FastAPI/Django in production, PostgreSQL, Docker/Kubernetes, Redis, AWS depth. Building a microservices monitoring platform (FastAPI, Kafka, MySQL).
+Likely gaps: REST APIs and FastAPI/Django in production, PostgreSQL, Docker/Kubernetes, Redis, AWS depth. Never mention personal or side projects in messages or pitches: write as an experienced engineer, using work experience only.
 
 ## Tab: akanksha-java (Akanksha, Java backend roles)
 

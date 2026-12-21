@@ -81,9 +81,7 @@ def pitch_for(job):
             score -= 3  # networking-only facts don't help a generic backend role
         scored.append((score, -i, fact))
     top = [f for _, _, f in sorted(scored, reverse=True)[:2]]
-    extra = ""
-    if tab == "shreyash-backend" and re.search(r"fastapi|microservice", text):
-        extra = " I'm also building a microservices project with FastAPI, Kafka and MySQL."
+    extra = ""  # no personal-project line in emails (Shreyash, Dec 21)
     return INTRO[tab] + " " + " ".join(top) + extra
 
 

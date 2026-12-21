@@ -42,13 +42,15 @@ Java Backend Developer, 3+ years (since May 2023; search for roles asking up to 
 B.Tech IT, RKGIT Ghaziabad, 2023. Cities: Gurugram, Noida, Delhi NCR, Bengaluru, or remote.
 
 Strengths to lead with:
-- Fintech payments APIs at Paymonk: AEPS, BBPS, DMT, recharge, Aadhaar Pay, wallet-to-bank payout, B2B and B2C; real-time AEPS with live document capture cut fraud risk 25%.
-- JWT, RBAC across a multi-tier hierarchy, Redis session caching; hierarchical commission distribution; reconciliation reports.
-- Kafka for asynchronous transaction-status updates and SMS/email notifications at Paymonk.
-- Refactor with generics and design patterns cut technical debt 70% (at Paymonk).
-- Factory audit and compliance platform: audit lifecycle APIs, versioned template builder, corrective action plans, Draft-Review-Approval workflows.
-- Batch and notification engine with Spring Batch/scheduling, off-peak jobs cut system load 30%, real-time alerts reducing SLA breaches.
-- Supplier platform: parameter-driven calculation engine cut manual calculations 80%; AI-extracted finance data and signature matching (Spring AI, RAG).
+- Harij Softech (client kept confidential: say "a European retail client", never the name): helped design and build a central Factory Audit platform (Angular PWA) that replaced several third-party audit systems; Spring Boot APIs for the full audit lifecycle (booking, auditor assignment, automated scoring and grading, Draft-Review-Approval workflows).
+- Configurable Audit Template Builder (versioned, section-based) and automated Corrective Action Plans with severity-based deadlines and escalation.
+- Zero Tolerance Violation workflow and a tool converting third-party audit reports (SLCP, BSCI, ICS) into one internal scoring framework.
+- Parameter-driven calculation engine for dynamic finance rules on AI-extracted supplier data: manual calculations down 80%.
+- Supplier onboarding and approval APIs (PostgreSQL, Hibernate), JSON-driven dynamic forms by business type and country, AI-based signature matching.
+- Off-peak batch scheduling with transactional safeguards and audit/delivery logging: system load down 30%; Admin Identity API polled 24 times a day (onboarding lag near zero); real-time email and in-app alerts for approvals, TAT deadlines and expiring fields.
+- Paymonk: high-availability REST APIs for AEPS, BBPS, DMT, recharge, Aadhaar Pay and wallet-to-bank payouts, B2B and B2C; real-time AEPS with live document capture cut fraud risk 25%.
+- JWT auth, RBAC across a multi-level user hierarchy, Redis session caching; hierarchical commission distribution with real-time payouts; CRON reconciliation reports; API testing with Postman.
+- Refactored the legacy codebase with generics and design patterns: technical debt down 70% (Paymonk).
 
-Skills: Java 17/11/8, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, Spring Batch, microservices, REST, JWT, RBAC, MySQL, PostgreSQL, Redis, Kafka, Docker, GCP Cloud Storage, Maven, Git, HLD/LLD, design patterns.
-Likely gaps: Kubernetes, AWS, Kafka at scale in production, system design at high scale.
+Skills: Java 17, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, Spring Batch, microservices, REST APIs, Kafka, MySQL, PostgreSQL, Redis, Spring AI, RAG, vector DBs, AWS, Git, Maven, Swagger, design patterns.
+Likely gaps: Kubernetes, Docker in production, AWS depth, Kafka at scale in production, high-scale system design.

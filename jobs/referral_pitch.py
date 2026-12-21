@@ -37,20 +37,24 @@ SHREYASH = [
      ["backend", "api", "rest", "saas", "product", "web", "django", "fastapi", "flask", "full stack", "end-to-end", "end to end"], 1.6),
 ]
 AKANKSHA = [
-    ("At Paymonk I built fintech payment APIs (AEPS, BBPS, DMT, payouts), including real-time AEPS with live document capture that cut fraud risk by 25%.",
+    ("At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%.",
      ["payment", "fintech", "bank", "financ", "upi", "transaction", "wallet", "lending", "loan", "billing", "trade", "trading", "market", "insurance", "credit", "risk"], 3),
-    ("At Harij Softech I work on an audit and compliance platform: audit lifecycle APIs, a versioned template builder and Draft-Review-Approval workflows.",
-     ["microservice", "workflow", "enterprise", "compliance", "saas", "platform", "spring boot", "springboot", "rest"], 2.5),
-    ("I implemented JWT auth and RBAC across a multi-tier user hierarchy, with Redis session caching.",
+    ("At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows.",
+     ["microservice", "workflow", "enterprise", "compliance", "saas", "platform", "spring boot", "springboot", "rest", "audit", "retail", "supply"], 2.6),
+    ("I built supplier onboarding and approval APIs on PostgreSQL and Hibernate, with JSON-driven dynamic forms by business type and country.",
+     ["postgres", "hibernate", "jpa", "onboarding", "form", "database", "sql", "crud", "api"], 1.7),
+    ("I implemented JWT auth and RBAC across a multi-level user hierarchy, with Redis session caching.",
      ["security", "auth", "jwt", "redis", "cach", "oauth", "identity", "access", "spring security"], 1.8),
-    ("I built a Spring Batch and scheduling engine whose off-peak jobs cut system load by 30%.",
+    ("I scheduled heavy batch jobs off-peak with transactional safeguards and audit logging, cutting system load by 30%.",
      ["batch", "schedul", "data", "etl", "performance", "scale", "scalab", "throughput", "job"], 1.6),
-    ("I've used Spring AI with RAG to extract finance data from documents.",
+    ("My parameter-driven calculation engine for finance rules cut manual calculations by 80%.",
+     ["supply chain", "analytics", "calculation", "pricing", "rules engine", "rule engine", "automation", "finance"], 1.2),
+    ("I've used Spring AI with RAG to process AI-extracted supplier data and match signatures.",
      ["ai", "genai", "llm", "rag", "machine learning", " ml ", "agent"], 1.0),
     ("A refactor I led with generics and design patterns cut our technical debt by 70%.",
      ["design pattern", "clean code", "code quality", "lld", "oop", "refactor", "best practice", "senior"], 1.2),
-    ("My parameter-driven calculation engine cut manual calculations by 80%.",
-     ["supply chain", "analytics", "calculation", "pricing", "rules engine", "automation"], 1.0),
+    ("I built real-time email and in-app alerts for approvals and deadlines, and hierarchical commission payouts in real time.",
+     ["notification", "alert", "real-time", "realtime", "event", "kafka", "messag"], 1.0),
 ]
 FACTS = {"shreyash-networking": SHREYASH, "shreyash-backend": SHREYASH, "akanksha-java": AKANKSHA}
 

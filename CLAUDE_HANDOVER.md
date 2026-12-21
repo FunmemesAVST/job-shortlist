@@ -120,7 +120,7 @@ Use **Run workflow** (Actions → Daily jobs), never **Re-run** on an old run.
 
 - **Shreyash, networking:** "Hi, I'm Shreyash, a Python engineer with nearly 3 years at Nirad Networks building SD-WAN device software on OpenWrt. I delivered our end-to-end IPsec feature on strongSwan (Employee of the Quarter, Q1 2026) and built BGP/BFD over IPsec with FRR, with sub-second failover. I'd love to be considered for the {role} role at {company}. Could we have a quick chat, or could you refer me?"
 - **Shreyash, backend:** "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the {role} role at {company} and would value a quick chat or a referral."
-- **Akanksha:** "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot microservices. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, and at Harij Softech I build audit-workflow and Spring Batch services for a European client. I'd love to be considered for the {role} role at {company}. Could we connect, or could you refer me?"
+- **Akanksha:** "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the {role} role at {company}. Could we connect, or could you refer me?"
 
 Only use facts from `profiles.md`. Never exaggerate numbers or invent skills.
 

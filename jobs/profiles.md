@@ -22,19 +22,19 @@ Likely gaps: C/C++ for data-plane roles, CCNP-style enterprise networking, Ansib
 
 ## Tab: shreyash-backend (Shreyash, Python backend roles)
 
-Summary: Software Engineer with nearly 3 years building backend services and system software in Python.
+Summary: Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services.
+Write messages in backend language: services, events, failover, scale, design. Avoid device, hardware, firmware, OpenWrt and networking-protocol wording on this tab. Never mention personal or side projects, or feature/bug counts.
 
 Strengths to lead with:
-- Event-driven Python asyncio service using Kafka to stream security alerts to the cloud and apply verified rule updates, with TLS/mTLS, automatic rollback and data-center failover.
-- HAL with modular handler architecture, threading and caching of stable attributes.
-- Singleton Feature Manager backed by a cached JSON capability config; new device variants became a config change.
-- HA in Python: health monitoring, status sync, automated primary/DR failover and failback across data centers.
-- Configuration management service applying centrally pushed config at runtime, with backup and auto-restore.
-- Scaled secure connection setup to 6,000 connections with batched bring-up and optimized scripts.
-- End-to-end feature delivery from web UI to device services; 20+ hardware models; unit tests. (Don't mention feature or bug counts, or REST API work.)
+- Event-driven Python service with asyncio and Kafka: streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback, and data-center failover.
+- High-availability services in Python: health checks, state sync, automatic failover and failback across data centers.
+- Configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore.
+- Scaled connection setup to 6,000 concurrent secure connections with batching and optimized scripts.
+- Modular, factory-based abstraction layer and a singleton feature manager backed by a cached JSON config: new variants became a config change.
+- Daily asyncio and multithreading in long-running services; owns features end to end, from design to release.
 
 Skills: Python, asyncio, multithreading, Kafka (aiokafka), FastAPI, SQL/MySQL, OOP and design patterns, WebSocket, Linux, shell scripting, Git, AWS (basics).
-Likely gaps: REST APIs and FastAPI/Django in production, PostgreSQL, Docker/Kubernetes, Redis, AWS depth. Never mention personal or side projects in messages or pitches: write as an experienced engineer, using work experience only.
+Likely gaps: REST APIs and FastAPI/Django in production, PostgreSQL, Docker/Kubernetes, Redis, AWS depth.
 
 ## Tab: akanksha-java (Akanksha, Java backend roles)
 

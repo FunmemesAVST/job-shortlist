@@ -11,7 +11,7 @@ import json, re, sys
 
 INTRO = {
     "shreyash-networking": "I'm a Python engineer with nearly 3 years at Nirad Networks building SD-WAN device software on OpenWrt.",
-    "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Nirad Networks.",
+    "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services.",
     "akanksha-java": "I'm a Java backend developer with 3+ years building Spring Boot microservices.",
 }
 
@@ -56,7 +56,24 @@ AKANKSHA = [
     ("I built real-time email and in-app alerts for approvals and deadlines, and hierarchical commission payouts in real time.",
      ["notification", "alert", "real-time", "realtime", "event", "kafka", "messag"], 1.0),
 ]
-FACTS = {"shreyash-networking": SHREYASH, "shreyash-backend": SHREYASH, "akanksha-java": AKANKSHA}
+# Backend tab: same work, written in backend terms (no device / hardware wording).
+SHREYASH_BACKEND = [
+    ("I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback.",
+     ["kafka", "event", "stream", "async", "message", "queue", "real-time", "realtime", "cloud", "microservice", "pub/sub", "backend"], 3),
+    ("I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers.",
+     ["availability", "reliab", "sre", "failover", "infrastructure", "distributed", "resilien", "production", "uptime", "platform", "scal"], 2.4),
+    ("I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails.",
+     ["configuration", "config", "automation", "devops", "deploy", "orchestrat", "platform", "service"], 1.6),
+    ("I scaled connection setup to 6,000 concurrent secure connections by batching the work and optimizing the startup scripts.",
+     ["scale", "scalab", "performance", "throughput", "batch", "high volume", "large-scale", "optimi", "concurren", "linux"], 1.8),
+    ("I designed a modular, factory-based abstraction layer and a singleton feature manager with a cached JSON config, so adding new variants became a config change instead of code.",
+     ["design pattern", "architect", "oop", "object-oriented", "clean code", "lld", "maintainab", "refactor", "solid"], 1.7),
+    ("I work with asyncio and multithreading every day in long-running Python services.",
+     ["multithread", "thread", "concurren", "async", "parallel", "gil", "multiprocess"], 1.3),
+    ("I own features end to end, from design and code to testing and release.",
+     ["end-to-end", "end to end", "ownership", "product", "full stack", "deliver", "agile"], 1.0),
+]
+FACTS = {"shreyash-networking": SHREYASH, "shreyash-backend": SHREYASH_BACKEND, "akanksha-java": AKANKSHA}
 
 
 def hits(text, kws):

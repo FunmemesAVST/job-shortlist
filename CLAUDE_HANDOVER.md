@@ -195,3 +195,6 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 - At Shreyash's request the workflow's own `schedule:` (cron 3:17 PM IST, often hours late) is commented out in `.github/workflows/daily-jobs.yml`.
 - The daily search now starts **only** from the 12:30 PM Claude scheduled task (push to `.github/run-request`), or manually with "Run workflow" in the Actions tab. If the task doesn't fire one day, there is no search that day unless someone runs it by hand.
 - To turn the backup back on: uncomment the two `schedule` lines.
+
+## Networking tabs paused (Dec 22, 2026)
+Shreyash asked to stop his networking search: no good networking jobs were coming. The tabs `shreyash-networking`, `shreyash-networking-posts` and their two raw data tabs were moved from `tabs` into `paused_tabs` in `jobs/config.json`, so the fetch, the daily review and the site no longer use them. Their settings and old reviews in `scored.json` are kept. To restart, move them back into `tabs`.

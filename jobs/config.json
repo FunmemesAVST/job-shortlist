@@ -1,12 +1,12 @@
 {
   "settings": {
     "keep_days": 7,
-    "max_new_per_tab_per_day": 25,
+    "max_new_per_tab_per_day": 40,
     "jobspy_sites": [
       "linkedin",
       "indeed"
     ],
-    "jobspy_results_per_city": 10,
+    "jobspy_results_per_city": 15,
     "hours_old": 24,
     "naukri_actor": "chronometrica/naukri-jobs-scraper",
     "naukri_posted_within_days": "1",
@@ -342,7 +342,7 @@
       "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
       "apify_token_env": "APIFY_TOKEN_AKANKSHA",
       "posts_token_env": "APIFY_TOKEN_AKANKSHA_POSTS",
-      "max_posts_per_query": 4,
+      "max_posts_per_query": 5,
       "post_queries": [
         "hiring java developer gurugram",
         "hiring java developer noida",

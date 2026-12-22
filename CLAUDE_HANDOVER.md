@@ -195,3 +195,8 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 
 ## Networking search removed (Dec 22, 2026)
 Shreyash asked to remove his networking search completely: he will look for networking jobs himself. The tabs `shreyash-networking`, `shreyash-networking-posts` and their raw data tabs, their profile in `profiles.md`, their pitch facts, and their old reviews in `scored.json` were deleted. Older notes above that mention them are history only. Only `shreyash-backend`, `shreyash-backend-posts`, `akanksha-java` and `akanksha-java-posts` (plus raw data tabs) remain. The Apify secret `APIFY_TOKEN_SHREYASH_NET_POSTS` is no longer used.
+
+## Limits raised (Dec 22, 2026)
+- `max_new_per_tab_per_day` 25 → 40 (how many new jobs per tab reach the site and the review each day).
+- `jobspy_results_per_city` 10 → 15 (LinkedIn + Indeed via JobSpy, free; watch for more LinkedIn 429 blocks).
+- `akanksha-java-posts.max_posts_per_query` 4 → 5 (18 queries → up to 90 posts/day, about $0.18 max per run at $0.002/post). Her posts token is on Apify's free plan ($5/month, billing cycle resets around the 21st); December usage was about $1.81 by Dec 22, so ~$0.11/day; expected now ~$4/month. If it gets close to $5, drop back to 4.

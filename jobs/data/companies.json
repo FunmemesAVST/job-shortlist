@@ -1,424 +1,1222 @@
 {
-  "note": "Company profiles shown on job cards. Key = normalized company name (see CLAUDE_HANDOVER 'Company info'). Filled by the daily review with web search.",
+  "note": "Company profiles shown on job cards ('About the company'). Key = normalized company name, see CLAUDE_HANDOVER 'Company info'. Filled by the daily review using web search. Never invent facts.",
   "companies": {
     "10decoders": {
       "name": "10decoders",
-      "what": "Chennai-based custom software development and IT staff augmentation firm; builds web, mobile and cloud apps (often microservices) for clients, mainly in healthcare and fintech.",
-      "type": "Services (IT consulting, staff augmentation)",
-      "size": "About 100–250 people",
+      "what": "Chennai software services company that builds custom web, mobile and cloud apps for clients, and supplies developers to client teams (staff augmentation). Most clients are US/Canada startups in healthcare and fintech.",
+      "type": "Services (IT consulting + staff augmentation)",
+      "industry": "Custom software development",
+      "founded": "2015",
       "hq": "Chennai, India",
+      "india": "Chennai, Madurai, Trichy; also Florida, USA",
+      "size": "About 150 people",
+      "funding": "Private, bootstrapped",
+      "products": [
+        "Custom app development (backend, frontend, mobile)",
+        "Staff augmentation (developers placed in client teams)",
+        "Cloud and low-code projects"
+      ],
+      "customers": "Small and mid-size companies, mainly US/Canada startups in healthcare and fintech (clients listed include M2P and Shift).",
+      "tech": "Node.js, React, Java, MongoDB, SQL, Azure, AWS, microservices, CI/CD",
+      "ratings": [
+        {
+          "site": "Clutch (client reviews)",
+          "value": "4.9",
+          "reviews": 7,
+          "url": "https://clutch.co/profile/10decoders"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Client reviews mention staff turnover",
+        "You may be placed on a client's project rather than an in-house product"
+      ],
       "website": "https://10decoders.com",
-      "source": "https://themanifest.com/company/10decoders",
+      "sources": [
+        "https://techreviewer.co/companies/10decoders-consultancy-services-pvt-ltd",
+        "https://clutch.co/profile/10decoders",
+        "https://www.designrush.com/agency/profile/10decoders-consultancy-services-pvt-ltd"
+      ],
       "checked": "2026-12-22"
     },
     "aliqan services": {
       "name": "Aliqan Services",
-      "what": "Small Delhi-NCR IT firm offering staff augmentation, software, web and mobile development and digital marketing. Likely placing people at client companies.",
+      "what": "Small Delhi-NCR IT firm (Aliqan Technologies, founded around 2014–15 by Iftkhar Ali, ex-HCL/TCS) doing web, mobile and game development, digital marketing and IT staff augmentation. Jobs it posts are often for placement at client companies.",
       "type": "Services / staffing",
-      "size": "Small (about 11–50)",
+      "industry": "IT services and staff augmentation",
+      "founded": "2014–2015",
       "hq": "New Delhi, India",
+      "india": "Delhi NCR",
+      "size": "Small (about 11–50)",
+      "funding": "Private",
+      "products": [
+        "Staff augmentation",
+        "Web and mobile app development",
+        "Digital marketing",
+        "Testing services"
+      ],
+      "customers": "Says its clients have included HCL, Wipro and Shiv Nadar University.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Mostly staffing: ask which client company you would actually work for, and whether the role is permanent or contract"
+      ],
       "website": "",
-      "source": "https://www.cbinsights.com/company/aliqan-technologies",
+      "sources": [
+        "https://www.cbinsights.com/company/aliqan-technologies",
+        "https://m.indiamart.com/aliqan-services/testimonial.html"
+      ],
       "checked": "2026-12-22"
     },
     "amanzi consulting": {
       "name": "Amanzi Consulting",
-      "what": "Small Delhi IT consulting and HR/staffing firm (Amanzi Technologies). The actual employer is usually one of its clients.",
+      "what": "Small Delhi IT consulting and HR services firm (Amanzi Technologies Pvt Ltd, founded January 2014). It mainly recruits for client companies.",
       "type": "Staffing / IT consulting",
-      "size": "Small (about 11–25)",
+      "industry": "IT consulting and recruitment",
+      "founded": "2014",
       "hq": "New Delhi, India",
+      "india": "New Delhi",
+      "size": "Small (about 11–25)",
+      "funding": "Private",
+      "products": [
+        "IT consulting",
+        "HR and recruitment services"
+      ],
+      "customers": "Small, medium and large businesses (not named).",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Recruiter, not the real employer: ask for the client company's name before sharing documents"
+      ],
       "website": "",
-      "source": "https://m.indiamart.com/amanzi-technologies/aboutus.html",
+      "sources": [
+        "https://m.indiamart.com/amanzi-technologies/aboutus.html",
+        "https://www.expertia.ai/amanzitechnologies"
+      ],
       "checked": "2026-12-22"
     },
     "arise techglobal": {
       "name": "Arise TechGlobal",
-      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
-      "type": "Unknown",
-      "size": "Unknown",
-      "hq": "Unknown",
-      "website": "",
-      "source": "",
+      "what": "Hyderabad IT staffing and talent firm (Arise TechGlobal Pvt Ltd, part of the Arise Global group). It hires for client companies, especially Global Capability Centres (GCCs), often on contract.",
+      "type": "Staffing / recruitment agency",
+      "industry": "IT staffing for GCCs and enterprises",
+      "founded": "Arise group offshore development since about 2010",
+      "hq": "Hyderabad, India",
+      "india": "Hyderabad, Bengaluru, Mumbai (recruiters)",
+      "size": "Small to mid-size",
+      "funding": "Private",
+      "products": [
+        "IT staffing (contract and permanent)",
+        "Talent solutions for GCCs"
+      ],
+      "customers": "Enterprises and GCCs (not named publicly).",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Many roles are contract: confirm the real employer, contract vs permanent, and who pays your salary"
+      ],
+      "website": "https://arisegs.com",
+      "sources": [
+        "https://in.linkedin.com/company/arisegs",
+        "https://www.linkedin.com/in/l-madhavi/"
+      ],
       "checked": "2026-12-22"
     },
     "cambium networks": {
       "name": "Cambium Networks",
-      "what": "US company making wireless networking equipment (fixed wireless, Wi-Fi, switches) with cloud management software; has an engineering centre in Bengaluru.",
+      "what": "US maker of wireless networking gear (fixed wireless broadband, enterprise Wi-Fi, switches) with cloud management software, and an engineering team in Bengaluru.",
       "type": "Product (networking hardware + cloud software)",
-      "size": "Mid-size, listed in the US",
-      "hq": "Rolling Meadows, Illinois, USA",
+      "industry": "Networking / telecom equipment",
+      "founded": "2011",
+      "hq": "Illinois, USA",
+      "india": "Bengaluru (engineering)",
+      "size": "About 500–1,000 (before 2026 restructuring)",
+      "funding": "Was listed on NASDAQ (CMBM); delisted in 2026",
+      "products": [
+        "Fixed wireless (point-to-multipoint) radios",
+        "Enterprise Wi-Fi and switches",
+        "cnMaestro cloud management"
+      ],
+      "customers": "Internet service providers, enterprises, governments.",
+      "tech": "Embedded Linux, WLAN, C/C++, cloud",
+      "ratings": [],
+      "news": [
+        "Mar 2026: delisted from NASDAQ",
+        "Sep 2026: entered administration; fixed-wireless lines sold to Airspan, the rest bought by Univastu India",
+        "Dec 2026: appointed an India-based Chief Product & Technology Officer for Enterprise ('Cambium 2.0')"
+      ],
+      "watch": [
+        "Big ownership change in 2026: ask about team stability, funding and the new owner before joining"
+      ],
       "website": "https://www.cambiumnetworks.com",
-      "source": "",
+      "sources": [
+        "https://www.abiresearch.com/market-research/insight/7788687-collapse-of-cambium-networks-should-come-a",
+        "https://cambiumnetworks.gcs-web.com/news-releases",
+        "https://www.cambiumnetworks.com/products/video-surveillance-cctv/?lang=it"
+      ],
       "checked": "2026-12-22"
     },
     "ciena": {
       "name": "Ciena",
-      "what": "Large US networking company: optical networking systems, routing and network automation software used by telecom operators and cloud providers. Big R&D centre in India.",
+      "what": "Large US networking company. It makes optical networking systems (the equipment that carries internet traffic over fibre), routing gear, and network automation software (Blue Planet) used by telecom operators, cloud providers and governments.",
       "type": "Product (networking)",
-      "size": "Large, listed (NYSE)",
+      "industry": "Optical networking / telecom",
+      "founded": "1992",
       "hq": "Hanover, Maryland, USA",
+      "india": "Gurugram and Bengaluru (large R&D centres)",
+      "size": "Large (thousands of employees)",
+      "funding": "Listed (NYSE: CIEN)",
+      "products": [
+        "Optical transport platforms (WaveLogic, 6500)",
+        "Routing and switching",
+        "Blue Planet automation software"
+      ],
+      "customers": "Telecom operators, hyperscale cloud companies, governments.",
+      "tech": "C/C++, Java, Python, embedded systems, networking protocols",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.ciena.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "cisco": {
       "name": "Cisco",
-      "what": "One of the world's largest networking and security companies (routers, switches, security, Webex, Splunk). Large engineering presence in Bengaluru.",
+      "what": "One of the world's biggest networking and security companies: routers, switches, Wi-Fi (Meraki), firewalls and security software, Webex, and Splunk observability. Its Bengaluru campus is one of its biggest outside the US.",
       "type": "Product (networking, security, software)",
-      "size": "Very large, listed (NASDAQ)",
+      "industry": "Networking and cybersecurity",
+      "founded": "1984",
       "hq": "San Jose, California, USA",
+      "india": "Bengaluru (large campus), also Pune, Chennai, Gurugram",
+      "size": "Very large",
+      "funding": "Listed (NASDAQ: CSCO)",
+      "products": [
+        "Routers and switches",
+        "Security (firewalls, zero trust)",
+        "Meraki cloud networking",
+        "Webex",
+        "Splunk"
+      ],
+      "customers": "Enterprises, service providers, governments worldwide.",
+      "tech": "C, Python, Go, Java, networking protocols",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.cisco.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "citi": {
       "name": "Citi",
-      "what": "Global bank (Citigroup). Hires many Java developers in its India technology centres (Pune, Chennai, Bengaluru, Gurugram) for banking platforms.",
+      "what": "Global bank (Citigroup). Its India technology centres build and run the bank's trading, payments, cards and banking platforms, so developer roles here are in-house banking tech, often Java.",
       "type": "Bank (in-house technology)",
-      "size": "Very large, listed (NYSE)",
+      "industry": "Banking / financial services",
+      "founded": "1812",
       "hq": "New York, USA",
+      "india": "Pune, Chennai, Mumbai, Bengaluru, Gurugram",
+      "size": "Very large",
+      "funding": "Listed (NYSE: C)",
+      "products": [
+        "Trading and markets platforms",
+        "Payments and treasury services",
+        "Retail banking and cards"
+      ],
+      "customers": "Corporates, institutions and retail customers worldwide.",
+      "tech": "Java, Spring, Kafka, Oracle, cloud",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.citigroup.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "coditation systems": {
       "name": "Coditation Systems",
-      "what": "Pune software engineering firm (founded 2016) that builds SaaS products, data and AI solutions for client companies, mostly in the US. Self-funded.",
+      "what": "Pune software engineering firm that builds SaaS products, data platforms and AI solutions for client companies, mostly US startups and mid-size firms. Self-funded.",
       "type": "Services (product engineering for clients)",
-      "size": "About 50–250 people",
+      "industry": "Software product engineering / data and AI",
+      "founded": "2016",
       "hq": "Pune, India (also Foster City, USA)",
+      "india": "Pune",
+      "size": "About 50–250 people",
+      "funding": "Private, bootstrapped",
+      "products": [
+        "SaaS product development",
+        "Data engineering and analytics",
+        "AI/ML solutions"
+      ],
+      "customers": "Mostly small and mid-market companies (clients in IT and e-commerce).",
+      "tech": "Python, React, data and AI tooling",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.0",
+          "reviews": 36,
+          "url": "https://ambitionbox.com/overview/coditation-systems-overview"
+        },
+        {
+          "site": "Glassdoor",
+          "value": "4.4",
+          "reviews": 89,
+          "url": "https://www.glassdoor.com/Reviews/Coditation-Systems-Reviews-E1691427.htm"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "AmbitionBox reviewers rate salary and promotions lowest"
+      ],
       "website": "https://www.coditation.com",
-      "source": "https://linkedin.com/company/coditation-systems",
+      "sources": [
+        "https://ambitionbox.com/overview/coditation-systems-overview",
+        "https://clutch.co/profile/coditation-systems"
+      ],
       "checked": "2026-12-22"
     },
     "crisil": {
       "name": "Crisil",
-      "what": "Indian ratings, research and analytics company, majority-owned by S&P Global. Tech teams build risk, analytics and data platforms.",
+      "what": "Indian ratings, research and analytics company, majority-owned by S&P Global. It rates company debt, publishes research, and sells risk and analytics tools to banks; tech teams build these data and analytics platforms.",
       "type": "Product / analytics (financial services)",
-      "size": "Large, listed (NSE/BSE)",
+      "industry": "Credit ratings, research, risk analytics",
+      "founded": "1987",
       "hq": "Mumbai, India",
+      "india": "Mumbai, Pune, Chennai and more",
+      "size": "Large",
+      "funding": "Listed (NSE/BSE), majority-owned by S&P Global",
+      "products": [
+        "Credit ratings",
+        "Research and benchmarking",
+        "Risk and analytics solutions for banks"
+      ],
+      "customers": "Banks, investors, corporates, governments.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.crisil.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "digit insurance": {
       "name": "Digit Insurance",
-      "what": "Go Digit General Insurance: digital-first general insurance company (motor, health, travel) built on its own tech platform.",
+      "what": "Go Digit General Insurance: a digital-first general insurer (car, bike, health, travel, property) that runs on its own cloud-based tech platform.",
       "type": "Product (insurtech)",
-      "size": "Large, listed (NSE/BSE)",
+      "industry": "General insurance",
+      "founded": "2016",
       "hq": "Bengaluru, India",
+      "india": "Bengaluru, Pune and others",
+      "size": "Large",
+      "funding": "Listed (NSE/BSE); backed by Fairfax",
+      "products": [
+        "Motor insurance",
+        "Health insurance",
+        "Travel and property insurance"
+      ],
+      "customers": "Retail customers and businesses across India.",
+      "tech": "Java, cloud (AWS), microservices",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.godigit.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "duruper": {
       "name": "Duruper",
-      "what": "Small company building Duruper.com, a jobs platform for job seekers and recruiters; hiring backend developers in Bengaluru.",
-      "type": "Product (early-stage startup)",
-      "size": "Small",
+      "what": "Bengaluru company behind Duruper.com, a career community and job platform for verified domestic and overseas jobs (oil & gas, construction, IT, healthcare and more). It is backed by Duru Cooperation, a licensed recruitment company.",
+      "type": "Product (job platform) + recruitment",
+      "industry": "HR tech / overseas recruitment",
+      "founded": "2017",
       "hq": "Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "About 60",
+      "funding": "Private, unfunded / angel",
+      "products": [
+        "Duruper.com job platform and dashboard for seekers and recruiters"
+      ],
+      "customers": "Job seekers (especially for overseas jobs) and recruiters.",
+      "tech": "AWS, backend and database work (from their job posts)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Small, early-stage company: ask about team size, product traction and salary stability"
+      ],
       "website": "https://duruper.com",
-      "source": "https://www.talentmate.com/jobs/india/Bengaluru/backend-developer/2608-5315-83",
+      "sources": [
+        "https://village.ai/company/duruper",
+        "https://bossjob.com/company/duru-cooperation-private-limited-89193",
+        "https://www.talentmate.com/jobs/india/Bengaluru/backend-developer/2608-5315-83"
+      ],
       "checked": "2026-12-22"
     },
     "fleetx": {
       "name": "Fleetx",
-      "what": "Gurugram SaaS company that makes fleet management and logistics software (GPS tracking, trip and fuel analytics) for transport companies.",
+      "what": "Gurugram SaaS company that makes AI and IoT-based fleet and logistics software: vehicle tracking devices plus software for trips, fuel, maintenance, compliance, invoicing and drivers.",
       "type": "Product (SaaS, logistics)",
-      "size": "Mid-size startup",
+      "industry": "Fleet management / logistics tech",
+      "founded": "2017",
       "hq": "Gurugram, India",
+      "india": "Gurugram",
+      "size": "About 600",
+      "funding": "About $40M raised (Series C; investors include BEENEXT)",
+      "products": [
+        "Fleet management system (GPS, sensors, video telematics)",
+        "Transport management and invoicing",
+        "Fuel and maintenance analytics"
+      ],
+      "customers": "Fleet owners, transporters, logistics and manufacturing companies.",
+      "tech": "IoT, big data, AI",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.fleetx.io",
-      "source": "",
+      "sources": [
+        "https://dealroom.co/companies/fleetx/",
+        "https://www.cbinsights.com/company/fleetx/financials"
+      ],
       "checked": "2026-12-22"
     },
     "flodata analytics": {
       "name": "FloData Analytics",
-      "what": "Delhi-based data analytics and IT services firm (founded 2020): geospatial analytics, AI solutions, data automation and web scraping for clients.",
+      "what": "Delhi data and tech services firm (founded 2020) doing data analytics, geospatial/GIS mapping, AI and automation, and full-stack app development for clients. Bootstrapped.",
       "type": "Services (data/AI consulting)",
-      "size": "Small (about 25–50)",
+      "industry": "Data analytics and IT services",
+      "founded": "2020",
       "hq": "New Delhi, India",
+      "india": "Punjabi Bagh, New Delhi",
+      "size": "About 25–50",
+      "funding": "Private, bootstrapped",
+      "products": [
+        "Data automation and web scraping",
+        "GIS mapping and video analytics",
+        "AI workflows",
+        "Web and full-stack app development"
+      ],
+      "customers": "Clients across several industries (not named).",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.3",
+          "reviews": 7,
+          "url": "https://ambitionbox.com/overview/flodata-analytics-overview"
+        },
+        {
+          "site": "Glassdoor",
+          "value": "4.2",
+          "reviews": 16,
+          "url": "https://www.glassdoor.co.in/Overview/Working-at-FloData-Analytics-EI_IE8674820.11,28.htm"
+        }
+      ],
+      "news": [
+        "Hiring a Senior Backend Engineer in Delhi at ₹10–12 LPA (Indeed, Dec 2026)"
+      ],
+      "watch": [
+        "Small company; AmbitionBox reviewers rate salary low"
+      ],
       "website": "https://flodataanalytics.com",
-      "source": "https://village.ai/company/flodata-analytics",
+      "sources": [
+        "https://ambitionbox.com/overview/flodata-analytics-overview",
+        "https://m.indiamart.com/flodata-analytics/aboutus.html",
+        "https://cutshort.io/company/jobs-at-flodata-analytics-18-pbMQasCm",
+        "https://in.indeed.com/cmp/Flodata-Analytics"
+      ],
       "checked": "2026-12-22"
     },
     "gartner": {
       "name": "Gartner",
-      "what": "Global research and advisory company. Its tech teams build the products clients use to read research and benchmark data.",
+      "what": "Global research and advisory company that sells research and expert advice to executives. Its tech teams build the digital products clients use (research platform, data and benchmarking tools).",
       "type": "Product / research (in-house tech)",
-      "size": "Very large, listed (NYSE)",
+      "industry": "Research and advisory",
+      "founded": "1979",
       "hq": "Stamford, Connecticut, USA",
+      "india": "Gurugram (large tech and operations centre)",
+      "size": "Very large",
+      "funding": "Listed (NYSE: IT)",
+      "products": [
+        "Research subscriptions",
+        "Conferences",
+        "Peer Insights and benchmarking tools"
+      ],
+      "customers": "Enterprises and IT leaders worldwide.",
+      "tech": "Java, Python, cloud (AWS)",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.gartner.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "idexcel": {
       "name": "Idexcel",
-      "what": "US IT services firm (founded 1998): cloud (AWS) services, cloud-native development, data platforms and AI for clients; has delivery centres in India.",
+      "what": "US IT services company (founded 1998) focused on AWS cloud services, cloud-native app development, data platforms and AI for clients. Its main development centre is in Bengaluru.",
       "type": "Services (IT consulting)",
-      "size": "About 500–1,000 people",
+      "industry": "Cloud and IT services",
+      "founded": "1998",
       "hq": "Herndon, Virginia, USA",
+      "india": "Bengaluru (main, 575+ people), Hyderabad",
+      "size": "About 500–1,000",
+      "funding": "Private",
+      "products": [
+        "AWS cloud migration and managed services",
+        "Cloud-native and app development",
+        "Data and AI"
+      ],
+      "customers": "US enterprises and mid-size firms.",
+      "tech": "AWS, Java, Python, data platforms",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.0",
+          "reviews": 124,
+          "url": "https://ambitionbox.com/overview/idexcel-technologies-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "AmbitionBox rating is below the IT-services average; reviewers rate job security and salary low"
+      ],
       "website": "https://www.idexcel.com",
-      "source": "https://www.cbinsights.com/company/idexcel",
+      "sources": [
+        "https://ambitionbox.com/overview/idexcel-technologies-overview",
+        "https://enosisoutsourcing.com/profile/idexcel"
+      ],
       "checked": "2026-12-22"
     },
     "infosys": {
       "name": "Infosys",
-      "what": "One of India's largest IT services companies: software development, maintenance and consulting for global clients.",
+      "what": "One of India's largest IT services companies: software development, maintenance, cloud and consulting for global clients. It also owns products like Finacle (core banking).",
       "type": "Services (IT services)",
-      "size": "Very large, listed (NSE/NYSE)",
+      "industry": "IT services and consulting",
+      "founded": "1981",
       "hq": "Bengaluru, India",
+      "india": "Bengaluru, Pune, Hyderabad, Chennai, Mysuru and many more",
+      "size": "Very large (300,000+)",
+      "funding": "Listed (NSE/BSE, NYSE: INFY)",
+      "products": [
+        "IT services and consulting",
+        "Finacle banking platform",
+        "Infosys Topaz (AI)"
+      ],
+      "customers": "Large global enterprises.",
+      "tech": "Java, .NET, cloud, SAP and more (depends on project)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Project and tech stack depend on the client; ask which account you would join"
+      ],
       "website": "https://www.infosys.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "ixigo": {
       "name": "ixigo",
-      "what": "Indian travel booking app for trains, flights and buses (Le Travenues Technology); builds its own consumer product.",
+      "what": "Indian travel app for booking trains, flights, buses and hotels (company: Le Travenues Technology). Also owns ConfirmTkt (trains) and AbhiBus (buses). Builds its own consumer product.",
       "type": "Product (consumer travel tech)",
-      "size": "Mid-to-large, listed (NSE/BSE)",
+      "industry": "Online travel",
+      "founded": "2007",
       "hq": "Gurugram, India",
+      "india": "Gurugram, Bengaluru",
+      "size": "Mid-size",
+      "funding": "Listed (NSE/BSE) since 2024",
+      "products": [
+        "ixigo app (trains, flights, buses)",
+        "ConfirmTkt",
+        "AbhiBus"
+      ],
+      "customers": "Indian travellers (mass market).",
+      "tech": "Java, Node.js, Python, Android/iOS, AWS",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.ixigo.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "jpmorganchase": {
       "name": "JPMorganChase",
-      "what": "Global bank. Its India technology centres (Bengaluru, Mumbai, Hyderabad) build trading, payments and banking platforms, often in Java.",
+      "what": "Global bank. Its India technology centres build trading, payments, risk and banking platforms used across the bank. Developer roles are in-house banking tech, mostly Java and Python.",
       "type": "Bank (in-house technology)",
-      "size": "Very large, listed (NYSE)",
+      "industry": "Banking / financial services",
+      "founded": "1799 (as Manhattan Company)",
       "hq": "New York, USA",
+      "india": "Bengaluru, Mumbai, Hyderabad",
+      "size": "Very large",
+      "funding": "Listed (NYSE: JPM)",
+      "products": [
+        "Investment banking and markets tech",
+        "Payments",
+        "Consumer banking (Chase)"
+      ],
+      "customers": "Corporates, institutions, retail customers.",
+      "tech": "Java, Spring, Python, Kafka, AWS",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.jpmorganchase.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "konrad": {
       "name": "Konrad",
-      "what": "Konrad Group: digital agency that builds web and mobile apps and digital products for client companies.",
+      "what": "Konrad Group: a digital consultancy/agency that designs and builds web and mobile apps and digital products for big clients. It has an office in Gurugram.",
       "type": "Services (digital agency)",
-      "size": "Mid-size",
-      "hq": "Toronto, Canada",
+      "industry": "Digital product consulting",
+      "founded": "2007",
+      "hq": "New York, USA (offices in Toronto, Vancouver, London, Miami, San José)",
+      "india": "Gurugram",
+      "size": "About 400–500",
+      "funding": "Private",
+      "products": [
+        "Digital strategy",
+        "Web and mobile app development",
+        "UX/UI design"
+      ],
+      "customers": "Large brands (named clients include Google, Uber, Oracle, PayPal, Spotify, NYU).",
+      "tech": "Depends on client project",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Client-project work: the tech stack changes by project"
+      ],
       "website": "https://www.konrad.com",
-      "source": "",
+      "sources": [
+        "https://builtin.com/company/konrad-group",
+        "https://www.designrush.com/agency/profile/konrad-group"
+      ],
       "checked": "2026-12-22"
     },
     "krenai": {
       "name": "Krenai",
-      "what": "Gurugram software company (founded 2016): custom enterprise software, e-commerce platforms and its own attendance product (Hajiri).",
-      "type": "Services + small products",
-      "size": "Small to mid-size (about 40–250)",
+      "what": "Gurugram software company (Krenai Services) building custom enterprise software and e-commerce platforms for clients, plus its own attendance/HR product, Hajiri.",
+      "type": "Services + own product",
+      "industry": "Software development",
+      "founded": "2016–2017",
       "hq": "Gurugram, India",
+      "india": "Gurugram",
+      "size": "Small to mid-size (about 40–250)",
+      "funding": "Private",
+      "products": [
+        "Custom enterprise software",
+        "E-commerce platforms",
+        "Hajiri attendance app"
+      ],
+      "customers": "Small and mid-size businesses.",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.1",
+          "reviews": 10,
+          "url": "https://ambitionbox.com/reviews/krenai-services-reviews"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Reviewers rate skill development high; culture, salary and work-life balance only average"
+      ],
       "website": "https://krenai.com",
-      "source": "https://themanifest.com/company/krenai",
+      "sources": [
+        "https://ambitionbox.com/reviews/krenai-services-reviews",
+        "https://themanifest.com/company/krenai"
+      ],
       "checked": "2026-12-22"
     },
     "larsen and toubro l and t": {
       "name": "Larsen & Toubro (L&T)",
-      "what": "India's largest engineering and construction group. Tech roles are usually in its digital/technology arms building internal and client software.",
+      "what": "India's largest engineering and construction group. Software roles are usually in its tech businesses (L&T-NxT digital, or group companies like LTIMindtree and L&T Technology Services) building internal and client software.",
       "type": "Conglomerate (in-house tech)",
-      "size": "Very large, listed (NSE/BSE)",
+      "industry": "Engineering, construction, technology",
+      "founded": "1938",
       "hq": "Mumbai, India",
+      "india": "Mumbai, Chennai, Bengaluru, Vadodara and many more",
+      "size": "Very large",
+      "funding": "Listed (NSE/BSE)",
+      "products": [
+        "Engineering and construction",
+        "Digital solutions (L&T-NxT)",
+        "IT and engineering services via group companies"
+      ],
+      "customers": "Governments, infrastructure and industrial clients.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Check which L&T entity the job is in, since pay and culture differ"
+      ],
       "website": "https://www.larsentoubro.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "locus": {
       "name": "Locus",
-      "what": "Bengaluru SaaS company that makes route optimisation and delivery logistics software for retailers and logistics firms.",
+      "what": "Bengaluru logistics-tech company (Locus.sh) that makes AI software for route planning, dispatch and last-mile delivery management. It has optimised 1.5B+ deliveries.",
       "type": "Product (SaaS, logistics)",
-      "size": "Mid-size startup",
+      "industry": "Supply chain / last-mile logistics tech",
+      "founded": "2015",
       "hq": "Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "About 100–500",
+      "funding": "About $79M raised (investors include GIC, Tiger Global, Qualcomm Ventures; IKEA's parent invested in 2025)",
+      "products": [
+        "Route planning and optimisation",
+        "Dispatch management",
+        "Locus ShipFlex (third-party deliveries)"
+      ],
+      "customers": "Unilever, Nestlé, Tata Group, BigBasket, BlueDart and others.",
+      "tech": "Machine learning, optimisation algorithms, Java/Python",
+      "ratings": [],
+      "news": [
+        "Mar 2026: ranked #1 in Route Planning in G2's 2026 Best Software Awards"
+      ],
+      "watch": [],
       "website": "https://locus.sh",
-      "source": "",
+      "sources": [
+        "https://www.cbinsights.com/company/mara-labs",
+        "https://www.cbinsights.com/company/mara-labs/financials",
+        "https://www.producthunt.com/products/locus/launches"
+      ],
       "checked": "2026-12-22"
     },
     "logicmonitor": {
       "name": "LogicMonitor",
-      "what": "US SaaS company that makes an infrastructure and cloud monitoring (observability) platform; has an engineering team in Pune.",
+      "what": "US SaaS company that makes a cloud monitoring (observability) platform: it watches servers, networks, cloud and apps for IT teams and alerts them using AI. Pune is its main India R&D centre.",
       "type": "Product (SaaS, monitoring)",
-      "size": "Mid-size, private",
+      "industry": "IT observability",
+      "founded": "2007",
       "hq": "Santa Barbara, California, USA",
+      "india": "Pune (R&D centre), Bengaluru",
+      "size": "Mid-size (India team around 400)",
+      "funding": "Private (PE-backed)",
+      "products": [
+        "LM Envision hybrid observability platform",
+        "AI ops (Edwin AI)"
+      ],
+      "customers": "Enterprise IT, CloudOps and DevOps teams, MSPs.",
+      "tech": "Java, Python, Go, Kubernetes, AWS",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.logicmonitor.com",
-      "source": "",
+      "sources": [
+        "https://logicmonitor.com/press/logicmonitor-expands-to-new-research-and-development-center-in-pune-india",
+        "https://www.logicmonitor.com/de/careers"
+      ],
       "checked": "2026-12-22"
     },
     "m2p fintech": {
       "name": "M2P Fintech",
-      "what": "Chennai fintech that provides API infrastructure for banks and fintechs: cards, lending, payments and wallets.",
+      "what": "Chennai fintech that provides API infrastructure for banks and fintechs, so they can launch cards, loans, payments and wallets quickly. Highly configurable microservices platform.",
       "type": "Product (B2B fintech APIs)",
-      "size": "Mid-to-large startup",
+      "industry": "Banking-as-a-Service / payments infrastructure",
+      "founded": "2014",
       "hq": "Chennai, India",
+      "india": "Chennai, Bengaluru, Mumbai",
+      "size": "About 1,100–1,500",
+      "funding": "About $190M raised (Series D led by Helios; Visa among investors)",
+      "products": [
+        "Card issuing stack",
+        "Lending platform (Finflux)",
+        "Payments and core banking APIs"
+      ],
+      "customers": "200+ banks, 300+ lenders, 800+ fintech engagements in 30+ countries.",
+      "tech": "Java, microservices, cloud",
+      "ratings": [],
+      "news": [
+        "Annual revenue ₹500–1,000 Cr (FY25, per Tracxn)"
+      ],
+      "watch": [],
       "website": "https://m2pfintech.com",
-      "source": "",
+      "sources": [
+        "https://tracxn.com/d/companies/m2p-fintech/__G5sL4zPHeQKz0CR4kZsKd-YaEaKKF8rfDLlpmthaJcs",
+        "https://m2pfintech.com/"
+      ],
       "checked": "2026-12-22"
     },
     "maxridge": {
       "name": "Maxridge",
-      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
-      "type": "Unknown",
-      "size": "Unknown",
-      "hq": "Unknown",
-      "website": "",
-      "source": "",
+      "what": "Noida AI and software development company (MaxRidge Pvt Ltd, maxridge.ai): builds Generative AI apps, AI agents, custom software, cloud and data engineering for clients, and provides dedicated developer teams.",
+      "type": "Services (AI + software outsourcing)",
+      "industry": "IT services / AI development",
+      "founded": "",
+      "hq": "Noida (Sector 63), India",
+      "india": "Noida",
+      "size": "Small to mid-size",
+      "funding": "Private",
+      "products": [
+        "Generative AI and AI agents",
+        "Custom software development",
+        "Dedicated development teams"
+      ],
+      "customers": "Enterprises and startups (not named).",
+      "tech": "Java, Spring Boot, C#/.NET, Azure DevOps, MySQL (from employee profiles)",
+      "ratings": [],
+      "news": [
+        "Hiring 'Java Developer – AI-Enabled Applications' in Noida (jobs@maxridge.ai)"
+      ],
+      "watch": [
+        "Outsourcing model: you may work on client projects"
+      ],
+      "website": "https://maxridge.ai",
+      "sources": [
+        "https://maxridge.ai/",
+        "https://www.linkedin.com/in/vikas-sharma-179588217/"
+      ],
       "checked": "2026-12-22"
     },
     "natwest group": {
       "name": "NatWest Group",
-      "what": "UK banking group. NatWest's India technology centres (Gurugram, Bengaluru, Chennai) build its banking platforms.",
+      "what": "UK banking group (NatWest, Royal Bank of Scotland, Coutts). Its India centres build and run the bank's digital banking, payments and data platforms.",
       "type": "Bank (in-house technology)",
-      "size": "Very large, listed (LSE)",
-      "hq": "Edinburgh / London, UK",
+      "industry": "Banking",
+      "founded": "1727 (as Royal Bank of Scotland)",
+      "hq": "Edinburgh, UK",
+      "india": "Gurugram, Bengaluru, Chennai",
+      "size": "Very large",
+      "funding": "Listed (LSE)",
+      "products": [
+        "Retail and commercial banking",
+        "Payments",
+        "Digital banking apps"
+      ],
+      "customers": "UK retail and business customers.",
+      "tech": "Java, Spring, AWS, Kafka",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.natwestgroup.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "nxp semiconductors": {
       "name": "NXP Semiconductors",
-      "what": "Dutch semiconductor company making chips for cars, industrial and IoT devices; large engineering teams in Noida and Bengaluru.",
+      "what": "Dutch chip company making processors and chips for cars, industrial machines, IoT and secure payments (NFC). Big India design centres; software roles are mostly embedded, tools and test.",
       "type": "Product (semiconductors + embedded software)",
-      "size": "Very large, listed (NASDAQ)",
+      "industry": "Semiconductors",
+      "founded": "2006 (spun off from Philips)",
       "hq": "Eindhoven, Netherlands",
+      "india": "Noida, Bengaluru, Hyderabad, Pune",
+      "size": "Very large",
+      "funding": "Listed (NASDAQ: NXPI)",
+      "products": [
+        "Automotive chips",
+        "Microcontrollers and processors",
+        "NFC and secure elements"
+      ],
+      "customers": "Car makers, industrial and consumer electronics makers.",
+      "tech": "C/C++, embedded Linux, Python",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.nxp.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "physicswallah": {
       "name": "Physicswallah",
-      "what": "Indian edtech company with online and offline coaching (JEE, NEET and more) and its own learning app.",
+      "what": "Indian edtech company (PW) offering low-cost online and offline coaching for JEE, NEET, UPSC and more through its app, YouTube channels and centres. Founded by Alakh Pandey.",
       "type": "Product (edtech)",
-      "size": "Large",
+      "industry": "Education technology",
+      "founded": "2020",
       "hq": "Noida, India",
+      "india": "Noida and centres across India",
+      "size": "Large",
+      "funding": "Unicorn",
+      "products": [
+        "PW app (live and recorded classes)",
+        "Offline Vidyapeeth centres",
+        "Test series"
+      ],
+      "customers": "School and college students preparing for exams.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.pw.live",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "prohuman technology": {
       "name": "Prohuman Technology",
-      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
-      "type": "Unknown",
-      "size": "Unknown",
-      "hq": "Unknown",
-      "website": "",
-      "source": "",
+      "what": "Delhi-based IT recruitment and staffing firm (Prohuman Technology Pvt Ltd). It hires permanent and contract-to-hire engineers for client companies (often 'top product-based' firms) and offers RPO and GCC setup.",
+      "type": "Staffing / recruitment agency",
+      "industry": "IT recruitment and staffing",
+      "founded": "",
+      "hq": "New Delhi, India",
+      "india": "Delhi, Bengaluru, Chennai",
+      "size": "Small (about 11–50)",
+      "funding": "Private",
+      "products": [
+        "Permanent tech hiring",
+        "Contract-to-hire staffing",
+        "RPO and GCC setup"
+      ],
+      "customers": "Product companies and GCCs (not named in job posts).",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Recruiter, not the employer: ask the client company's name and whether the role is permanent or C2H"
+      ],
+      "website": "https://www.prohuman.in",
+      "sources": [
+        "https://www.crunchbase.com/organization/prohuman-technology-pvt-ltd",
+        "https://www.prohuman.in/"
+      ],
       "checked": "2026-12-22"
     },
     "prymx technologies": {
       "name": "Prymx Technologies",
-      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
-      "type": "Unknown",
-      "size": "Unknown",
-      "hq": "Unknown",
+      "what": "Very new Delhi-NCR company (Prymx Technologies Pvt Ltd, incorporated 10 March 2026). From its job posts it appears to be building B2B AI products; little else is public yet.",
+      "type": "Product (early-stage startup)",
+      "industry": "AI products (from job posts)",
+      "founded": "2026",
+      "hq": "Delhi NCR (registered in Delhi)",
+      "india": "Noida / Gurugram",
+      "size": "Unknown (new company)",
+      "funding": "Private; paid-up capital ₹1 lakh",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [
+        "Hiring Senior Product Manager – AI Products (Noida/Gurugram) on Naukri"
+      ],
+      "watch": [
+        "Less than a year old: ask about funding, team size and the product before joining"
+      ],
       "website": "",
-      "source": "",
+      "sources": [
+        "https://tracxn.com/d/legal-entities/india/prymx-technologies-private-limited/__O9GbDY-_7UqF3Lx7ZIuoVEoaxJlW9wXgTT5I3hBgEM0",
+        "https://www.naukri.com/prd-ops-jobs-in-noida"
+      ],
       "checked": "2026-12-22"
     },
     "ptc": {
       "name": "PTC",
-      "what": "US industrial software company: CAD (Creo), product lifecycle (Windchill), IoT and AR platforms. Engineering centre in Pune.",
+      "what": "US industrial software company: CAD design software (Creo, Onshape), product lifecycle management (Windchill), IoT (ThingWorx) and AR (Vuforia). Large engineering centre in Pune.",
       "type": "Product (enterprise software)",
-      "size": "Large, listed (NASDAQ)",
+      "industry": "Industrial / engineering software",
+      "founded": "1985",
       "hq": "Boston, Massachusetts, USA",
+      "india": "Pune (large R&D), Bengaluru",
+      "size": "Large",
+      "funding": "Listed (NASDAQ: PTC)",
+      "products": [
+        "Creo and Onshape (CAD)",
+        "Windchill (PLM)",
+        "ThingWorx (IoT)",
+        "Vuforia (AR)"
+      ],
+      "customers": "Manufacturers (automotive, aerospace, industrial).",
+      "tech": "Java, C++, cloud SaaS",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.ptc.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "quest global": {
       "name": "Quest Global",
-      "what": "Engineering services company working with aerospace, automotive, medical, energy and semiconductor clients; large India presence.",
+      "what": "One of the world's largest independent engineering services companies. It does product engineering (mechanical, embedded, software) for aerospace, automotive, medtech, rail, energy and semiconductor companies.",
       "type": "Services (engineering services)",
-      "size": "Large, private",
+      "industry": "Engineering R&D services",
+      "founded": "1997",
       "hq": "Singapore",
-      "website": "https://www.quest-global.com",
-      "source": "",
+      "india": "Bengaluru, Chennai, Trivandrum, Pune and more",
+      "size": "Very large (about 21,000–34,000)",
+      "funding": "Private (backed by Carlyle, Bain, GIC; Hillhouse stake in 2026)",
+      "products": [
+        "Embedded and software engineering",
+        "Mechanical engineering",
+        "Product lifecycle and digital services"
+      ],
+      "customers": "Large OEMs in aerospace, automotive, medtech, semiconductors, energy.",
+      "tech": "Embedded C/C++, Java, Python (depends on client)",
+      "ratings": [],
+      "news": [
+        "Nov 2026: acquired Tests Assured (wearables testing)",
+        "2026: Hillhouse investment at about $4.5B valuation"
+      ],
+      "watch": [
+        "Work depends on the client OEM program"
+      ],
+      "website": "https://www.questglobal.com",
+      "sources": [
+        "https://simplify.jobs/c/Quest-Global",
+        "https://www.questglobal.com/insights/",
+        "https://www.reveliolabs.com/companies/quest-global-services/employees"
+      ],
       "checked": "2026-12-22"
     },
     "radware": {
       "name": "Radware",
-      "what": "Israeli cybersecurity company making application security and DDoS protection products.",
+      "what": "Israeli cybersecurity company making DDoS protection, web application firewall, bot management and application delivery products, many sold as cloud services. Bengaluru is a global R&D centre.",
       "type": "Product (cybersecurity)",
-      "size": "Mid-size, listed (NASDAQ)",
+      "industry": "Cybersecurity",
+      "founded": "1997",
       "hq": "Tel Aviv, Israel",
+      "india": "Bengaluru (R&D 'Radware Innovation Center'), Chennai (sales, support)",
+      "size": "Mid-size",
+      "funding": "Listed (NASDAQ: RDWR)",
+      "products": [
+        "DDoS protection",
+        "Web application and API security",
+        "Bot manager",
+        "Application delivery (Alteon)"
+      ],
+      "customers": "Enterprises, banks, service providers worldwide.",
+      "tech": "Java, Spring Boot, microservices, Kubernetes, AWS",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.radware.com",
-      "source": "",
+      "sources": [
+        "https://www.radware.com/careers/radware-innovation-center/",
+        "https://www.foundit.in/job/principal-software-engineer-radware-bengaluru-bangalore-52974004"
+      ],
       "checked": "2026-12-22"
     },
     "recruise india consulting": {
       "name": "Recruise India Consulting",
-      "what": "Bengaluru recruitment and executive search firm (since 2006). It hires for its client companies, so ask which company the role is with.",
+      "what": "Bengaluru recruitment and executive search firm (since 2006). It hires for client companies and also does talent benchmarking studies.",
       "type": "Staffing / recruitment agency",
-      "size": "About 50–200",
+      "industry": "Recruitment and executive search",
+      "founded": "2006",
       "hq": "Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "About 50–200",
+      "funding": "Private",
+      "products": [
+        "Recruitment",
+        "Executive search",
+        "Talent mapping and benchmarking"
+      ],
+      "customers": "Client organisations (not named).",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "Glassdoor",
+          "value": "4.7",
+          "reviews": 20,
+          "url": "https://www.glassdoor.com/Overview/X-EI_IE734637.htm"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Recruiter, not the employer: ask which company the role is with"
+      ],
       "website": "https://recruiseindia.com",
-      "source": "https://www.herohunt.ai/recruitment-agencies/recruise-india-consulting-pvt-ltd",
+      "sources": [
+        "https://www.herohunt.ai/recruitment-agencies/recruise-india-consulting-pvt-ltd",
+        "https://ambitionbox.com/overview/recruise-india-consulting-overview"
+      ],
       "checked": "2026-12-22"
     },
     "scopely": {
       "name": "Scopely",
-      "what": "US mobile games company (Monopoly Go!, Marvel Strike Force); owned by Savvy Games Group.",
+      "what": "US mobile games company (MONOPOLY GO!, Marvel Strike Force, Bingo Bash, GSN Casino). Owned by Savvy Games Group since 2023. Bengaluru is a hub where game teams like Bingo Bash and GSN Casino are built.",
       "type": "Product (mobile games)",
-      "size": "Large, private",
-      "hq": "Culver City, California, USA",
+      "industry": "Gaming",
+      "founded": "2011",
+      "hq": "Culver City / Los Angeles, USA",
+      "india": "Bengaluru (hybrid hub)",
+      "size": "Large (about 2,700)",
+      "funding": "Private; acquired by Savvy Games Group for $4.9B (2023)",
+      "products": [
+        "MONOPOLY GO!",
+        "Bingo Bash",
+        "GSN Casino",
+        "Playgami platform"
+      ],
+      "customers": "Mobile gamers worldwide.",
+      "tech": "Unity, Java, MySQL, MongoDB, AWS",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Only trust recruiters with @scopely.com emails (their own warning)"
+      ],
       "website": "https://www.scopely.com",
-      "source": "",
+      "sources": [
+        "https://builtin.com/company/scopely",
+        "https://builtin.com/job/engineering-manager/8594646"
+      ],
       "checked": "2026-12-22"
     },
     "shyena tech yarns": {
       "name": "Shyena Tech Yarns",
-      "what": "Pune data science and digital transformation services firm (about 90 people).",
+      "what": "Pune data science and digital transformation services firm (Shyena Tech Yarns Pvt Ltd, about 90 people). Despite the name, it is an IT company, not a textile one.",
       "type": "Services (IT / data consulting)",
-      "size": "About 90 people",
+      "industry": "IT services and consulting",
+      "founded": "",
       "hq": "Pune, India",
+      "india": "Pune",
+      "size": "About 90",
+      "funding": "Private",
+      "products": [
+        "Data science",
+        "Digital transformation services"
+      ],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Little public info: check their LinkedIn and ask about clients and projects"
+      ],
       "website": "",
-      "source": "https://theorg.com/org/shyena-tech-yarns",
+      "sources": [
+        "https://theorg.com/org/shyena-tech-yarns",
+        "https://aeroleads.com/c/stypl"
+      ],
       "checked": "2026-12-22"
     },
     "thales": {
       "name": "Thales",
-      "what": "French defence, aerospace and digital security group (also identity, payments security and cybersecurity); has engineering centres in Noida and Bengaluru.",
-      "type": "Product (defence, security tech)",
-      "size": "Very large, listed (Euronext)",
+      "what": "French defence, aerospace and security group. Also big in digital identity and payment security (owns Gemalto) and cybersecurity (owns Imperva). India centres do software for these businesses.",
+      "type": "Product (defence, aerospace, security tech)",
+      "industry": "Aerospace, defence, digital security",
+      "founded": "1893 (as Thomson)",
       "hq": "Paris, France",
+      "india": "Noida, Bengaluru, Gurugram",
+      "size": "Very large",
+      "funding": "Listed (Euronext Paris)",
+      "products": [
+        "Defence and avionics systems",
+        "Digital identity, SIM and payment security",
+        "Cybersecurity (Imperva, CipherTrust)"
+      ],
+      "customers": "Governments, airlines, banks, telecom operators.",
+      "tech": "Java, C/C++, cloud",
+      "ratings": [],
+      "news": [],
+      "watch": [],
       "website": "https://www.thalesgroup.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "tripjack": {
       "name": "Tripjack",
-      "what": "Mumbai B2B travel platform (founded 2012) used by tens of thousands of travel agents to book flights, hotels and holidays; also offers travel APIs.",
+      "what": "Mumbai B2B travel platform (founded 2012) that 70,000+ travel agents across India use to book flights, hotels, holidays, cruises, rail and visas. Also offers travel APIs and white-label solutions.",
       "type": "Product (B2B travel tech)",
-      "size": "About 500–800 people",
+      "industry": "Travel technology",
+      "founded": "2012",
       "hq": "Mumbai, India",
+      "india": "Mumbai, Delhi, Chennai and more",
+      "size": "About 700–800",
+      "funding": "Private",
+      "products": [
+        "B2B agent booking portal",
+        "Travel APIs / white-label",
+        "Tripjack Corporate (business travel)"
+      ],
+      "customers": "Travel agents, distributors, corporates.",
+      "tech": "Java, React",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.5",
+          "reviews": 144,
+          "url": "https://ambitionbox.com/overview/tripjack-overview"
+        }
+      ],
+      "news": [
+        "Expanding into the Middle East with Dubai as launchpad"
+      ],
+      "watch": [
+        "Mostly work from office; about half report alternate Saturdays off"
+      ],
       "website": "https://www.tripjack.com",
-      "source": "https://www.greatplacetowork.in/great/company/tripjack-private-limited/",
+      "sources": [
+        "https://www.greatplacetowork.in/great/company/tripjack-private-limited/",
+        "https://ambitionbox.com/overview/tripjack-overview",
+        "https://www.zoominfo.com/c/tripjack/470992880"
+      ],
       "checked": "2026-12-22"
     },
     "uber": {
       "name": "Uber",
-      "what": "Global ride-hailing and delivery platform; large engineering teams in Bengaluru and Hyderabad.",
+      "what": "Global ride-hailing and delivery platform (Uber rides, Uber Eats, freight). Bengaluru and Hyderabad are big engineering centres working on core platform, maps, payments and more.",
       "type": "Product (consumer tech)",
-      "size": "Very large, listed (NYSE)",
+      "industry": "Mobility and delivery",
+      "founded": "2009",
       "hq": "San Francisco, USA",
+      "india": "Bengaluru, Hyderabad",
+      "size": "Very large",
+      "funding": "Listed (NYSE: UBER)",
+      "products": [
+        "Uber rides",
+        "Uber Eats",
+        "Uber Freight"
+      ],
+      "customers": "Riders, drivers, restaurants, businesses worldwide.",
+      "tech": "Go, Java, Python, Kafka, distributed systems",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Very competitive hiring bar (DSA + system design)"
+      ],
       "website": "https://www.uber.com",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "vacancies everyday wokab": {
       "name": "Vacancies Everyday | Wokab",
-      "what": "A job-posting page/recruiter account, not the actual employer. Ask which company the role is with before applying.",
+      "what": "A job-posting page or recruiter account, not the actual employer. Couldn't find reliable information about who runs it.",
       "type": "Job board / recruiter",
-      "size": "Unknown",
+      "industry": "",
+      "founded": "",
       "hq": "Unknown",
+      "india": "",
+      "size": "Unknown",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Ask for the real company's name; never pay any fee to apply"
+      ],
       "website": "",
-      "source": "",
+      "sources": [],
       "checked": "2026-12-22"
     },
     "zcodia technologies": {
       "name": "Zcodia Technologies",
-      "what": "Small IT services firm offering web, mobile and software development for clients, with offices in India, the USA and Australia.",
+      "what": "Chennai IT services firm (founded 2013) doing web, mobile and custom software development and digital transformation for clients in India, the USA and Australia.",
       "type": "Services (IT services)",
-      "size": "Small (about 50)",
-      "hq": "India",
+      "industry": "Software development services",
+      "founded": "2013",
+      "hq": "Chennai, India",
+      "india": "Chennai, Coimbatore",
+      "size": "About 50",
+      "funding": "Private, no funding raised",
+      "products": [
+        "Web and mobile app development",
+        "Custom software",
+        "Digital transformation"
+      ],
+      "customers": "Clients across industries, globally.",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.1",
+          "reviews": 8,
+          "url": "https://ambitionbox.com/overview/zcodia-technologies-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
       "website": "http://www.zcodiatechnologies.com",
-      "source": "https://www.g2.com/products/zcodia-technologies/reviews",
+      "sources": [
+        "https://rocketreach.co/zcodia-technologies-profile_b5f6dec6f42e8e94",
+        "https://ambitionbox.com/overview/zcodia-technologies-overview"
+      ],
       "checked": "2026-12-22"
     }
   }

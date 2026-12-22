@@ -79,7 +79,13 @@ button,select{font:inherit;color:inherit}
 .about summary{cursor:pointer;color:var(--ink);font-weight:500}
 .about summary span{font-weight:400;color:#5b6270}
 .about p{margin:6px 0 0}
-.about .ab-meta{color:#5b6270;font-size:12.5px}
+.about ul{margin:4px 0 0;padding-left:20px}
+.about .ab-h{margin-top:10px;font-weight:600;font-size:12.5px;color:#5b6270;text-transform:uppercase;letter-spacing:.03em}
+.about .ab-facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 16px;margin:10px 0 0}
+.about .ab-facts dt{font-size:12px;color:#5b6270}
+.about .ab-facts dd{margin:0}
+.about .ab-watch{margin-top:10px;padding:8px 10px;background:#fff6e5;border:1px solid #f0d9a8;border-radius:8px}
+.about .ab-meta{color:#5b6270;font-size:12.5px;margin-top:8px}
 .why{margin:10px 0 0;font-size:14px;line-height:1.5}
 .why .verdict{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
 .verdict.v-apply{background:var(--strong-bg);color:var(--strong)} .verdict.v-maybe{background:var(--maybe-bg);color:var(--maybe)}
@@ -481,12 +487,34 @@ footer ul{padding-left:18px;margin:6px 0 0}
   function aboutHTML(j){
     var c = (state.companies||{})[coKey(j.company)];
     if(!c) return "";
-    var meta = [c.type, c.size, c.hq].filter(function(x){ return x && x!=="Unknown"; }).map(esc).join(" · ");
-    var links = (c.website ? '<a href="'+esc(c.website)+'" target="_blank" rel="noopener">Website ↗</a>' : "") +
-      (c.source ? (c.website?" · ":"")+'<a href="'+esc(c.source)+'" target="_blank" rel="noopener">Source ↗</a>' : "");
+    var q = encodeURIComponent(c.name || j.company);
+    function row(label, val){ return (val && val!=="Unknown") ? '<div><dt>'+label+'</dt><dd>'+esc(val)+'</dd></div>' : ""; }
+    function lst(arr){ return (arr&&arr.length) ? '<ul>'+arr.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul>' : ""; }
+    var facts = row("Type",c.type)+row("Industry",c.industry)+row("Founded",c.founded)+row("HQ",c.hq)+
+      row("India offices",c.india)+row("Size",c.size)+row("Funding / listed",c.funding)+row("Tech used",c.tech);
+    var rat = (c.ratings||[]).map(function(r){
+      var t = esc(r.site)+': <b>'+esc(r.value)+'/5</b>'+(r.reviews?' ('+esc(r.reviews)+' reviews)':'');
+      return r.url ? '<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+t+'</a>' : t; }).join(" · ");
+    var g = function(extra){ return 'https://www.google.com/search?q='+q+encodeURIComponent(extra); };
+    var links = [];
+    if(c.website) links.push('<a href="'+esc(c.website)+'" target="_blank" rel="noopener">Website</a>');
+    links.push('<a href="'+g(" company")+'" target="_blank" rel="noopener">Google</a>');
+    links.push('<a href="https://www.linkedin.com/search/results/companies/?keywords='+q+'" target="_blank" rel="noopener">LinkedIn</a>');
+    links.push('<a href="'+g(" ambitionbox reviews")+'" target="_blank" rel="noopener">AmbitionBox reviews</a>');
+    links.push('<a href="'+g(" glassdoor reviews")+'" target="_blank" rel="noopener">Glassdoor</a>');
+    links.push('<a href="'+g(" interview questions")+'" target="_blank" rel="noopener">Interview questions</a>');
+    var srcs = (c.sources||[]).map(function(u,i){ return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>'; }).join(" ");
     return '<details class="about"><summary>About the company'+(c.type && c.type!=="Unknown" ? ': <span>'+esc(c.type)+'</span>' : '')+'</summary>' +
-      '<p>'+esc(c.what)+'</p>' + (meta ? '<p class="ab-meta">'+meta+'</p>' : '') +
-      (links ? '<p class="ab-meta">'+links+(c.checked ? ' · checked '+esc(c.checked) : '')+'</p>' : '') + '</details>';
+      '<p>'+esc(c.what)+'</p>' +
+      (facts ? '<dl class="ab-facts">'+facts+'</dl>' : '') +
+      (c.products&&c.products.length ? '<p class="ab-h">Products / services</p>'+lst(c.products) : '') +
+      (c.customers ? '<p class="ab-h">Customers</p><p>'+esc(c.customers)+'</p>' : '') +
+      (rat ? '<p class="ab-h">Employee / client ratings</p><p>'+rat+'</p>' : '') +
+      (c.news&&c.news.length ? '<p class="ab-h">Recent news</p>'+lst(c.news) : '') +
+      (c.watch&&c.watch.length ? '<div class="ab-watch"><b>Check before applying</b>'+lst(c.watch)+'</div>' : '') +
+      '<p class="ab-meta">'+links.join(" · ")+'</p>' +
+      '<p class="ab-meta">'+(srcs ? 'Sources: '+srcs+' · ' : '')+'checked '+esc(c.checked||"")+'</p>' +
+      '</details>';
   }
   function jobHTML(j){
     var f = fit(j), ai = aiFor(j) || {};

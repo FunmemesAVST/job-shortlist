@@ -2,24 +2,6 @@
 
 No contact details here on purpose: this repo is public.
 
-## Tab: shreyash-networking (Shreyash, networking roles)
-
-Software Engineer, Nirad Networks, Bengaluru, since Jan 2024 (about 3 years; search for roles asking up to 4 years). Never mention Benison Technologies.
-B.Tech CSE, RKGIT Ghaziabad, 2023, GPA 8.0. Employee of the Quarter, Q1 2026, for the end-to-end IPsec SD-WAN feature.
-Cities: Noida, Gurugram, Delhi NCR, Bengaluru, Pune, or remote.
-
-Strengths to lead with:
-- IPsec site-to-site VPN end-to-end on strongSwan (swanctl/VICI) for OpenWrt SD-WAN devices: dynamic tunnels, NAT-T, AEAD ciphers, MOBIKE, policy-based routing.
-- BGP and BFD over IPsec with FRR; daemon tears down child SAs on BFD failure, failover under one second.
-- HA: self-healing watchdogs, make-before-break tunnel switchover, DC-DR redundancy, automatic recovery of unreachable primary WANs.
-- Hardware Abstraction Layer with modular handlers, threading and caching; singleton Feature Manager replacing checks across 20-30 scripts.
-- 464XLAT for 4G/5G, mwan3 multi-WAN failover, Ethernet bonding, VLANs, QoS via LuCI; Wi-Fi as WAN on OpenWrt.
-- Scaled IPsec tunnel setup to 6,000 tunnels: batched bring-up, dynamic interface creation via shell scripts, optimized startup/update scripts.
-- Bring-up of 20+ hardware models on the device-management agent.
-
-Skills: Python, Linux networking, TCP/IP, IPsec/strongSwan, BGP/BFD, FRR, OpenWrt, SD-WAN, Wi-Fi, Bash, Git, SQL.
-Likely gaps: C/C++ for data-plane roles, CCNP-style enterprise networking, Ansible/NETCONF automation, Kubernetes networking.
-
 ## Tab: shreyash-backend (Shreyash, Python backend roles)
 
 Summary: Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services.

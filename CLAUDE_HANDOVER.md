@@ -20,7 +20,6 @@ Every night GitHub Actions runs `jobs/fetch_jobs.py`, which collects fresh jobs,
 
 | Tab id | Person | Roles | Cities |
 |---|---|---|---|
-| `shreyash-networking` | Shreyash | Network software, SD-WAN, network automation, VPN/security software | Noida, Gurugram, Delhi, Bengaluru, Pune, remote/hybrid |
 | `shreyash-backend` | Shreyash | Python backend (FastAPI/Django/asyncio/Kafka) | same |
 | `akanksha-java` | Akanksha | Java / Spring Boot backend, microservices | Gurugram, Noida, Delhi, Bengaluru, remote/hybrid |
 
@@ -118,7 +117,6 @@ Use **Run workflow** (Actions → Daily jobs), never **Re-run** on an old run.
 
 ### Message templates used so far (fill in role and company)
 
-- **Shreyash, networking:** "Hi, I'm Shreyash, a Python engineer with nearly 3 years at Nirad Networks building SD-WAN device software on OpenWrt. I delivered our end-to-end IPsec feature on strongSwan (Employee of the Quarter, Q1 2026) and built BGP/BFD over IPsec with FRR, with sub-second failover. I'd love to be considered for the {role} role at {company}. Could we have a quick chat, or could you refer me?"
 - **Shreyash, backend:** "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the {role} role at {company} and would value a quick chat or a referral."
 - **Akanksha:** "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the {role} role at {company}. Could we connect, or could you refer me?"
 
@@ -130,7 +128,6 @@ Only use facts from `profiles.md`. Never exaggerate numbers or invent skills.
 - Watch for wording without "years" (for example "6+ software engineering experience"). The filter now catches these, but double-check.
 - Some roles cap experience (for example Visa "6–24 months only"): Skip, since they're over the limit.
 - Skip lead, staff, principal, architect, VP/AVP (usually), manager roles.
-- For the networking tab, **operations** roles (NOC, L1/L2 support, TAC, network administration, firewall ops) are Skip or low Maybe; software/automation roles are the target. C/C++ data-plane roles are a stretch.
 - Skip QA/SDET, full stack/frontend-heavy, .NET, SAP, pure data/ETL roles, and other languages as the main stack (Go-first, Kotlin, Rails) unless clearly secondary.
 - "Immediate joiners only" → Skip (notice period).
 - Very low pay (for example up to 3–4.5 LPA) → Skip.
@@ -196,5 +193,5 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 - The daily search now starts **only** from the 12:30 PM Claude scheduled task (push to `.github/run-request`), or manually with "Run workflow" in the Actions tab. If the task doesn't fire one day, there is no search that day unless someone runs it by hand.
 - To turn the backup back on: uncomment the two `schedule` lines.
 
-## Networking tabs paused (Dec 22, 2026)
-Shreyash asked to stop his networking search: no good networking jobs were coming. The tabs `shreyash-networking`, `shreyash-networking-posts` and their two raw data tabs were moved from `tabs` into `paused_tabs` in `jobs/config.json`, so the fetch, the daily review and the site no longer use them. Their settings and old reviews in `scored.json` are kept. To restart, move them back into `tabs`.
+## Networking search removed (Dec 22, 2026)
+Shreyash asked to remove his networking search completely: he will look for networking jobs himself. The tabs `shreyash-networking`, `shreyash-networking-posts` and their raw data tabs, their profile in `profiles.md`, their pitch facts, and their old reviews in `scored.json` were deleted. Older notes above that mention them are history only. Only `shreyash-backend`, `shreyash-backend-posts`, `akanksha-java` and `akanksha-java-posts` (plus raw data tabs) remain. The Apify secret `APIFY_TOKEN_SHREYASH_NET_POSTS` is no longer used.

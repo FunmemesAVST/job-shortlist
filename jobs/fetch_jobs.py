@@ -846,11 +846,6 @@ def score_post(job, tab, base):
 def sample_rows(tab):
     """Offline sample so the page can be tested without any network."""
     sample = {
-        "shreyash-networking": [
-            ("Network Software Engineer - SD-WAN", "Example Networks", "Bengaluru",
-             "Build IPsec and BGP features in Python on Linux and OpenWrt devices. Hybrid, 3 days in office. 2-5 years."),
-            ("NOC Engineer L1", "Example Telecom", "Noida", "24x7 NOC monitoring, CCNA."),
-        ],
         "shreyash-backend": [
             ("Python Backend Developer", "Example Fintech", "Pune",
              "FastAPI, asyncio, Kafka, PostgreSQL, Docker. 2-4 years of experience."),

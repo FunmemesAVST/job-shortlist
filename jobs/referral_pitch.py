@@ -10,32 +10,11 @@ Existing pitches are kept unless you pass --redo.
 import json, re, sys
 
 INTRO = {
-    "shreyash-networking": "I'm a Python engineer with nearly 3 years at Nirad Networks building SD-WAN device software on OpenWrt.",
     "shreyash-backend": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services.",
     "akanksha-java": "I'm a Java backend developer with 3+ years building Spring Boot microservices.",
 }
 
 # (fact, keywords, base priority). Facts come from jobs/profiles.md only.
-SHREYASH = [
-    ("I delivered our end-to-end IPsec site-to-site VPN feature on strongSwan, which earned me Employee of the Quarter (Q1 2026).",
-     ["ipsec", "vpn", "sd-wan", "sdwan", "encrypt", "tunnel", "firewall", "network security", "zero trust", "sase"], 3),
-    ("I built BGP and BFD over IPsec with FRR, with failover in under a second.",
-     ["bgp", "bfd", "routing", "l3", "frr", "ospf", "protocol", "router"], 2.5),
-    ("I built high-availability services in Python: health monitoring and automated primary/DR failover and failback across data centers.",
-     ["availability", "reliab", "sre", "failover", "infrastructure", "infra", "distributed", "resilien", "production", "uptime", "platform"], 2),
-    ("I built an event-driven asyncio service on Kafka that streams security alerts to the cloud, with TLS/mTLS and automatic rollback.",
-     ["kafka", "event", "stream", "async", "message", "queue", "real-time", "realtime", "cloud", "microservice", "pub/sub"], 2.2),
-    ("I built a configuration management service that applies centrally pushed config at runtime, with backup and auto-restore.",
-     ["automation", "configuration", "config", "ansible", "devops", "deploy", "netconf", "orchestrat", "provisioning"], 1.5),
-    ("I scaled our secure tunnel setup to 6,000 tunnels by bringing them up in batches and optimizing the startup scripts.",
-     ["scale", "scalab", "performance", "throughput", "batch", "high volume", "large-scale", "optimi", "linux", "systems", "concurren"], 1.5),
-    ("I designed a Python Hardware Abstraction Layer with modular handlers, threading and caching, used across 20+ hardware models.",
-     ["design pattern", "architect", "oop", "object-oriented", "hardware", "embedded", "device", "multithread", "thread", "system software", "firmware"], 1.4),
-    ("I've worked on multi-WAN failover, 4G/5G (464XLAT), VLANs, bonding and QoS on OpenWrt.",
-     ["wan", "5g", "4g", "lte", "telecom", "vlan", "qos", "switching", "l2", "ethernet", "openwrt", "wireless", "wi-fi", "wifi"], 1.3),
-    ("I own features end to end, from the web UI to the device services, and have brought up 20+ hardware models.",
-     ["backend", "api", "rest", "saas", "product", "web", "django", "fastapi", "flask", "full stack", "end-to-end", "end to end"], 1.6),
-]
 AKANKSHA = [
     ("At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%.",
      ["payment", "fintech", "bank", "financ", "upi", "transaction", "wallet", "lending", "loan", "billing", "trade", "trading", "market", "insurance", "credit", "risk"], 3),
@@ -73,7 +52,7 @@ SHREYASH_BACKEND = [
     ("I own features end to end, from design and code to testing and release.",
      ["end-to-end", "end to end", "ownership", "product", "full stack", "deliver", "agile"], 1.0),
 ]
-FACTS = {"shreyash-networking": SHREYASH, "shreyash-backend": SHREYASH_BACKEND, "akanksha-java": AKANKSHA}
+FACTS = {"shreyash-backend": SHREYASH_BACKEND, "akanksha-java": AKANKSHA}
 
 
 def hits(text, kws):
@@ -94,8 +73,6 @@ def pitch_for(job):
         if "Spring AI" in fact and not (re.search(ai_kw, title) or len(re.findall(ai_kw, text)) >= 3):
             continue  # only lead with the AI work when the role is clearly about AI
         score = base + 3 * hits(title, kws) + min(hits(text, kws), 6) * 0.6
-        if tab == "shreyash-backend" and ("IPsec" in fact or "BGP" in fact) and not re.search(r"network|vpn|security|routing", text):
-            score -= 3  # networking-only facts don't help a generic backend role
         scored.append((score, -i, fact))
     top = [f for _, _, f in sorted(scored, reverse=True)[:2]]
     extra = ""  # no personal-project line in emails (Shreyash, Dec 21)

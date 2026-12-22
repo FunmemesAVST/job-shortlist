@@ -187,7 +187,7 @@
       "cv_link": "https://drive.google.com/file/d/1zSZClpVNxJccYpkROuSNVn9_qVWS8Hle/view",
       "apify_token_env": "APIFY_TOKEN_SHREYASH",
       "posts_token_env": "APIFY_TOKEN_SHREYASH_POSTS",
-      "max_posts_per_query": 4,
+      "max_posts_per_query": 7,
       "post_queries": [
         "hiring python developer noida",
         "hiring python developer gurugram",

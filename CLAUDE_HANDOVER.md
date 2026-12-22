@@ -200,3 +200,4 @@ Shreyash asked to remove his networking search completely: he will look for netw
 - `max_new_per_tab_per_day` 25 → 40 (how many new jobs per tab reach the site and the review each day).
 - `jobspy_results_per_city` 10 → 15 (LinkedIn + Indeed via JobSpy, free; watch for more LinkedIn 429 blocks).
 - `akanksha-java-posts.max_posts_per_query` 4 → 5 (18 queries → up to 90 posts/day, about $0.18 max per run at $0.002/post). Her posts token is on Apify's free plan ($5/month, billing cycle resets around the 21st); December usage was about $1.81 by Dec 22, so ~$0.11/day; expected now ~$4/month. If it gets close to $5, drop back to 4.
+- `shreyash-backend-posts.max_posts_per_query` 4 → 7 (Dec 22). His posts token was shared with the removed networking posts tab and used about $4.62 of the $5 free plan in the cycle ending Dec 23; with only the backend posts tab left, 7 per query (up to 126 posts/day) should land around $4/month. If it gets close to $5, drop to 6.

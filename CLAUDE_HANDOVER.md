@@ -201,3 +201,15 @@ Shreyash asked to remove his networking search completely: he will look for netw
 - `jobspy_results_per_city` 10 → 15 (LinkedIn + Indeed via JobSpy, free; watch for more LinkedIn 429 blocks).
 - `akanksha-java-posts.max_posts_per_query` 4 → 5 (18 queries → up to 90 posts/day, about $0.18 max per run at $0.002/post). Her posts token is on Apify's free plan ($5/month, billing cycle resets around the 21st); December usage was about $1.81 by Dec 22, so ~$0.11/day; expected now ~$4/month. If it gets close to $5, drop back to 4.
 - `shreyash-backend-posts.max_posts_per_query` 4 → 7 (Dec 22). His posts token was shared with the removed networking posts tab and used about $4.62 of the $5 free plan in the cycle ending Dec 23; with only the backend posts tab left, 7 per query (up to 126 posts/day) should land around $4/month. If it gets close to $5, drop to 6.
+
+## Company info (from Dec 22, 2026)
+Shreyash and Akanksha want to know what a company does before applying. Profiles live in `jobs/data/companies.json` and show on each job card as "About the company".
+
+- **Key:** the company name normalized: lowercase, `&` → ` and `, every non-letter/digit → space, drop the words `pvt private ltd limited inc llc llp corp corporation co the`, collapse spaces. The site's `coKey()` in `index.html` does the same; keep them in sync.
+- **Entry:** `{"name", "what", "type", "size", "hq", "website", "source", "checked"}`.
+  - `what`: 1–2 plain sentences: what the company sells or builds, who its customers are, and (if relevant) its India tech presence.
+  - `type`: e.g. "Product (SaaS, logistics)", "Services (IT consulting)", "Staffing / recruitment agency", "Bank (in-house technology)". Say clearly when it's a staffing agency or job board, since then the real employer is a client.
+  - `size`: rough ("About 50–250 people", "Large, listed (NSE)"); `hq`: city, country; `website`: official site if known; `source`: the page you used (blank for very well-known companies); `checked`: today's date (IST).
+- **Daily step:** after scoring, for every **Apply** job (all non-raw tabs) whose company key is not in `companies.json`, or whose entry is older than 120 days, run a web search and add the entry. Do Maybe jobs too if time allows. Skip LinkedIn posts where "company" is just the poster's name.
+- **Never invent.** If searches don't give a clear answer, write `what`: "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying." and `type`/`size`/`hq`: "Unknown". Don't guess funding, revenue or ratings.
+- Keep formatting: `json.dump(..., indent=2, ensure_ascii=False)`.

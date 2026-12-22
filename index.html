@@ -75,6 +75,11 @@ button,select{font:inherit;color:inherit}
 .tags span{font-size:12.5px;padding:2px 9px;border-radius:99px;background:var(--weak-bg);color:var(--text);line-height:1.6}
 .tags .t-mode{background:var(--acc-bg);color:var(--acc);font-weight:500}
 .fresh{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--strong-bg);color:var(--strong);margin-left:8px;vertical-align:2px}
+.about{margin:8px 0 0;font-size:13.5px;line-height:1.5}
+.about summary{cursor:pointer;color:var(--ink);font-weight:500}
+.about summary span{font-weight:400;color:#5b6270}
+.about p{margin:6px 0 0}
+.about .ab-meta{color:#5b6270;font-size:12.5px}
 .why{margin:10px 0 0;font-size:14px;line-height:1.5}
 .why .verdict{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
 .verdict.v-apply{background:var(--strong-bg);color:var(--strong)} .verdict.v-maybe{background:var(--maybe-bg);color:var(--maybe)}
@@ -238,9 +243,11 @@ footer ul{padding-left:18px;margin:6px 0 0}
 
   Promise.all([
     getJSON("jobs/data/jobs.json"),
-    getJSON("jobs/data/scored.json").catch(function(){ return {jobs:{}}; })
+    getJSON("jobs/data/scored.json").catch(function(){ return {jobs:{}}; }),
+    getJSON("jobs/data/companies.json").catch(function(){ return {companies:{}}; })
   ]).then(function(res){
     state.data = res[0]; state.scored = (res[1] && res[1].jobs) || {};
+    state.companies = (res[2] && res[2].companies) || {};
     var hash = location.hash.replace("#","");
     var ids = state.data.tabs.map(function(t){ return t.id; });
     state.tab = ids.indexOf(hash) >= 0 ? hash : ids[0];
@@ -466,6 +473,21 @@ footer ul{padding-left:18px;margin:6px 0 0}
     return '<p class="postsnip">'+esc(t)+'</p>' + trust +
       '<p class="postlink">'+esc(when)+'<a href="'+esc(j.url)+'" target="_blank" rel="noopener">View original post on LinkedIn ↗</a></p>';
   }
+  function coKey(n){
+    n = String(n||"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9 ]/g," ");
+    n = n.replace(/\b(pvt|private|ltd|limited|inc|llc|llp|corp|corporation|co|the)\b/g," ");
+    return n.replace(/\s+/g," ").trim();
+  }
+  function aboutHTML(j){
+    var c = (state.companies||{})[coKey(j.company)];
+    if(!c) return "";
+    var meta = [c.type, c.size, c.hq].filter(function(x){ return x && x!=="Unknown"; }).map(esc).join(" · ");
+    var links = (c.website ? '<a href="'+esc(c.website)+'" target="_blank" rel="noopener">Website ↗</a>' : "") +
+      (c.source ? (c.website?" · ":"")+'<a href="'+esc(c.source)+'" target="_blank" rel="noopener">Source ↗</a>' : "");
+    return '<details class="about"><summary>About the company'+(c.type && c.type!=="Unknown" ? ': <span>'+esc(c.type)+'</span>' : '')+'</summary>' +
+      '<p>'+esc(c.what)+'</p>' + (meta ? '<p class="ab-meta">'+meta+'</p>' : '') +
+      (links ? '<p class="ab-meta">'+links+(c.checked ? ' · checked '+esc(c.checked) : '')+'</p>' : '') + '</details>';
+  }
   function jobHTML(j){
     var f = fit(j), ai = aiFor(j) || {};
     var st = (statuses[j.id] && statuses[j.id].value) || "";
@@ -493,7 +515,7 @@ footer ul{padding-left:18px;margin:6px 0 0}
     return '<li class="job '+f.cls+'" data-id="'+esc(j.id)+'">' +
       '<div class="score '+f.cls+'"><b>'+esc(f.value)+'</b><small>'+f.label+'</small></div>' +
       '<div><h2>'+esc(j.title)+fresh+'</h2><p class="co">'+esc(j.company||"Company not shown")+'</p>' +
-      '<div class="tags">'+tags.join("")+'</div>'+postSnip(j)+why+missing+recHTML(j)+'</div>' +
+      '<div class="tags">'+tags.join("")+'</div>'+aboutHTML(j)+postSnip(j)+why+missing+recHTML(j)+'</div>' +
       '<div class="actions">' +
         '<button class="btn primary" data-apply>'+(ai.message?"Copy message and apply":"Open and apply")+'</button>' +
         (j.recruiter_url ? '<button class="btn" data-li>'+(j.source==="LinkedIn post" ? "Message poster on LinkedIn" : "Message recruiter on LinkedIn")+'</button>' : '') +

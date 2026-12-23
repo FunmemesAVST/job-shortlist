@@ -1218,6 +1218,200 @@
         "https://ambitionbox.com/overview/zcodia-technologies-overview"
       ],
       "checked": "2026-12-22"
+    },
+    "q2ebanking": {
+      "name": "Q2 (Q2 Holdings)",
+      "what": "US company that sells digital banking and lending software to banks, credit unions, alternative lenders and fintechs. Its Bengaluru office builds and supports parts of this platform; the listed role works on custom features in Python and SQL across front end and back end.",
+      "type": "Product (SaaS, digital banking)",
+      "industry": "Banking software / fintech",
+      "founded": "2004",
+      "hq": "Austin, Texas, USA",
+      "india": "Bengaluru",
+      "size": "About 2,700 globally; about 700 in India",
+      "funding": "Publicly traded",
+      "products": [
+        "Digital (online and mobile) banking platform",
+        "Digital lending solutions"
+      ],
+      "customers": "Banks, credit unions, alternative finance companies and fintechs in the US and internationally.",
+      "tech": "Python, SQL (from the job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.7",
+          "reviews": 58,
+          "url": "https://ambitionbox.com/overview/q2-software-overview"
+        }
+      ],
+      "news": [
+        "Has invested in India since 2018 and opened a Bengaluru office, growing its India presence more than five times"
+      ],
+      "watch": [
+        "Small number of India reviews (58), so the rating may not be representative",
+        "Role mentions occasional on-call support"
+      ],
+      "website": "https://www.q2.com",
+      "sources": [
+        "https://w.media/?p=26896",
+        "https://builtin.com/company/q2",
+        "https://ambitionbox.com/overview/q2-software-overview"
+      ],
+      "checked": "2026-12-23"
+    },
+    "blackrock": {
+      "name": "BlackRock",
+      "what": "World's largest asset manager. Its Gurugram centre builds and runs technology for investment teams, including the Aladdin investment platform. The listed role builds Python libraries, CI/CD pipelines and monitoring for teams that write investment applications.",
+      "type": "Asset manager (in-house technology)",
+      "industry": "Investment management / fintech",
+      "founded": "",
+      "hq": "New York, USA",
+      "india": "Gurugram (DLF Cyber City); India headcount 3,200+",
+      "size": "10,000-50,000 globally; 3,200+ in India",
+      "funding": "Listed",
+      "products": [
+        "Aladdin investment management platform",
+        "Investment funds and ETFs"
+      ],
+      "customers": "Individuals, financial professionals and institutions.",
+      "tech": "Python, Azure DevOps CI/CD, containers (from the job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.8",
+          "reviews": 431,
+          "url": "https://ambitionbox.com/overview/blackrock-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "'Analyst' is BlackRock's entry level title; check the pay band fits 3 years of experience"
+      ],
+      "website": "https://www.blackrock.com",
+      "sources": [
+        "https://ambitionbox.com/overview/blackrock-overview",
+        "https://themuse.com/companies/blackrockindia",
+        "https://careers.blackrock.com/Gurgaon-jobs"
+      ],
+      "checked": "2026-12-23"
+    },
+    "quantiphi": {
+      "name": "Quantiphi",
+      "what": "AI-first digital engineering and services company. It builds applied AI, data and software solutions for client companies, so developers work on client projects (here Java/Spring Boot back ends).",
+      "type": "Services (AI, data and digital engineering)",
+      "industry": "IT services / AI consulting",
+      "founded": "2013",
+      "hq": "Mumbai, India",
+      "india": "Bengaluru, Mumbai, Trivandrum (from the job post)",
+      "size": "1,000-5,000",
+      "funding": "Private",
+      "products": [],
+      "customers": "",
+      "tech": "Java 17, Spring Boot 3, AWS, Git, Maven, JFrog (from the job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.1",
+          "reviews": 733,
+          "url": "https://ambitionbox.com/overview/quantiphi-analytics-solutions-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Job security rated 2.7 (poor) on AmbitionBox",
+        "Services company: work depends on client projects"
+      ],
+      "website": "https://quantiphi.com",
+      "sources": [
+        "https://ambitionbox.com/overview/quantiphi-analytics-solutions-overview"
+      ],
+      "checked": "2026-12-23"
+    },
+    "prudential plc": {
+      "name": "Prudential plc",
+      "what": "Life and health insurance and asset management group operating in 24 markets across Asia and Africa. Its Bengaluru hub (Prudential Services India) does software development, data, AI, testing and security for those markets; the listed role builds Java/Spring Boot APIs for sales, payment and claims systems.",
+      "type": "Insurer (in-house technology hub)",
+      "industry": "Insurance / financial services",
+      "founded": "",
+      "hq": "London and Hong Kong",
+      "india": "Bengaluru (Prudential Services India, opened March 2025)",
+      "size": "Bengaluru hub planned to grow past 400 people within three years (2025 plan)",
+      "funding": "Listed in Hong Kong (2378) and London (PRU)",
+      "products": [
+        "PRUServices (customer self-service)",
+        "PRUForce (digital agency platform)"
+      ],
+      "customers": "Insurance customers and agents in Asia and Africa.",
+      "tech": "Java, Spring Boot, REST APIs, Google Cloud, Kubernetes basics (from the job post)",
+      "ratings": [],
+      "news": [
+        "Mar 2025: launched its global services hub in Bengaluru"
+      ],
+      "watch": [
+        "Not the same company as US Prudential Financial or ICICI Prudential",
+        "Young India hub (since 2025)"
+      ],
+      "website": "https://www.prudentialplc.com",
+      "sources": [
+        "https://www.prudentialplc.com/en/newsroom/company-news/2025/prudential-launches-global-services-hub-in-bengaluru-india/"
+      ],
+      "checked": "2026-12-23"
+    },
+    "deloitte": {
+      "name": "Deloitte",
+      "what": "Global professional services firm (audit, consulting, financial advisory, risk advisory, tax). In India its Technology & Transformation teams build and run software for client companies; the listed role writes Java/Spring Boot microservices for banking and financial-services clients.",
+      "type": "Services (consulting and IT)",
+      "industry": "Professional services",
+      "founded": "1845",
+      "hq": "London, UK",
+      "india": "Hyderabad, Bengaluru, Gurugram, Mumbai, Pune and more",
+      "size": "1.2 lakh+ in India",
+      "funding": "Private partnership",
+      "products": [],
+      "customers": "",
+      "tech": "Java, Spring Boot, microservices, containers (from the job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.8",
+          "reviews": 17700,
+          "url": "https://ambitionbox.com/overview/deloitte-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Work-life balance rated 3.3 on AmbitionBox",
+        "Consulting work: project and client can change"
+      ],
+      "website": "https://www.deloitte.com",
+      "sources": [
+        "https://ambitionbox.com/overview/deloitte-overview"
+      ],
+      "checked": "2026-12-23"
+    },
+    "archer": {
+      "name": "Archer",
+      "what": "Couldn't find reliable public information about Archer itself. Its listings say Archer is collaborating with J.P. Morgan to find candidates, so the real employer for this role is JPMorgan Chase. Check the listing and Archer's LinkedIn page before applying.",
+      "type": "Unknown",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Third-party listing: real employer is JPMorgan Chase; consider applying on JPMorgan's own careers site too",
+        "Never pay a fee"
+      ],
+      "website": "",
+      "sources": [
+        "https://web3.career/-/156568"
+      ],
+      "checked": "2026-12-23"
     }
   }
 }

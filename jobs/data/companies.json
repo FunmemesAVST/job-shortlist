@@ -1412,6 +1412,213 @@
         "https://web3.career/-/156568"
       ],
       "checked": "2026-12-23"
+    },
+    "bmc software": {
+      "name": "BMC Software",
+      "what": "US enterprise software company that makes tools to run and automate large company IT: IT service management, workflow orchestration and mainframe management. Customers are big enterprises. Developers in India build and maintain these products (backend services, automation, cloud and mainframe tooling).",
+      "type": "Product (enterprise IT software)",
+      "industry": "IT operations and automation software",
+      "founded": "1980",
+      "hq": "Houston, Texas, USA",
+      "india": "India HQ in Pune",
+      "size": "5,000-10,000 employees globally; 1,000-5,000 in India (AmbitionBox)",
+      "funding": "Private",
+      "products": [
+        "Control-M (workflow orchestration)",
+        "BMC Helix (service management and AIOps)",
+        "BMC AMI (mainframe management and AI tools)",
+        "BMC AMI DevX (mainframe developer tools)"
+      ],
+      "customers": "Large enterprises (no named clients in the sources)",
+      "tech": "Java, Python, Kafka, Oracle/PostgreSQL/MSSQL, UNIX (from today's job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.2",
+          "reviews": 471,
+          "url": "https://ambitionbox.com/overview/bmc-software-overview"
+        }
+      ],
+      "news": [
+        "Oct 2026: announced new AMI Agentics and Control-M AI features",
+        "2026: reports of KKR splitting the business into BMC and BMC Helix"
+      ],
+      "watch": [
+        "Headcount fell about 3% over the last year (Simplify data)",
+        "Ownership/split changes in 2026: ask which business (BMC or BMC Helix) the team belongs to"
+      ],
+      "website": "https://www.bmc.com",
+      "sources": [
+        "https://ambitionbox.com/overview/bmc-software-overview",
+        "https://simplify.jobs/c/BMC-Software"
+      ],
+      "checked": "2026-12-24"
+    },
+    "parexel": {
+      "name": "Parexel",
+      "what": "Global clinical research organization (CRO) that runs clinical trials and consulting for drug and biotech companies. Its tech teams build backend services that support clinical research; today's Noida role is Java/Spring Boot microservices.",
+      "type": "Services (clinical research, in-house technology)",
+      "industry": "Life sciences / clinical research",
+      "founded": "1982",
+      "hq": "Durham, North Carolina, USA",
+      "india": "Offices in India incl. Noida (from job post)",
+      "size": "22,000+ employees worldwide (company); 5,000-10,000 in India (AmbitionBox)",
+      "funding": "",
+      "products": [
+        "Clinical trial delivery",
+        "Clinical and regulatory consulting"
+      ],
+      "customers": "Biopharmaceutical companies and research sites",
+      "tech": "Java, Spring Boot, microservices, Kafka/ActiveMQ, PostgreSQL/MySQL, Redis, Angular, Azure/AWS (from job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.8",
+          "reviews": 973,
+          "url": "https://ambitionbox.com/overview/parexel-international-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Most India reviews are from clinical/data roles, not software engineers"
+      ],
+      "website": "https://www.parexel.com",
+      "sources": [
+        "https://ambitionbox.com/overview/parexel-international-overview",
+        "https://www.linkedin.com/jobs/view/4504917322/"
+      ],
+      "checked": "2026-12-24"
+    },
+    "lowe s india": {
+      "name": "Lowe's India",
+      "what": "Bengaluru technology and operations centre of Lowe's, a large US home-improvement retailer. Its 4,000+ staff work on technology, analytics, business operations and finance for Lowe's US business; engineers build backend services (Java, Spring Boot, Kafka) for the retail platform.",
+      "type": "Retailer (in-house technology centre / captive)",
+      "industry": "Retail (home improvement)",
+      "founded": "",
+      "hq": "Mooresville, North Carolina, USA (Lowe's Companies)",
+      "india": "Bengaluru",
+      "size": "4,000+ in India; about 300,000 at Lowe's worldwide (job post)",
+      "funding": "Listed on NYSE (LOW)",
+      "products": [
+        "E-commerce and store technology for Lowe's",
+        "Analytics and business operations"
+      ],
+      "customers": "Lowe's US retail business (internal)",
+      "tech": "Java, Spring Boot, microservices, Kafka (from job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox (Bengaluru office)",
+          "value": "4.1",
+          "reviews": 657,
+          "url": "https://ambitionbox.com/reviews/lowes-reviews/bengaluru-location"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Reviews rate promotions lowest (3.3)",
+        "Role is on-site in Bengaluru"
+      ],
+      "website": "https://www.lowes.co.in",
+      "sources": [
+        "https://ambitionbox.com/reviews/lowes-reviews/bengaluru-location",
+        "https://www.linkedin.com/jobs/view/4496296456"
+      ],
+      "checked": "2026-12-24"
+    },
+    "ltm": {
+      "name": "LTM (formerly LTIMindtree)",
+      "what": "Large Indian IT services company, part of Larsen & Toubro, that builds and runs software for global clients. It renamed itself from LTIMindtree to LTM in February 2026. Developers usually work on client projects.",
+      "type": "Services (IT consulting and outsourcing)",
+      "industry": "IT services",
+      "founded": "",
+      "hq": "Mumbai, India",
+      "india": "Many offices incl. Bengaluru",
+      "size": "87,000+ employees in 40 countries",
+      "funding": "Listed on NSE/BSE; a Larsen & Toubro company",
+      "products": [
+        "IT services, transformation and AI services for enterprises"
+      ],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [
+        "Feb 2026: renamed LTIMindtree to LTM Limited (board approval), new CEO Venu Lambu since May 2025"
+      ],
+      "watch": [
+        "Services company: you'll likely be placed on a client project"
+      ],
+      "website": "https://www.ltimindtree.com",
+      "sources": [
+        "https://www.businesswire.com/news/home/20260210683001/en",
+        "https://www.outlookbusiness.com/corporate/ltimindtree-rebrands-as-ltm-signals-strategic-reset-under-ceo-venu-lambu"
+      ],
+      "checked": "2026-12-24"
+    },
+    "rippling": {
+      "name": "Rippling",
+      "what": "US software company whose cloud platform handles HR, payroll, onboarding, finance and IT for businesses, with AI features. Customers pay monthly. Bengaluru engineers build product features for the platform.",
+      "type": "Product (SaaS, HR and payroll)",
+      "industry": "HR tech",
+      "founded": "2016",
+      "hq": "San Francisco, USA",
+      "india": "Bengaluru (two offices)",
+      "size": "About 5,000 employees (2025); about 1,000 in India in 2025, aiming for 2,000",
+      "funding": "$1.85B raised; Series G $450M at $16.8B valuation (May 2025)",
+      "products": [
+        "HR and payroll",
+        "IT and device management",
+        "Spend management",
+        "Rippling Data Cloud (BI, June 2026)"
+      ],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [
+        "July 2026: annual revenue reported around $1B",
+        "2026: lawsuit against Deel over alleged espionage continues"
+      ],
+      "watch": [
+        "Fast-paced; check team (staff vs mid-level listings are separate)"
+      ],
+      "website": "https://www.rippling.com",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rippling_(company)",
+        "https://entrackr.com/snippets/rippling-targets-2000-employees-in-india-after-450-mn-funding-9085426"
+      ],
+      "checked": "2026-12-24"
+    },
+    "motorola solutions": {
+      "name": "Motorola Solutions",
+      "what": "US company that makes mission-critical communications products, software, video and analytics, and land mobile radio systems for public safety and enterprise customers. India engineers work on these products' software.",
+      "type": "Product (communications hardware and software)",
+      "industry": "Public safety and enterprise communications",
+      "founded": "",
+      "hq": "Illinois, USA",
+      "india": "1,200+ employees; offices incl. Bengaluru and Gurugram",
+      "size": "1,000-5,000 in India (AmbitionBox)",
+      "funding": "",
+      "products": [
+        "Land mobile radio systems",
+        "Video security and analytics",
+        "Command-centre software"
+      ],
+      "customers": "Public safety agencies and enterprises",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.1",
+          "reviews": 122,
+          "url": "https://ambitionbox.com/overview/motorola-solutions-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
+      "website": "https://www.motorolasolutions.com",
+      "sources": [
+        "https://ambitionbox.com/overview/motorola-solutions-overview"
+      ],
+      "checked": "2026-12-24"
     }
   }
 }

@@ -1,7 +1,7 @@
 name: Daily jobs
 
 on:
-  # Main trigger: a daily Claude scheduled task (about 12:30 PM India time) commits
+  # Main trigger: a daily Claude scheduled task (9:00 AM India time, from 29 Dec 2026) commits
   # .github/run-request, which starts this workflow right away, then reviews the results.
   push:
     branches: [main]

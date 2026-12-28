@@ -72,7 +72,7 @@ Tabs with `"kind": "posts"` in `config.json` collect public LinkedIn posts ("We'
 
 ## 5. Schedule (changed 3 Dec 2026)
 
-GitHub's own schedule was starting runs 7–18+ hours late, so the main trigger is now a **daily Claude scheduled task** (about 12:32 PM IST):
+GitHub's own schedule was starting runs 7–18+ hours late, so the main trigger is now a **daily Claude scheduled task** (9:00 AM IST since 29 Dec 2026; was 12:32 PM):
 1. It commits a timestamp to `.github/run-request`. The workflow has a `push` trigger on that path, so the search starts within a minute (pushes made with a personal token do trigger workflows).
 2. It waits for the "Jobs for <date>" commit (usually 15–20 min), then does the AI review (section 6), runs `jobs/referral_pitch.py`, pushes `scored.json`, and sends the user the top picks.
 - The GitHub `schedule` (about 3:17 PM IST) is only a backup.
@@ -190,7 +190,7 @@ A **"Find referrals"** button per Apply job that opens normal LinkedIn searches 
 
 ## GitHub backup schedule paused (15 Dec 2026)
 - At Shreyash's request the workflow's own `schedule:` (cron 3:17 PM IST, often hours late) is commented out in `.github/workflows/daily-jobs.yml`.
-- The daily search now starts **only** from the 12:30 PM Claude scheduled task (push to `.github/run-request`), or manually with "Run workflow" in the Actions tab. If the task doesn't fire one day, there is no search that day unless someone runs it by hand.
+- The daily search now starts **only** from the 9:00 AM IST Claude scheduled task (push to `.github/run-request`), or manually with "Run workflow" in the Actions tab. If the task doesn't fire one day, there is no search that day unless someone runs it by hand.
 - To turn the backup back on: uncomment the two `schedule` lines.
 
 ## Networking search removed (Dec 22, 2026)
@@ -217,3 +217,6 @@ Shreyash and Akanksha want a proper picture of each company before applying, lik
 - **Daily step:** after scoring, for every **Apply** job (non-raw tabs) whose company isn't in `companies.json` or was checked more than 120 days ago: run 2–3 web searches (e.g. "<company> company", "<company> ambitionbox reviews", "<company> funding employees 2026" or "<company> news") and fill the entry. Do Maybe jobs too if time allows. Skip LinkedIn posts where "company" is the poster's own name.
 - **Never invent.** Only write what the search results say. If nothing reliable turns up, set `what` to "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying." and leave the other fields empty.
 - Format: `json.dump(..., indent=2, ensure_ascii=False)`.
+
+## Daily schedule moved to 9:00 AM IST (28 Dec 2026)
+At Shreyash's request the daily scheduled task now fires at **9:00 AM IST** (`CRON_TZ=Asia/Kolkata 0 9 * * *`), once a day, so the shortlist is ready by about 9:30 AM and they can apply in the morning. Search, filtering, dedupe (job id from URL) and scoring are unchanged. The 18-hour guard in the workflow still prevents a second run on the same day. Applying stays manual.

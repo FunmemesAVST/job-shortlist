@@ -7,9 +7,9 @@
       "indeed"
     ],
     "jobspy_results_per_city": 15,
-    "hours_old": 24,
+    "hours_old": 96,
     "naukri_actor": "chronometrica/naukri-jobs-scraper",
-    "naukri_posted_within_days": "1",
+    "naukri_posted_within_days": "3",
     "naukri_max_items_per_tab": 30,
     "naukri_max_charge_usd_per_run": 0.06,
     "work_mode_bonus": {

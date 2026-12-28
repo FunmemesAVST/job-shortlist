@@ -1619,6 +1619,146 @@
         "https://ambitionbox.com/overview/motorola-solutions-overview"
       ],
       "checked": "2026-12-24"
+    },
+    "acl digital": {
+      "name": "ACL Digital",
+      "what": "Digital transformation, technology consulting, enterprise IT and product engineering services company. It works for clients in healthcare and life sciences, networking and telecom, hi-tech, ISV, retail and education, so dev work there is client project work.",
+      "type": "Services (IT consulting and product engineering)",
+      "industry": "IT services and consulting",
+      "founded": "1992",
+      "hq": "Santa Clara, California, USA",
+      "india": "",
+      "size": "1,000-5,000 in India (AmbitionBox)",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.7",
+          "reviews": 719,
+          "url": "https://ambitionbox.com/overview/acl-digital-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Services company: you may be placed on a client project"
+      ],
+      "website": "",
+      "sources": [
+        "https://ambitionbox.com/overview/acl-digital-overview"
+      ],
+      "checked": "2026-12-28"
+    },
+    "smart ims": {
+      "name": "Smart IMS",
+      "what": "US-headquartered IT services company (cybersecurity, cloud transformation, application and infrastructure management). In these listings it is hiring Java developers for the Flipkart Group as the client.",
+      "type": "Services (IT services and staffing)",
+      "industry": "IT services and consulting",
+      "founded": "1994",
+      "hq": "Plainsboro, New Jersey, USA",
+      "india": "",
+      "size": "201-500 (AmbitionBox)",
+      "funding": "",
+      "products": [],
+      "customers": "Flipkart Group (per the job listing)",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.6",
+          "reviews": 84,
+          "url": "https://ambitionbox.com/overview/smart-ims-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Real employer is the client (Flipkart Group): ask if the role is contract or permanent and whose payroll it is",
+        "Never pay a fee"
+      ],
+      "website": "https://smartims.com",
+      "sources": [
+        "https://ambitionbox.com/overview/smart-ims-overview",
+        "https://www.naukri.com/job-listings-java-developer-smart-ims-bengaluru-3-to-5-years-281226008057"
+      ],
+      "checked": "2026-12-28"
+    },
+    "bridgestone americas": {
+      "name": "Bridgestone Americas",
+      "what": "Nashville-based subsidiary of Bridgestone Corporation that makes tires (Bridgestone and Firestone brands) and related mobility solutions. This role is with Bridgestone Mobility Solutions, its digital product team in Bengaluru building SaaS and mobile products for transportation and vehicle services.",
+      "type": "Product (tires and mobility software, in-house tech)",
+      "industry": "Automotive / mobility",
+      "founded": "1900",
+      "hq": "Nashville, Tennessee, USA",
+      "india": "Bengaluru (Bridgestone Mobility Solutions, per the job listing)",
+      "size": "About 55,000 across the Americas (Built In)",
+      "funding": "Subsidiary of Bridgestone Corporation",
+      "products": [
+        "Bridgestone and Firestone tires",
+        "Mobility solutions",
+        "Bandag retreading"
+      ],
+      "customers": "",
+      "tech": "Java, NodeJS, PostgreSQL, AWS, Azure, Mulesoft (from the job post)",
+      "ratings": [],
+      "news": [],
+      "watch": [],
+      "website": "https://www.bridgestoneamericas.com",
+      "sources": [
+        "https://builtin.com/company/bridgestone-americas",
+        "https://www.linkedin.com/jobs/view/4463044174/"
+      ],
+      "checked": "2026-12-28"
+    },
+    "red falcon": {
+      "name": "Red Falcon",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Listed as Red Falcon on LinkedIn, but the job text describes a company called WarmGTM (LinkedIn lead-finding tool for sales teams); confirm who the employer is before applying"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.linkedin.com/jobs/view/4505202406"
+      ],
+      "checked": "2026-12-28"
+    },
+    "recrui8": {
+      "name": "Recrui8",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Looks like a recruitment firm: ask who the real employer is",
+        "Never pay a fee"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.linkedin.com/jobs/view/4506679380/"
+      ],
+      "checked": "2026-12-28"
     }
   }
 }

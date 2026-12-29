@@ -1759,6 +1759,262 @@
         "https://www.linkedin.com/jobs/view/4506679380/"
       ],
       "checked": "2026-12-28"
+    },
+    "recrew ai": {
+      "name": "Recrew AI",
+      "what": "AI-assisted recruiting firm: it finds and screens candidates for client companies, and clients pay only when a hire joins. It grew out of Gloroots, a cross-border hiring company. The Delhi backend jobs it posts are for a client, one of India's largest private FM radio networks owned by Reliance Broadcast Network (Big FM's owner).",
+      "type": "Staffing / recruitment agency",
+      "industry": "Recruitment",
+      "founded": "",
+      "hq": "",
+      "india": "Bengaluru (from its job posts)",
+      "size": "",
+      "funding": "",
+      "products": [
+        "Recruiter-led hiring with AI sourcing",
+        "Talent Partner for each search"
+      ],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Recruiter, not the employer: the real employer is the client (the FM radio network described in the posting)",
+        "Never pay a fee to a recruiter"
+      ],
+      "website": "https://www.recrew.ai",
+      "sources": [
+        "https://www.recrew.ai/about-us",
+        "https://www.recrew.ai/"
+      ],
+      "checked": "2026-12-29"
+    },
+    "harman india": {
+      "name": "HARMAN India",
+      "what": "HARMAN designs connected products for carmakers, consumers and businesses: in-car infotainment and connectivity, audio (JBL, Harman Kardon) and enterprise systems. It has been a Samsung subsidiary since March 2017. Python developers in India work on automotive software, tools and backend services.",
+      "type": "Product (automotive tech, audio)",
+      "industry": "Automotive and consumer electronics",
+      "founded": "",
+      "hq": "Stamford, Connecticut, USA",
+      "india": "Bengaluru, Mumbai",
+      "size": "10k–50k globally; 5k–10k in India (AmbitionBox)",
+      "funding": "Samsung subsidiary (acquired 2017)",
+      "products": [
+        "Connected car / infotainment systems",
+        "JBL, Harman Kardon, Infinity audio",
+        "Enterprise automation"
+      ],
+      "customers": "Automakers",
+      "tech": "Python, C/C++, Linux (from this posting)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.7",
+          "reviews": 2800,
+          "url": "https://ambitionbox.com/overview/harman-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
+      "website": "https://www.harman.com",
+      "sources": [
+        "https://ambitionbox.com/overview/harman-overview",
+        "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman/1000"
+      ],
+      "checked": "2026-12-29"
+    },
+    "convin": {
+      "name": "Convin",
+      "what": "Bengaluru AI startup making contact-centre software: voicebots, AI agents, automated call quality checks and agent coaching. Clients include Physics Wallah, SBI Life, Bajaj and Niva Bupa. Backend work is real-time voice systems, LLM pipelines and high-volume services.",
+      "type": "Product (SaaS, contact-centre AI)",
+      "industry": "Conversation intelligence / AI",
+      "founded": "2021",
+      "hq": "Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "51–200 (AmbitionBox)",
+      "funding": "Series A: $6.5M led by India Quotient (Aug 2024)",
+      "products": [
+        "AI voicebots",
+        "Auto QA for calls",
+        "Agent assist and coaching"
+      ],
+      "customers": "Physics Wallah, SBI Life, Shaadi.com, Bajaj, Niva Bupa, Aditya Birla, RBL (per the job posting)",
+      "tech": "Go, Python, Kafka, PostgreSQL, Redis, ClickHouse, Qdrant, Kubernetes",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.3",
+          "reviews": 60,
+          "url": "https://ambitionbox.com/overview/convin-overview"
+        }
+      ],
+      "news": [
+        "Aug 2024: raised $6.5M Series A led by India Quotient"
+      ],
+      "watch": [
+        "Startup: work from office in Bengaluru, on-call for services you own"
+      ],
+      "website": "https://convin.ai",
+      "sources": [
+        "https://ambitionbox.com/overview/convin-overview",
+        "https://yourstory.com/2024/08/convin-raises-65-million-in-series-a-funding-led-by-india-quotient"
+      ],
+      "checked": "2026-12-29"
+    },
+    "arting digital": {
+      "name": "Arting Digital Private Limited",
+      "what": "Small private software company registered in Chandigarh in July 2021 (computer-related activities). Little else is public; the job post describes backend work on orders, shipping, billing and inventory modules. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "IT / software",
+      "founded": "2021",
+      "hq": "Chandigarh, India (registered office)",
+      "india": "New Delhi (job location)",
+      "size": "",
+      "funding": "Private; paid-up capital ₹1 lakh",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Very small company with little public information",
+        "Confirm salary and role in writing"
+      ],
+      "website": "",
+      "sources": [
+        "https://instafinancials.com/company/arting-digital-private-limited/U72900CH2021PTC043757"
+      ],
+      "checked": "2026-12-29"
+    },
+    "ge vernova": {
+      "name": "GE Vernova",
+      "what": "Energy company spun off from General Electric in April 2024: gas, nuclear, hydro and steam power, wind turbines, and grid/electrification equipment with digital software. The Bengaluru role builds Python/FastAPI analytics services on AWS for industrial asset performance.",
+      "type": "Product (energy equipment and software)",
+      "industry": "Energy / power",
+      "founded": "2024 (spin-off from GE)",
+      "hq": "Cambridge, Massachusetts, USA",
+      "india": "Bengaluru and others",
+      "size": "About 70,000 employees (2025)",
+      "funding": "Listed on NYSE (GEV)",
+      "products": [
+        "Power (gas, nuclear, hydro, steam)",
+        "Wind turbines",
+        "Electrification and grid software"
+      ],
+      "customers": "Utilities and industrial operators",
+      "tech": "Python, FastAPI, AWS (EKS, Lambda, RDS) (from this posting)",
+      "ratings": [
+        {
+          "site": "AmbitionBox (software engineers)",
+          "value": "3.6",
+          "reviews": 20,
+          "url": "https://ambitionbox.com/reviews/ge-vernova-reviews/software-engineer"
+        }
+      ],
+      "news": [
+        "Apr 2024: spun off from GE and listed on NYSE"
+      ],
+      "watch": [
+        "Software engineer reviews rate salary (2.8) and career growth (2.7) low"
+      ],
+      "website": "https://www.gevernova.com",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GE_Vernova",
+        "https://ambitionbox.com/reviews/ge-vernova-reviews/software-engineer"
+      ],
+      "checked": "2026-12-29"
+    },
+    "kronicle research": {
+      "name": "Kronicle Research Private Limited",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "Research and development (company registry)",
+      "founded": "2017",
+      "hq": "New Delhi, India (registered office, Defence Colony)",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Little public information"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.tofler.in/kronicle-research-private-limited/company/U73200DL2017PTC315016"
+      ],
+      "checked": "2026-12-29"
+    },
+    "hewlett packard enterprise hpe": {
+      "name": "Hewlett Packard Enterprise (HPE)",
+      "what": "Global edge-to-cloud company: servers, storage, networking and hybrid cloud services for businesses. In India it runs large engineering centres; developer roles involve Python/C/C++ on Linux systems software.",
+      "type": "Product (enterprise IT, cloud)",
+      "industry": "Enterprise technology",
+      "founded": "2015 (split from HP)",
+      "hq": "USA",
+      "india": "Bengaluru, Gurugram, Hyderabad",
+      "size": "50k–1 lakh globally; 10k–50k in India (AmbitionBox)",
+      "funding": "Listed (NYSE: HPE)",
+      "products": [
+        "Servers and storage",
+        "Networking",
+        "HPE GreenLake hybrid cloud"
+      ],
+      "customers": "",
+      "tech": "Python, C, C++, Linux (from this posting)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "4.2",
+          "reviews": 3800,
+          "url": "https://ambitionbox.com/overview/hewlett-packard-enterprise-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
+      "website": "https://www.hpe.com",
+      "sources": [
+        "https://ambitionbox.com/overview/hewlett-packard-enterprise-overview"
+      ],
+      "checked": "2026-12-29"
+    },
+    "jfrog": {
+      "name": "JFrog",
+      "what": "Software supply chain company: its Artifactory repository, Xray security scanning and related tools help companies store, secure and ship software packages and AI models. Backend engineers in Bengaluru build Java/Go microservices for its cloud platform.",
+      "type": "Product (DevOps SaaS)",
+      "industry": "Developer tools / DevSecOps",
+      "founded": "2008",
+      "hq": "Sunnyvale, California, USA (also Netanya, Israel)",
+      "india": "Bengaluru",
+      "size": "About 1,800 employees; 201–500 in India",
+      "funding": "Listed on NASDAQ (FROG)",
+      "products": [
+        "Artifactory",
+        "Xray",
+        "Curation",
+        "JFrog ML"
+      ],
+      "customers": "Used by most of the Fortune 100 (per the posting)",
+      "tech": "Java, Go, Kubernetes, Helm, PostgreSQL",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.6",
+          "reviews": 7,
+          "url": "https://ambitionbox.com/overview/jfrog-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
+      "website": "https://jfrog.com",
+      "sources": [
+        "https://stockanalysis.com/stocks/frog/company",
+        "https://ambitionbox.com/overview/jfrog-overview"
+      ],
+      "checked": "2026-12-29"
     }
   }
 }

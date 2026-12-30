@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "note": "Keys are tab:job id.",
   "jobs": {
     "shreyash-backend:e00643f237ae": {
@@ -20538,6 +20538,780 @@
         "Security"
       ],
       "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I implemented JWT auth and RBAC across a multi-level user hierarchy, with Redis session caching. I scheduled heavy batch jobs off-peak with transactional safeguards and audit logging, cutting system load by 30%."
+    },
+    "shreyash-backend:cfa7ed49ed71": {
+      "score": 7.5,
+      "verdict": "Apply",
+      "reason": "Remote Python backend role asking 3+ years with FastAPI/Django, async and concurrency: close to his asyncio work; Python packaging and GraphQL are new.",
+      "missing": [
+        "FastAPI/Django in production",
+        "PostgreSQL",
+        "GraphQL",
+        "Python packaging (PyPI)",
+        "Docker"
+      ],
+      "message": "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the Python Developer role at goML and would value a quick chat or a referral.",
+      "bullets": [
+        "Built an event-driven Python service with asyncio and Kafka (aiokafka) that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback",
+        "Daily asyncio and multithreading in long-running services; own features end to end, from design to release",
+        "Designed a modular, factory-based abstraction layer and a singleton feature manager backed by a cached JSON config, so new variants became a config change",
+        "Built high-availability Python services: health checks, state sync, automatic failover and failback across data centers"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:6263eb545d12": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "Remote Python backend role (REST APIs, microservices, Django/Flask/FastAPI) with no experience bar stated; good stack fit, but little is said about the company.",
+      "missing": [
+        "REST APIs in production",
+        "PostgreSQL",
+        "NoSQL (MongoDB)",
+        "Docker"
+      ],
+      "message": "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the Python Developer role at BrezQ and would value a quick chat or a referral.",
+      "bullets": [
+        "Built an event-driven Python service with asyncio and Kafka (aiokafka) that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback",
+        "Built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore",
+        "Designed a modular, factory-based abstraction layer and a singleton feature manager backed by a cached JSON config, so new variants became a config change",
+        "Daily asyncio and multithreading in long-running services; own features end to end, from design to release"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:3e88ebf6d499": {
+      "score": 4,
+      "verdict": "Skip",
+      "reason": "Junior role for 1–2 years, mainly Node.js/NestJS with some Frappe Python, six days a week.",
+      "missing": [
+        "Node.js/NestJS",
+        "Frappe/ERPNext"
+      ]
+    },
+    "shreyash-backend:f9274ec71f8c": {
+      "score": 6.5,
+      "verdict": "Maybe",
+      "reason": "Northern Arc (NBFC) Python role, 2–5 years, Bengaluru; recruiter Rasika More gives her email in the post, but it prefers immediate joiners and wants Flask/Celery/PySpark plus React/Angular.",
+      "missing": [
+        "Flask",
+        "Celery/Dask/PySpark",
+        "React/Angular",
+        "Docker/Kubernetes",
+        "Immediate joining preferred"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:99820e67f2d8": {
+      "score": 4.5,
+      "verdict": "Skip",
+      "reason": "Needs 4+ years and real ML/NLP/Transformers work on top of FastAPI (recruiter Prathi Leela Sudha).",
+      "missing": [
+        "4+ years",
+        "ML/NLP",
+        "RAG/agents"
+      ]
+    },
+    "shreyash-backend:45fd7c6bc455": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Cisco role for 8–11 years with frontend and Kubernetes.",
+      "missing": [
+        "8+ years"
+      ]
+    },
+    "shreyash-backend:194f3e706090": {
+      "score": 1,
+      "verdict": "Skip",
+      "reason": "This is a .NET developer role.",
+      "missing": [
+        ".NET"
+      ]
+    },
+    "shreyash-backend:71e3c8488e39": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Deloitte GenAI developer (Senior Consultant), Python/FastAPI, but asks 4+ years and 2+ years of GenAI work.",
+      "missing": [
+        "4+ years",
+        "GenAI/RAG",
+        "LangChain",
+        "AWS Bedrock"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails."
+    },
+    "shreyash-backend:4474a57ec658": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Good Python/FastAPI product role in Bengaluru (recruiter Shivani Nayak), but it asks 4+ years and some React/TypeScript.",
+      "missing": [
+        "4+ years",
+        "Document pipelines/RAG",
+        "React/TypeScript"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:3b913ab8d12a": {
+      "score": 8,
+      "verdict": "Apply",
+      "reason": "Python backend role in New Delhi for 2–3 years with FastAPI, MySQL, REST APIs and integrations: right level and stack.",
+      "missing": [
+        "REST APIs in production",
+        "Third-party integrations"
+      ],
+      "message": "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the Backend Python Developer role at Arting Digital and would value a quick chat or a referral.",
+      "bullets": [
+        "Built an event-driven Python service with asyncio and Kafka (aiokafka) that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback",
+        "Built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore",
+        "Daily asyncio and multithreading in long-running services; own features end to end, from design to release",
+        "Designed a modular, factory-based abstraction layer and a singleton feature manager backed by a cached JSON config, so new variants became a config change"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:5f8b0d313f7d": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Staff-level AI platform role.",
+      "missing": [
+        "Staff level"
+      ]
+    },
+    "shreyash-backend:dbfb9a235338": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Vague Python listing (1–5 years, NCR hybrid) tied to a GeeksforGeeks hiring programme rather than a clear employer.",
+      "missing": [
+        "REST APIs",
+        "Unclear employer"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:c6f5b001f9f4": {
+      "score": 3,
+      "verdict": "Skip",
+      "reason": "SDE III needing 5+ years.",
+      "missing": [
+        "5+ years"
+      ]
+    },
+    "shreyash-backend:3bc70521d8e4": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Python automation role (2+ years) at Optum, but focused on network security tools like Palo Alto and Zscaler, outside his backend target.",
+      "missing": [
+        "Network security platforms",
+        "JavaScript"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:aa8190c8e787": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Remote agentic AI Python role with no description; check the years and AI depth on the posting.",
+      "missing": [
+        "Agentic AI/LLMs"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:fa7cd41f339d": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Cisco role for 7+ years.",
+      "missing": [
+        "7+ years"
+      ]
+    },
+    "shreyash-backend:787ded491835": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Barclays Python role centred on LLM apps, RAG and evaluation; his backend skills fit but the GenAI depth is missing.",
+      "missing": [
+        "LLM/GenAI",
+        "RAG",
+        "CI/CD"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers. I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails."
+    },
+    "shreyash-backend:8333d15e1c24": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "Python Django REST Framework role in Gurugram; no description, so check years. DRF is a gap.",
+      "missing": [
+        "Django/DRF",
+        "REST APIs in production"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:653353e9b30f": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "C++ role with only basic Python.",
+      "missing": [
+        "C++"
+      ]
+    },
+    "shreyash-backend:4b7f282e4b28": {
+      "score": 3,
+      "verdict": "Skip",
+      "reason": "Pure data-engineering role, and the closing date (29 Dec) has passed.",
+      "missing": [
+        "Data engineering"
+      ]
+    },
+    "shreyash-backend:ff05cf38f4d8": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Generic remote software developer role at Pilgrim with no description; stack unknown.",
+      "missing": [],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:6772d2e68d7c": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Senior backend role at LoansJagat in Noida with no description; check years and stack.",
+      "missing": [
+        "Seniority unclear"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:923ea8a7622e": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "UKG Software Engineer III in Pune with no description; check years and stack.",
+      "missing": [
+        "Stack unclear"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend:4c414fab708e": {
+      "score": 4.5,
+      "verdict": "Skip",
+      "reason": "Senior software engineer at Alight with no description; seniority and stack unclear.",
+      "missing": [
+        "Seniority unclear"
+      ]
+    },
+    "shreyash-backend-posts:ec8bd9cdfb7b": {
+      "score": 4.5,
+      "verdict": "Skip",
+      "reason": "Mamsys post (recruiter Pankaj Sharma, email given): DevOps needs 5+ years; the other role is AI full stack with JS/TS and LLMs, onsite Pune.",
+      "missing": [
+        "Full stack (JS/TS)",
+        "LLMs/GenAI",
+        "5+ years for DevOps"
+      ]
+    },
+    "shreyash-backend-posts:3646e70a3f02": {
+      "score": 1,
+      "verdict": "Skip",
+      "reason": "Not a hiring post: a personal AI project showcase.",
+      "missing": []
+    },
+    "shreyash-backend-posts:fa3ae4b7613a": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "GE Vernova Software Engineer (job R5062763), Bengaluru, 3–5 years, Python/FastAPI/PostgreSQL on AWS; shared by a creator (Medium trust), so check and apply on GE's careers page.",
+      "missing": [
+        "PostgreSQL",
+        "AWS/EKS/Kubernetes",
+        "React/Angular/Vue"
+      ],
+      "message": "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the Software Engineer (R5062763) role at GE Vernova and would value a quick chat or a referral.",
+      "bullets": [
+        "Built an event-driven Python service with asyncio and Kafka (aiokafka) that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback",
+        "Built high-availability Python services: health checks, state sync, automatic failover and failback across data centers",
+        "Built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore",
+        "Daily asyncio and multithreading in long-running services; own features end to end, from design to release"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend-posts:3656630c9d30": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Automation Anywhere RPA developer, 4+ years.",
+      "missing": [
+        "RPA/Automation Anywhere",
+        "4+ years"
+      ]
+    },
+    "shreyash-backend-posts:14dea38e7546": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "Python Django/FastAPI backend role for 2–4 years, but hybrid in Kerala, outside his cities.",
+      "missing": [
+        "Django",
+        "Location (Kerala)"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers."
+    },
+    "shreyash-backend-posts:81204f9746e8": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Apple factory SRE in Bengaluru (1–2 years): Linux, Python and Kafka fit, but it is ops and networking-heavy with on-call; shared by a creator, apply on Apple's site.",
+      "missing": [
+        "Ansible",
+        "Monitoring/Prometheus",
+        "Sysadmin/networking ops"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built high-availability services in Python, with health checks, state sync and automatic failover and failback across data centers. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback."
+    },
+    "shreyash-backend-posts:3ec67108331c": {
+      "score": 6.5,
+      "verdict": "Maybe",
+      "reason": "Delta Technology Hub AI SDE, 2–4 years, Bengaluru: Python is accepted, but it leans heavily on AWS services, OpenShift, Docker/Kubernetes and AI services; shared by a creator.",
+      "missing": [
+        "AWS depth",
+        "Docker/Kubernetes/OpenShift",
+        "Bedrock/SageMaker"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails."
+    },
+    "shreyash-backend-posts:4c2be36665fb": {
+      "score": 1,
+      "verdict": "Skip",
+      "reason": "Roles are content moderation, lead C++ and QA: none fit.",
+      "missing": []
+    },
+    "shreyash-backend-posts:f29c2d859586": {
+      "score": 4,
+      "verdict": "Skip",
+      "reason": "AI agent developer at Kedia Capital, onsite in Kalyan (Mumbai), LangChain/LangGraph; outside his cities and pay up to 15 LPA.",
+      "missing": [
+        "LangChain/LangGraph",
+        "Location"
+      ]
+    },
+    "shreyash-backend-posts:f70f78408f38": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Python developer (2–3 years) in Bangalore for an unnamed defence/UAV client via an HR consultancy; full-stack leaning.",
+      "missing": [
+        "Full stack",
+        "Defence domain",
+        "Unnamed client"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I built a configuration service that applies centrally pushed changes to running services at runtime, with backup and automatic restore when an update fails."
+    },
+    "shreyash-backend-posts:16bef910e3d1": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Developer marketing / growth role, not backend engineering.",
+      "missing": [
+        "Marketing"
+      ]
+    },
+    "shreyash-backend-posts:9e90658d3683": {
+      "score": 1,
+      "verdict": "Skip",
+      "reason": "Not a hiring post: an article about forward-deployed engineers.",
+      "missing": []
+    },
+    "shreyash-backend-posts:74cdc32b8b98": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "QuantaNova (quant trading, Gurugram, onsite) Software Engineer, Backend & Data Pipelines, 2+ years: concurrency and low-latency Python fit his asyncio work; Go and MongoDB are gaps. Apply through their careers link.",
+      "missing": [
+        "Golang",
+        "MongoDB",
+        "AWS",
+        "Low-latency trading systems"
+      ],
+      "message": "Hi, I'm Shreyash, a Python backend engineer with nearly 3 years at Nirad Networks. I built an event-driven asyncio service on Kafka with TLS/mTLS and automatic rollback, plus HA failover services and a runtime config-management service. I'm interested in the Software Engineer, Backend & Data Pipelines role at QuantaNova Technologies and would value a quick chat or a referral.",
+      "bullets": [
+        "Built an event-driven Python service with asyncio and Kafka (aiokafka) that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback",
+        "Scaled connection setup to 6,000 concurrent secure connections with batching and optimized scripts",
+        "Built high-availability Python services: health checks, state sync, automatic failover and failback across data centers",
+        "Daily asyncio and multithreading in long-running services; own features end to end, from design to release"
+      ],
+      "pitch": "I'm a Python backend engineer with nearly 3 years at Nirad Networks, building long-running backend services. I built an event-driven Python service with asyncio and Kafka that streams events to the cloud and applies verified updates, with TLS/mTLS, retries and automatic rollback. I scaled connection setup to 6,000 concurrent secure connections by batching the work and optimizing the startup scripts."
+    },
+    "shreyash-backend-posts:8596180fc16c": {
+      "score": 0,
+      "verdict": "Skip",
+      "reason": "Job-seeker post, not a job.",
+      "missing": []
+    },
+    "akanksha-java:249d73c52f51": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Needs 6+ years.",
+      "missing": [
+        "6+ years"
+      ]
+    },
+    "akanksha-java:5405e31eed49": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "Spring Boot banking APIs with JWT/OAuth (0–5 years), a good fit, but based in Mumbai and the listing is aggregated.",
+      "missing": [
+        "Location (Mumbai)",
+        "GraphQL",
+        "CI/CD"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I built supplier onboarding and approval APIs on PostgreSQL and Hibernate, with JSON-driven dynamic forms by business type and country. I implemented JWT auth and RBAC across a multi-level user hierarchy, with Redis session caching."
+    },
+    "akanksha-java:5d6a93e3b8bb": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Lead role needing six or more years.",
+      "missing": [
+        "6+ years",
+        "Lead role"
+      ]
+    },
+    "akanksha-java:888d45aaeb6d": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Wells Fargo senior role asking 4+ years; payments-domain experience is a plus for her, but it is a stretch.",
+      "missing": [
+        "4+ years",
+        "Wires/payments messaging"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:d1e8ee25e1e8": {
+      "score": 7.5,
+      "verdict": "Apply",
+      "reason": "Java developer in Bangalore for 2+ years: Core Java, Hibernate, Spring Boot, microservices and REST: matches her stack.",
+      "missing": [
+        "SOAP web services"
+      ],
+      "message": "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the Java Developer role at Sketch Brahma Technologies. Could we connect, or could you refer me?",
+      "bullets": [
+        "Spring Boot APIs for a full audit lifecycle (booking, auditor assignment, automated scoring and grading, Draft-Review-Approval workflows) for a European retail client",
+        "Supplier onboarding and approval APIs with PostgreSQL and Hibernate, JSON-driven dynamic forms by business type and country",
+        "Off-peak batch scheduling with transactional safeguards and audit/delivery logging: system load down 30%",
+        "Refactored a legacy codebase with generics and design patterns: technical debt down 70%"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I scheduled heavy batch jobs off-peak with transactional safeguards and audit logging, cutting system load by 30%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:6448b292c6e7": {
+      "score": 6.5,
+      "verdict": "Maybe",
+      "reason": "Guidewire remote Java microservices + agentic AI role; no description, so check years. Her Spring AI/RAG work helps.",
+      "missing": [
+        "Agentic AI depth",
+        "Years unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I've used Spring AI with RAG to process AI-extracted supplier data and match signatures. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:25c57911c258": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Needs 7+ years.",
+      "missing": [
+        "7+ years"
+      ]
+    },
+    "akanksha-java:abe4876e6e01": {
+      "score": 8,
+      "verdict": "Apply",
+      "reason": "ACI Worldwide (payments software) Software Engineer in Bangalore, 3–6 years, Java/Spring Boot/PL-SQL: her AEPS/BBPS payments work is a strong angle.",
+      "missing": [
+        "Kubernetes",
+        "PL/SQL",
+        "JSP"
+      ],
+      "message": "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the Software Engineer role at ACI Worldwide. Could we connect, or could you refer me?",
+      "bullets": [
+        "Built high-availability REST APIs for AEPS, BBPS, DMT, recharge, Aadhaar Pay and wallet-to-bank payouts (B2B and B2C); real-time AEPS with live document capture cut fraud risk by 25%",
+        "Implemented JWT auth, RBAC across a multi-level user hierarchy and Redis session caching; hierarchical commission distribution with real-time payouts",
+        "Off-peak batch scheduling with transactional safeguards and audit/delivery logging: system load down 30%",
+        "Refactored a legacy codebase with generics and design patterns: technical debt down 70%"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:cd8f165c75e6": {
+      "score": 3,
+      "verdict": "Skip",
+      "reason": "Aggregator copy of a MongoDB role asking 4+ years; MongoDB's own senior listing needs 7+.",
+      "missing": [
+        "4+ years"
+      ]
+    },
+    "akanksha-java:fdcda8460f31": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Senior Java/Spring Boot role on Azure and Cosmos DB in Bengaluru; years not stated and the same text is posted by PHP Experts India, so apply to one.",
+      "missing": [
+        "Azure",
+        "Cosmos DB",
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows. A refactor I led with generics and design patterns cut our technical debt by 70%."
+    },
+    "akanksha-java:e8a6dca2cb16": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Same senior Java/Azure listing as IOT Solutions World; apply to one.",
+      "missing": [
+        "Azure",
+        "Cosmos DB",
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows. A refactor I led with generics and design patterns cut our technical debt by 70%."
+    },
+    "akanksha-java:534e0cecdb70": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Needs 7+ years.",
+      "missing": [
+        "7+ years"
+      ]
+    },
+    "akanksha-java:793cd38338c2": {
+      "score": 3,
+      "verdict": "Skip",
+      "reason": "Oracle OCI role needing 5+ years including 3 as senior/lead (accommodations inbox, not a recruiter).",
+      "missing": [
+        "5+ years",
+        "Kubernetes"
+      ]
+    },
+    "akanksha-java:441fcf4452a9": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "Remote Java backend role with no description; check the employer and years.",
+      "missing": [
+        "Details unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:75323a7cc989": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Remote senior Java role with no description; check years.",
+      "missing": [
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:7017de3b7837": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Cognizant remote senior Java role with no description; check years.",
+      "missing": [
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:fe9e868dbf63": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "BNP Paribas senior Java role, no description; the Java Backend Developer listing is the better fit, so apply to one.",
+      "missing": [
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:8faf29dacbd3": {
+      "score": 6.5,
+      "verdict": "Maybe",
+      "reason": "BNP Paribas Java backend role (bank) with no description; check years and location before applying.",
+      "missing": [
+        "Details unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:bebc7291050a": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Remote Java role at SoftSages (staffing-type firm), no description.",
+      "missing": [
+        "Details unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:85563ffad50a": {
+      "score": 4.5,
+      "verdict": "Skip",
+      "reason": "Java + Angular full-stack role in Hyderabad, outside her cities.",
+      "missing": [
+        "Location (Hyderabad)",
+        "Angular"
+      ]
+    },
+    "akanksha-java:261469193df1": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "TSYS Java backend role (3–6 years), payments company, but in Pune.",
+      "missing": [
+        "Location (Pune)",
+        "Gradle",
+        "SonarQube/Checkmarx"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:5953647d03a1": {
+      "score": 6,
+      "verdict": "Maybe",
+      "reason": "Same Coforge Java role with PL/SQL and shell scripting; apply to just one Coforge listing.",
+      "missing": [
+        "PL/SQL",
+        "Shell scripting"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:8b63f87fc169": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "Coforge Java developer, 2–5 years, hybrid Greater Noida/Delhi NCR: right level and city; screening asks about shell scripting and PL/SQL.",
+      "missing": [
+        "PL/SQL",
+        "Shell scripting"
+      ],
+      "message": "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the Java Developer role at Coforge. Could we connect, or could you refer me?",
+      "bullets": [
+        "Spring Boot APIs for a full audit lifecycle (booking, auditor assignment, automated scoring and grading, Draft-Review-Approval workflows) for a European retail client",
+        "Off-peak batch scheduling with transactional safeguards and audit/delivery logging: system load down 30%",
+        "Implemented JWT auth, RBAC across a multi-level user hierarchy and Redis session caching; hierarchical commission distribution with real-time payouts",
+        "Refactored a legacy codebase with generics and design patterns: technical debt down 70%"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:468d836ce403": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "Newgen (Noida product company) Software Engineer/Senior SE, 2+ years, Java, J2EE, SQL/Oracle: right level and close to home.",
+      "missing": [
+        "Oracle SQL",
+        "J2EE"
+      ],
+      "message": "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the Software Engineer / Senior Software Engineer role at Newgen Software Technologies. Could we connect, or could you refer me?",
+      "bullets": [
+        "Spring Boot APIs for a full audit lifecycle (booking, auditor assignment, automated scoring and grading, Draft-Review-Approval workflows) for a European retail client",
+        "Supplier onboarding and approval APIs with PostgreSQL and Hibernate, JSON-driven dynamic forms by business type and country",
+        "Parameter-driven calculation engine for dynamic finance rules on AI-extracted supplier data: manual calculations down 80%",
+        "Refactored a legacy codebase with generics and design patterns: technical debt down 70%"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. I built supplier onboarding and approval APIs on PostgreSQL and Hibernate, with JSON-driven dynamic forms by business type and country."
+    },
+    "akanksha-java:2ac18cd11fff": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Tech lead role.",
+      "missing": [
+        "Lead role"
+      ]
+    },
+    "akanksha-java:5dbd2a2d40dc": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "AI developer role (NLP, prompts, POCs) at Endpoint Clinical, Bangalore; Java is not the focus.",
+      "missing": [
+        "NLP",
+        "AI tooling"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I've used Spring AI with RAG to process AI-extracted supplier data and match signatures. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:1d066b05731e": {
+      "score": 1,
+      "verdict": "Skip",
+      "reason": "Support tower lead for Saviynt.",
+      "missing": [
+        "Lead role",
+        "Saviynt"
+      ]
+    },
+    "akanksha-java:b72fcd133da8": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Equifax Software Engineer I (entry level) remote, no description; likely below her level.",
+      "missing": [
+        "Details unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:1aa684023387": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "TeamViewer senior backend (integrations) role in Noida; no description, so check years and stack.",
+      "missing": [
+        "Senior level",
+        "Stack unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:b49c76bbe68a": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Senior backend role at QTrino Labs, Gurugram, no description.",
+      "missing": [
+        "Senior level",
+        "Stack unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:4c414fab708e": {
+      "score": 5,
+      "verdict": "Maybe",
+      "reason": "Alight senior SE in Gurgaon, no description; check years and stack.",
+      "missing": [
+        "Senior level"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. A refactor I led with generics and design patterns cut our technical debt by 70%. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%."
+    },
+    "akanksha-java:3c77435d6a0b": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "Kobie Software Engineer in Bengaluru, no description; check stack.",
+      "missing": [
+        "Stack unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java:b4f0461d0d20": {
+      "score": 5.5,
+      "verdict": "Maybe",
+      "reason": "athenahealth backend MTS in Bengaluru, no description; check years and stack.",
+      "missing": [
+        "Stack unclear"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. At Paymonk I built high-availability payment APIs (AEPS, BBPS, DMT, payouts) for B2B and B2C users, including real-time AEPS with live document capture that cut fraud risk by 25%. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java-posts:3ec67108331c": {
+      "score": 7,
+      "verdict": "Apply",
+      "reason": "Delta Technology Hub AI SDE, 2–4 years, Bengaluru: Java accepted, and her AWS and Spring AI/RAG work fit the LLM-integration part. Shared by a creator (Medium trust), so check the original post and apply on Delta's site.",
+      "missing": [
+        "Docker/Kubernetes/OpenShift",
+        "AWS depth",
+        "Bedrock/SageMaker"
+      ],
+      "message": "Hi, I'm Akanksha, a Java backend developer with 3+ years on Spring Boot. At Paymonk I built AEPS, BBPS and DMT payment APIs with JWT/RBAC and Redis, cutting fraud risk by 25% with live AEPS checks, and at Harij Softech I build audit and compliance workflows, a finance rules engine and batch services for a European retail client. I'd love to be considered for the Software Development Engineer – AI role at Delta Technology Hub. Could we connect, or could you refer me?",
+      "bullets": [
+        "Implemented JWT auth, RBAC across a multi-level user hierarchy and Redis session caching; hierarchical commission distribution with real-time payouts",
+        "Off-peak batch scheduling with transactional safeguards and audit/delivery logging: system load down 30%",
+        "Parameter-driven calculation engine for dynamic finance rules on AI-extracted supplier data: manual calculations down 80%",
+        "Built high-availability REST APIs for AEPS, BBPS, DMT, recharge, Aadhaar Pay and wallet-to-bank payouts (B2B and B2C); real-time AEPS with live document capture cut fraud risk by 25%"
+      ],
+      "pitch": "I'm a Java backend developer with 3+ years building Spring Boot microservices. I've used Spring AI with RAG to process AI-extracted supplier data and match signatures. At Harij Softech I help build a central audit and compliance platform for a European retail client, with Spring Boot APIs for the full audit lifecycle, automated scoring and Draft-Review-Approval workflows."
+    },
+    "akanksha-java-posts:cf59fdc42de4": {
+      "score": 0,
+      "verdict": "Skip",
+      "reason": "US job (Costa Mesa) needing Korean.",
+      "missing": []
+    },
+    "akanksha-java-posts:2e9af121777b": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Veeva Vault developer via Net2Source, immediate to 20 days notice.",
+      "missing": [
+        "Veeva Vault"
+      ]
+    },
+    "akanksha-java-posts:ac71b38af938": {
+      "score": 4,
+      "verdict": "Skip",
+      "reason": "Vague job-page post with no company named; immediate joiners preferred.",
+      "missing": [
+        "Unclear employer"
+      ]
+    },
+    "akanksha-java-posts:625bef9633a0": {
+      "score": 2,
+      "verdict": "Skip",
+      "reason": "Round-up of many unrelated roles.",
+      "missing": []
     }
   }
 }

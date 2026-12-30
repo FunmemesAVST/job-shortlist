@@ -2015,6 +2015,256 @@
         "https://ambitionbox.com/overview/jfrog-overview"
       ],
       "checked": "2026-12-29"
+    },
+    "goml": {
+      "name": "goML",
+      "what": "Generative AI services company that designs, builds and runs GenAI and ML solutions for mid-size and large businesses, mostly on AWS (Amazon Bedrock). Developers build the backend APIs, Python services and LLM integrations behind client projects.",
+      "type": "Services (GenAI consulting and development)",
+      "industry": "Generative AI / AI services",
+      "founded": "",
+      "hq": "",
+      "india": "Coimbatore office (per its job posts); remote-first",
+      "size": "70+ people (as of a Lyzr webinar)",
+      "funding": "Private startup",
+      "products": [
+        "GenAI pilots and production builds on Amazon Bedrock",
+        "LLM boilerplates for common use cases",
+        "Migration framework from OpenAI/GCP to Bedrock"
+      ],
+      "customers": "Mid-market and enterprise clients in healthcare, life sciences, financial services and technology (says 80+ production use cases).",
+      "tech": "Python, FastAPI/Django/Flask, AWS Bedrock, LangChain",
+      "ratings": [],
+      "news": [
+        "Oct 2025: signed a three-year strategic collaboration agreement with AWS"
+      ],
+      "watch": [
+        "Client-project (services) work rather than one in-house product",
+        "Startup: ask about team size and project stability"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.einpresswire.com/article/858597859/goml-signs-strategic-collaboration-agreement-with-aws-to-accelerate-gen-ai-adoption",
+        "https://www.lyzr.ai/webinar/in-conversation-with-goml-building-a-genai-practice-a-journey-to-1m/",
+        "https://aws.amazon.com/blogs/apn/tag/goml"
+      ],
+      "checked": "2026-12-30"
+    },
+    "brezq": {
+      "name": "BrezQ",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "Unknown",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Little public information: confirm the company is real and the role is permanent before sharing documents",
+        "Never pay a fee"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.foundit.in/job/python-developer-brezq-india-57682071"
+      ],
+      "checked": "2026-12-30"
+    },
+    "quantanova technologies": {
+      "name": "QuantaNova Technologies",
+      "what": "Young quantitative trading firm in Gurugram building an AI-first trading and investment platform; research, technology and execution are built in-house and run in live markets. Backend engineers work on low-latency, concurrent data pipelines and trading systems.",
+      "type": "Product (proprietary/quant trading)",
+      "industry": "Quantitative trading / fintech",
+      "founded": "",
+      "hq": "Golf Course Road, Gurugram, India",
+      "india": "Gurugram",
+      "size": "",
+      "funding": "Private (LLP)",
+      "products": [],
+      "customers": "",
+      "tech": "Python, Golang, AWS, MongoDB (from its hiring post)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Small, new firm: little public information beyond job posts",
+        "Onsite in Gurugram"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.foundit.in/job/quantitative-researcher-intern-quantanova-technologies-llp-gurugram-37494095"
+      ],
+      "checked": "2026-12-30"
+    },
+    "sketch brahma technologies": {
+      "name": "Sketch Brahma Technologies",
+      "what": "Bengaluru design and development studio that does UI/UX design, branding and web and mobile app development for client companies. Developers build client apps rather than one in-house product.",
+      "type": "Services (design and app development agency)",
+      "industry": "Software development / design services",
+      "founded": "2017",
+      "hq": "HBR Layout, Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "Under 50 people",
+      "funding": "Private",
+      "products": [
+        "UI/UX design",
+        "Web and mobile app development",
+        "Branding and motion design"
+      ],
+      "customers": "Clients listed include ZestMoney, SymphonyAI, KredX, SatSure and Arya.ai.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Agency work: projects change with clients"
+      ],
+      "website": "https://sketchbrahma.com",
+      "sources": [
+        "https://www.designrush.com/agency/profile/sketch-brahma-technologies",
+        "https://yourstory.com/companies/sketch-brahma"
+      ],
+      "checked": "2026-12-30"
+    },
+    "aci worldwide": {
+      "name": "ACI Worldwide",
+      "what": "US payments software company whose products let banks, merchants and billers process real-time payments, card transactions and fraud checks. Engineers in Bangalore work on its core payment products, mostly in Java.",
+      "type": "Product (payments software)",
+      "industry": "Payments / fintech",
+      "founded": "1975",
+      "hq": "Elkhorn, Nebraska, USA",
+      "india": "Bangalore (engineering)",
+      "size": "About 2,900 employees",
+      "funding": "Listed on NASDAQ (ACIW)",
+      "products": [
+        "ACI real-time payments",
+        "ACI Issuing and Acquiring",
+        "ACI Fraud Management",
+        "Payments Orchestration Platform",
+        "Speedpay (bill payments)"
+      ],
+      "customers": "Banks, merchants, billers, insurers, utilities and governments worldwide.",
+      "tech": "Java, J2EE, Spring Boot, PL/SQL, Kubernetes (from the job post)",
+      "ratings": [],
+      "news": [],
+      "watch": [],
+      "website": "https://www.aciworldwide.com",
+      "sources": [
+        "https://stockanalysis.com/stocks/aciw/company"
+      ],
+      "checked": "2026-12-30"
+    },
+    "newgen software technologies": {
+      "name": "Newgen Software Technologies",
+      "what": "Indian product company that sells a low-code platform for document management, workflow automation and customer communications, used mainly by banks, insurers and governments. Developers build and customise its Java-based enterprise products.",
+      "type": "Product (enterprise software, low-code platform)",
+      "industry": "Enterprise software / BFSI",
+      "founded": "1992",
+      "hq": "New Delhi, India (development centre in Noida)",
+      "india": "Noida and other cities",
+      "size": "",
+      "funding": "Listed on NSE/BSE (NEWGEN)",
+      "products": [
+        "Low-code / agentic process automation platform",
+        "Document management and imaging",
+        "Banking solutions (about two-thirds of revenue)"
+      ],
+      "customers": "About 500 customers in 79 countries, mostly banks, insurers and government.",
+      "tech": "Java, J2EE, SQL/Oracle (from the job post)",
+      "ratings": [],
+      "news": [
+        "FY26 (Mar 2026): revenue about ₹1,574 crore, net profit about ₹301 crore"
+      ],
+      "watch": [
+        "Job post mentions shift work or client-site deployments when needed"
+      ],
+      "website": "https://newgensoft.com",
+      "sources": [
+        "https://www.screener.in/company/NEWGEN/consolidated"
+      ],
+      "checked": "2026-12-30"
+    },
+    "coforge": {
+      "name": "Coforge",
+      "what": "Large Indian IT services company (formerly NIIT Technologies) that builds and maintains software for clients in banking, insurance, travel and other industries. Developers usually work on client projects.",
+      "type": "Services (IT consulting and outsourcing)",
+      "industry": "IT services",
+      "founded": "1992",
+      "hq": "Greater Noida (Gautam Buddha Nagar), India",
+      "india": "Greater Noida, Noida, Hyderabad, Bengaluru, Pune and more",
+      "size": "About 27,000 employees",
+      "funding": "Listed on NSE (COFORGE)",
+      "products": [
+        "Application development and maintenance",
+        "Cloud, data and AI services",
+        "Digital and product engineering"
+      ],
+      "customers": "Banking, insurance, travel and transportation companies among others.",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Services work: you'll be placed on a client project"
+      ],
+      "website": "https://www.coforge.com",
+      "sources": [
+        "https://stockanalysis.com/quote/nse/COFORGE/company"
+      ],
+      "checked": "2026-12-30"
+    },
+    "delta technology hub": {
+      "name": "Delta Technology Hub",
+      "what": "Delta Air Lines' own technology centre in Bengaluru (wholly owned subsidiary) that builds software and data products used in Delta's operations and by its customers.",
+      "type": "Captive tech centre (airline, in-house technology)",
+      "industry": "Aviation / airline technology",
+      "founded": "",
+      "hq": "Bengaluru, India (parent: Delta Air Lines, Atlanta, USA)",
+      "india": "Bengaluru",
+      "size": "About 840+ employees in India (Great Place to Work page)",
+      "funding": "Subsidiary of Delta Air Lines (NYSE: DAL)",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "The role was found via a creator's LinkedIn post: apply on Delta's own careers site"
+      ],
+      "website": "",
+      "sources": [
+        "https://www.greatplacetowork.in/great/company/delta-technology-hub-legal-registration-name-dal-global-technology-hub-llp"
+      ],
+      "checked": "2026-12-30"
+    },
+    "northern arc capital": {
+      "name": "Northern Arc Capital",
+      "what": "Chennai-based listed NBFC that lends to retail, microfinance, MSME and vehicle-loan borrowers and runs debt platforms. Tech teams build its lending and data platforms.",
+      "type": "Financial services (NBFC, in-house technology)",
+      "industry": "Lending / NBFC",
+      "founded": "1989",
+      "hq": "IIT Madras Research Park, Chennai, India",
+      "india": "Chennai, Bengaluru and others",
+      "size": "About 3,200 employees",
+      "funding": "Listed on NSE (NORTHARC)",
+      "products": [
+        "Retail, MSME and microfinance loans",
+        "Altifi",
+        "Nimbus",
+        "nPOS",
+        "NuScore"
+      ],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [],
+      "website": "https://www.northernarc.com",
+      "sources": [
+        "https://stockanalysis.com/quote/nse/NORTHARC/company"
+      ],
+      "checked": "2026-12-30"
     }
   }
 }

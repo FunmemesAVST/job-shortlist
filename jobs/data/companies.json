@@ -2265,6 +2265,218 @@
         "https://stockanalysis.com/quote/nse/NORTHARC/company"
       ],
       "checked": "2026-12-30"
+    },
+    "quazynix tech": {
+      "name": "Quazynix Tech",
+      "what": "Small, very new Bangalore private company (registered July 2024, 'information service activities'). Public details about its products or clients are thin; its job post describes Python backend, APIs and microservices work.",
+      "type": "Unknown (very new private company)",
+      "industry": "IT / software",
+      "founded": "2024",
+      "hq": "Bangalore (Basaveshwarnagar), India",
+      "india": "Bangalore",
+      "size": "Small (paid-up capital ₹1 lakh)",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "Python, FastAPI/Django/Flask, PostgreSQL/MySQL, Redis, Kafka/RabbitMQ, AWS/GCP, Docker/Kubernetes (from its job post)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Very new company (incorporated 29 Jul 2024) with little public information: check its website and LinkedIn",
+        "Job post says start date \"Immediate\": ask about notice period",
+        "Never pay any fee to get a job"
+      ],
+      "website": "",
+      "sources": [
+        "https://companies.dubleu.co/company/quazynix-tech-private-limited-U63999KA2024PTC191416"
+      ],
+      "checked": "2026-12-31"
+    },
+    "comviva": {
+      "name": "Comviva",
+      "what": "Tech Mahindra company that builds digital and mobile software for telecom operators and financial firms: mobile financial services, customer value management, messaging and value-added services. Developers work on enterprise backend platforms used by operators.",
+      "type": "Product + services (telecom and fintech software)",
+      "industry": "Telecom software / fintech",
+      "founded": "1999",
+      "hq": "Gurugram, India",
+      "india": "Gurugram (HQ); job post lists Noida and Bengaluru too",
+      "size": "1,000–5,000 (2,200+ in India)",
+      "funding": "Subsidiary of Tech Mahindra (Mahindra Group)",
+      "products": [
+        "mobiquity Pay (mobile financial services)",
+        "Customer value management",
+        "Messaging and mobile data / VAS"
+      ],
+      "customers": "Telecom operators and banks (not named on the page).",
+      "tech": "Python, Django/FastAPI, Temporal/Camunda, Kafka, PostgreSQL, MongoDB (from its job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.2",
+          "reviews": 689,
+          "url": "https://ambitionbox.com/overview/comviva-technology-overview"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "AmbitionBox rating is average (3.2): read recent reviews on salary and work-life balance"
+      ],
+      "website": "",
+      "sources": [
+        "https://ambitionbox.com/overview/comviva-technology-overview"
+      ],
+      "checked": "2026-12-31"
+    },
+    "elite consultancy": {
+      "name": "Elite Consultancy",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "The poster is a BDE at a consultancy, so the real employer is probably a client: ask who it is",
+        "Never pay any fee to get a job"
+      ],
+      "website": "",
+      "sources": [],
+      "checked": "2026-12-31"
+    },
+    "inflection io": {
+      "name": "Inflection.io",
+      "what": "Seattle startup (founded 2021) selling an AI-native B2B marketing automation platform, positioned as an alternative to Marketo. It ingests CRM, warehouse and product events and runs personalised email journeys; backend work is high-volume event and data processing.",
+      "type": "Product (SaaS, B2B marketing automation)",
+      "industry": "Marketing technology",
+      "founded": "2021",
+      "hq": "Seattle, USA",
+      "india": "Bangalore office",
+      "size": "About 47 globally (Apr 2026)",
+      "funding": "Venture-backed, about $14M raised (latest $7.6M, Jun 2024)",
+      "products": [
+        "B2B marketing automation platform",
+        "Keyplay account scoring (acquired 2026)"
+      ],
+      "customers": "Software companies (fast-growing B2B SaaS).",
+      "tech": "Java 11+/Spring Boot, Python, Kafka, relational + NoSQL/columnar DBs (from its job post)",
+      "ratings": [],
+      "news": [
+        "Mar–Apr 2026: acquired Keyplay (account scoring startup)",
+        "Jun 2024: raised $7.6M"
+      ],
+      "watch": [
+        "Small startup (~47 people): expect broad ownership and on-call"
+      ],
+      "website": "https://www.inflection.io",
+      "sources": [
+        "https://www.geekwire.com/2026/seattle-startups-combine-inflection-io-acquires-keyplay-reuniting-longtime-entrepreneurs/",
+        "https://www.geekwire.com/2024/inflection-a-seattle-startup-that-automates-marketing-for-b2b-companies-raises-7-6m/"
+      ],
+      "checked": "2026-12-31"
+    },
+    "paypal": {
+      "name": "PayPal",
+      "what": "Global digital payments company (PayPal, Venmo, Xoom, PayPal POS/Zettle) connecting consumers and merchants. India teams build core platform services such as checkout, risk and decision engines.",
+      "type": "Product (payments / fintech)",
+      "industry": "Payments",
+      "founded": "",
+      "hq": "San Jose, USA",
+      "india": "Bengaluru, Chennai",
+      "size": "7,000+ in India (AmbitionBox)",
+      "funding": "Listed (NASDAQ: PYPL)",
+      "products": [
+        "PayPal",
+        "Venmo",
+        "Xoom",
+        "PayPal POS (Zettle)"
+      ],
+      "customers": "",
+      "tech": "Java, Spring (from its job posts)",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.9",
+          "reviews": 884,
+          "url": "https://ambitionbox.com/overview/paypal-overview"
+        }
+      ],
+      "news": [],
+      "watch": [],
+      "website": "https://www.paypal.com",
+      "sources": [
+        "https://ambitionbox.com/overview/paypal-overview"
+      ],
+      "checked": "2026-12-31"
+    },
+    "moody s": {
+      "name": "Moody's",
+      "what": "Global credit ratings, research and risk-analytics company. Its Bengaluru tech teams build enterprise Java software and analytics for areas like structured finance and asset management.",
+      "type": "Product (financial data and analytics, in-house technology)",
+      "industry": "Financial services / risk analytics",
+      "founded": "",
+      "hq": "New York, USA",
+      "india": "Bengaluru, Gurugram",
+      "size": "Large (global)",
+      "funding": "Listed (NYSE: MCO)",
+      "products": [
+        "Moody's Ratings",
+        "Moody's Analytics risk software and data"
+      ],
+      "customers": "",
+      "tech": "Java, Spring Boot, microservices, AWS, Python (from its job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox (Bengaluru)",
+          "value": "4.0",
+          "reviews": 86,
+          "url": "https://ambitionbox.com/reviews/moodys-reviews/bengaluru-location"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Reviews rate promotions (3.3) and skill development (3.4) lowest"
+      ],
+      "website": "https://www.moodys.com",
+      "sources": [
+        "https://ambitionbox.com/reviews/moodys-reviews/bengaluru-location"
+      ],
+      "checked": "2026-12-31"
+    },
+    "testsigma": {
+      "name": "Testsigma",
+      "what": "Indian SaaS startup (founded 2019) making a cloud test-automation platform, now with GenAI features. Backend engineers build the distributed services behind the product.",
+      "type": "Product (SaaS, test automation)",
+      "industry": "Developer tools",
+      "founded": "2019",
+      "hq": "Bengaluru, India",
+      "india": "Bengaluru",
+      "size": "About 220",
+      "funding": "About $12.8M (Series A $8.2M led by MassMutual Ventures, Jun 2024; seed $4.6M from Accel and STRIVE, Feb 2022)",
+      "products": [
+        "Testsigma test automation platform"
+      ],
+      "customers": "",
+      "tech": "Java, Golang, REST microservices, AWS/GCP, Kafka (from the hiring post)",
+      "ratings": [],
+      "news": [
+        "Jun 2024: raised $8.2M to add GenAI to its platform"
+      ],
+      "watch": [
+        "The LinkedIn post was shared by a career-community account, not Testsigma: apply via Testsigma's own careers page"
+      ],
+      "website": "https://testsigma.com",
+      "sources": [
+        "https://inc42.com/company/testsigma/latest/",
+        "https://www.outlookbusiness.com/corporate/testsigma-raises-82-million-to-expand-genai-vertical"
+      ],
+      "checked": "2026-12-31"
     }
   }
 }

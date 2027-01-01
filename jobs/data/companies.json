@@ -2477,6 +2477,153 @@
         "https://www.outlookbusiness.com/corporate/testsigma-raises-82-million-to-expand-genai-vertical"
       ],
       "checked": "2026-12-31"
+    },
+    "serideo ai": {
+      "name": "Serideo AI",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "Unknown",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Very little public information: check the company's LinkedIn page, website and the people interviewing you before applying",
+        "Never pay a fee to get a job"
+      ],
+      "website": "",
+      "sources": [],
+      "checked": "2027-01-01"
+    },
+    "forward eye technologies": {
+      "name": "Forward Eye Technologies",
+      "what": "Small Indian tech company whose public profiles give no clear description of its business. It posts many different roles across cities (Python, Java, Kotlin, data engineering, Node.js, payroll), some of them short contracts, which suggests it hires for client projects.",
+      "type": "Unknown (listed as products and services)",
+      "industry": "",
+      "founded": "2014",
+      "hq": "",
+      "india": "Noida (Sector 63/65) listings; jobs also posted for Gurugram, Pune, Mumbai, Bengaluru",
+      "size": "20-100",
+      "funding": "Bootstrapped",
+      "products": [],
+      "customers": "",
+      "tech": "Python, FastAPI, Java, Spring Boot, Kotlin, MySQL, Snowflake, Azure (from its job posts)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "No clear public description of what the company builds",
+        "Posts many varied roles, some as 3-month contracts: ask who the actual employer/client is and whether the role is permanent"
+      ],
+      "website": "https://forwardeyetechnologies.com",
+      "sources": [
+        "https://cutshort.io/company/forward-eye-technologies-67-RPlEFFI1",
+        "https://www.placementindia.com/forward-eye-technologies-sector-63-noida-1211163/"
+      ],
+      "checked": "2027-01-01"
+    },
+    "srs infoway": {
+      "name": "SRS Infoway",
+      "what": "Chennai-based IT company that describes itself as offering consulting, system integration and outsourcing, and AmbitionBox also lists it in recruitment. Its openings (Java, SAP, cloud, US recruiters) are often for placement with clients.",
+      "type": "Services / staffing (IT consulting and recruitment)",
+      "industry": "IT services and recruitment",
+      "founded": "2013",
+      "hq": "Chennai, India",
+      "india": "Chennai; jobs posted for Gurugram",
+      "size": "About 51-200",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [
+        {
+          "site": "AmbitionBox",
+          "value": "3.5",
+          "reviews": 68,
+          "url": "https://ambitionbox.com/reviews/srs-infoway-reviews"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Partly a recruitment firm: ask which client you'd work for and whether the job is permanent or contract"
+      ],
+      "website": "https://srsinfoway.com",
+      "sources": [
+        "https://ambitionbox.com/overview/srs-infoway-overview",
+        "https://www.glassdoor.ca/Reviews/SRS-Infoway-Reviews-E4413327.htm"
+      ],
+      "checked": "2027-01-01"
+    },
+    "erelego technologies etpl": {
+      "name": "eReleGo Technologies Pvt Ltd (ETPL)",
+      "what": "Bootstrapped Bengaluru tech company working in AdTech, EdTech, SaaS ERP and FinTech. It owns Biddofy, a low-code real-time bidding platform for digital procurement aimed at MSMEs and GST-registered sellers.",
+      "type": "Product (SaaS, procurement / adtech)",
+      "industry": "Software (AdTech, EdTech, ERP, FinTech)",
+      "founded": "2013 (company registered 2019)",
+      "hq": "Bengaluru, India",
+      "india": "Bengaluru (Rajajinagar)",
+      "size": "100-500 (Cutshort)",
+      "funding": "Bootstrapped",
+      "products": [
+        "Biddofy (real-time bidding for digital procurement)"
+      ],
+      "customers": "",
+      "tech": "Java, Spring Boot, React, Angular, MongoDB, MySQL, Redis, RabbitMQ, Docker, Kubernetes, Jenkins (from job posts)",
+      "ratings": [],
+      "news": [
+        "Early 2026: got an Indian patent for Biddofy's real-time bidding technology (reported March 2026)"
+      ],
+      "watch": [
+        "Job title says Staff Engineer but the description is a mid-level Java developer (3-7 years): confirm the level and pay"
+      ],
+      "website": "https://erelego.com",
+      "sources": [
+        "https://cutshort.io/company/erelego-technologies-pvt-ltd-29-seXoYjlZ",
+        "https://www.newsbytesapp.com/news/science/why-erelego-technologiess-indian-patent-for-biddofy-is-a-big-deal/tldr",
+        "https://qorpiq.com/company/erelego-technologies-private-limited/U72900KA2019PTC128851"
+      ],
+      "checked": "2027-01-01"
+    },
+    "kuoni tumlare": {
+      "name": "Kuoni Tumlare",
+      "what": "Kuoni Tumlare is a travel and destination-management group (tours, educational trips, meetings and events). The Delhi job is with Tumlare Software Services, its in-house tech arm, which builds and supports the group's travel software.",
+      "type": "Travel company (in-house technology)",
+      "industry": "Travel and destination management",
+      "founded": "1999 (Tumlare Software Services)",
+      "hq": "Zurich, Switzerland",
+      "india": "New Delhi (Tumlare Software Services)",
+      "size": "1,500+ people in 34 countries; 11-50 at the India tech unit",
+      "funding": "Owned by JTB Corporation (Japan)",
+      "products": [
+        "Series tours, technical and educational visits",
+        "MyBus excursions, Europamundo tours",
+        "Meetings, incentives, conferences and exhibitions"
+      ],
+      "customers": "",
+      "tech": "Core Java, Spring, microservices, SQL/PL-SQL, Angular, Tomcat/WebLogic (from the job post)",
+      "ratings": [
+        {
+          "site": "AmbitionBox (Tumlare Software Services)",
+          "value": "4.2",
+          "reviews": 21,
+          "url": "https://ambitionbox.com/reviews/tumlare-software-services-reviews"
+        }
+      ],
+      "news": [],
+      "watch": [
+        "Small India tech team, so ratings are based on few reviews"
+      ],
+      "website": "https://tumlaresoftwareservices.com",
+      "sources": [
+        "https://ambitionbox.com/overview/tumlare-software-services-overview",
+        "https://ambitionbox.com/overview/kuoni-tumlare-overview"
+      ],
+      "checked": "2027-01-01"
     }
   }
 }

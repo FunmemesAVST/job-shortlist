@@ -175,7 +175,7 @@
         }
       },
       "full_name": "Shreyash Tiwari",
-      "cv_link": "https://drive.google.com/file/d/1zSZClpVNxJccYpkROuSNVn9_qVWS8Hle/view"
+      "cv_link": "https://drive.google.com/file/d/1VbapzJFwK3Tl-lxNYBE7IjUibmxSG2EO/view"
     },
     {
       "id": "shreyash-backend-posts",
@@ -184,7 +184,7 @@
       "label": "Shreyash, LinkedIn backend posts",
       "person": "Shreyash",
       "full_name": "Shreyash Tiwari",
-      "cv_link": "https://drive.google.com/file/d/1zSZClpVNxJccYpkROuSNVn9_qVWS8Hle/view",
+      "cv_link": "https://drive.google.com/file/d/1VbapzJFwK3Tl-lxNYBE7IjUibmxSG2EO/view",
       "apify_token_env": "APIFY_TOKEN_SHREYASH",
       "posts_token_env": "APIFY_TOKEN_SHREYASH_POSTS",
       "max_posts_per_query": 7,
@@ -330,7 +330,7 @@
         }
       },
       "full_name": "Akanksha Varshney",
-      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view"
+      "cv_link": "https://drive.google.com/file/d/1IHAyRuXRuzZe2nrgrKYvW-Vl041CN7jy/view"
     },
     {
       "id": "akanksha-java-posts",
@@ -339,7 +339,7 @@
       "label": "Akanksha, LinkedIn hiring posts",
       "person": "Akanksha",
       "full_name": "Akanksha Varshney",
-      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view",
+      "cv_link": "https://drive.google.com/file/d/1IHAyRuXRuzZe2nrgrKYvW-Vl041CN7jy/view",
       "apify_token_env": "APIFY_TOKEN_AKANKSHA",
       "posts_token_env": "APIFY_TOKEN_AKANKSHA_POSTS",
       "max_posts_per_query": 5,
@@ -377,7 +377,7 @@
       "label": "Shreyash, backend (raw data)",
       "person": "Shreyash",
       "full_name": "Shreyash Tiwari",
-      "cv_link": "https://drive.google.com/file/d/1zSZClpVNxJccYpkROuSNVn9_qVWS8Hle/view"
+      "cv_link": "https://drive.google.com/file/d/1VbapzJFwK3Tl-lxNYBE7IjUibmxSG2EO/view"
     },
     {
       "id": "shreyash-backend-posts_raw_data",
@@ -387,7 +387,7 @@
       "label": "Shreyash, LinkedIn backend posts (raw data)",
       "person": "Shreyash",
       "full_name": "Shreyash Tiwari",
-      "cv_link": "https://drive.google.com/file/d/1zSZClpVNxJccYpkROuSNVn9_qVWS8Hle/view"
+      "cv_link": "https://drive.google.com/file/d/1VbapzJFwK3Tl-lxNYBE7IjUibmxSG2EO/view"
     },
     {
       "id": "akanksha-java_raw_data",
@@ -397,7 +397,7 @@
       "label": "Akanksha, Java backend (raw data)",
       "person": "Akanksha",
       "full_name": "Akanksha Varshney",
-      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view"
+      "cv_link": "https://drive.google.com/file/d/1IHAyRuXRuzZe2nrgrKYvW-Vl041CN7jy/view"
     },
     {
       "id": "akanksha-java-posts_raw_data",
@@ -407,7 +407,7 @@
       "label": "Akanksha, LinkedIn hiring posts (raw data)",
       "person": "Akanksha",
       "full_name": "Akanksha Varshney",
-      "cv_link": "https://drive.google.com/file/d/1bvNPgF2fjpOzkEehGqxFvUqioXS68iJj/view"
+      "cv_link": "https://drive.google.com/file/d/1IHAyRuXRuzZe2nrgrKYvW-Vl041CN7jy/view"
     }
   ]
 }

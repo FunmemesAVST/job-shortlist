@@ -2624,6 +2624,110 @@
         "https://ambitionbox.com/overview/kuoni-tumlare-overview"
       ],
       "checked": "2027-01-01"
+    },
+    "learning sthal": {
+      "name": "Learning Sthal",
+      "what": "Couldn't find reliable public information about this company. Check its LinkedIn page and website before applying.",
+      "type": "",
+      "industry": "",
+      "founded": "",
+      "hq": "",
+      "india": "",
+      "size": "Unknown",
+      "funding": "",
+      "products": [],
+      "customers": "",
+      "tech": "",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Its post shares other companies' openings (here Accenture); apply on the employer's own careers site",
+        "Its founder's headline offers help getting interview calls: never pay a fee for a job"
+      ],
+      "website": "",
+      "sources": [],
+      "checked": "2027-01-02"
+    },
+    "sbi payments": {
+      "name": "SBI Payments (SBI Payment Services)",
+      "what": "Mumbai-based payments company whose main business is merchant acquiring: it gives shops and businesses POS terminals, Tap & Pay and Scan & Pay (QR) acceptance. It is a joint venture of State Bank of India and Hitachi Payment Services. Dev work is on payment acceptance and merchant systems.",
+      "type": "Product (payments, merchant acquiring)",
+      "industry": "Payments / fintech",
+      "founded": "",
+      "hq": "Mumbai, India",
+      "india": "Mumbai",
+      "size": "About 350 employees (Great Place to Work profile)",
+      "funding": "Joint venture of SBI and Hitachi Payment Services",
+      "products": [
+        "POS terminals",
+        "Tap & Pay",
+        "Scan & Pay (BHIM-Aadhaar-SBI)"
+      ],
+      "customers": "",
+      "tech": "Java, Spring, Python, MongoDB, REST APIs (from the job post)",
+      "ratings": [],
+      "news": [],
+      "watch": [],
+      "website": "https://www.sbipayments.com",
+      "sources": [
+        "https://www.greatplacetowork.in/great/company/sbi-payment-services-private-limited",
+        "https://www.fintechfutures.com/paytech/state-bank-of-india-and-hitachi-launch-jv-for-payments"
+      ],
+      "checked": "2027-01-02"
+    },
+    "tala": {
+      "name": "Tala",
+      "what": "US fintech that gives small loans and credit to people with little credit history, using alternative data and machine learning to judge risk. It says it has lent over $9 billion to 14 million+ customers across Africa, Latin America and Asia. Its Bengaluru hub builds backend services for the lending platform.",
+      "type": "Product (fintech, digital lending)",
+      "industry": "Fintech / lending",
+      "founded": "2012",
+      "hq": "Santa Monica, California, USA",
+      "india": "Bengaluru engineering hub (opened 2018)",
+      "size": "",
+      "funding": "VC-funded; over $105M raised by 2018 (Ribbit Capital, Lowercase Capital, others)",
+      "products": [
+        "Mobile credit / loans app"
+      ],
+      "customers": "Consumers in emerging markets (Kenya, Mexico, Philippines and others)",
+      "tech": "Microservices backend (from the job post)",
+      "ratings": [],
+      "news": [],
+      "watch": [
+        "Funding figure is from 2018; check newer news"
+      ],
+      "website": "https://tala.co",
+      "sources": [
+        "https://www.peoplematters.in/news/recruiting-and-onboarding/fintech-startup-tala-opens-first-engineering-hub-in-india-in-bengaluru-18590"
+      ],
+      "checked": "2027-01-02"
+    },
+    "starclinch": {
+      "name": "StarClinch",
+      "what": "Delhi startup running an online platform to discover and book performing artists and entertainers for events; it holds the buyer's money in escrow and pays the artist after the event. Dev work is on the booking platform's backend.",
+      "type": "Product (marketplace, artist booking)",
+      "industry": "Events / entertainment marketplace",
+      "founded": "",
+      "hq": "Delhi, India",
+      "india": "Okhla, Delhi",
+      "size": "",
+      "funding": "Seed round of Rs 1.75 crore led by Artha Venture Fund (Dec 2021)",
+      "products": [
+        "Artist discovery and booking platform"
+      ],
+      "customers": "",
+      "tech": "Python, Django, GCP, Docker, CI/CD (from the hiring post)",
+      "ratings": [],
+      "news": [
+        "Dec 2021: Rs 1.75 crore seed round led by Artha Venture Fund"
+      ],
+      "watch": [
+        "Small startup; posted pay is up to Rs 60,000/month"
+      ],
+      "website": "https://starclinch.com",
+      "sources": [
+        "https://india.entrepreneur.com/news-and-trends/starclinch-raises-seed-round-from-artha-venture-fund/404389"
+      ],
+      "checked": "2027-01-02"
     }
   }
 }
